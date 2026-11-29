@@ -1,0 +1,22 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "batching": "random",
+    "objective": "sft",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "output": "experiments/intervention_repeats/Javanese_17_target_only_random_sft"
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "batching": "random",
+    "objective": "sft",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "output": "experiments/intervention_repeats/Javanese_17_target_plus_multilingual_random_sft"
+  }
+]

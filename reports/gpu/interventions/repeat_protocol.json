@@ -1,0 +1,5 @@
+{
+  "purpose": "Exact-repeat check of seed-17 random-SFT target-only and multilingual under deterministic settings on full A30. Compare initialization hashes, every epoch prediction, score and loss; this is not a selection stage. The first two jobs predate a graph-reference cleanup affecting discriminative mode only; SFT arithmetic is unchanged.",
+  "reference": "factorial_tasks.json indices 0 and 1",
+  "test_evaluated": false
+}
