@@ -1,0 +1,74 @@
+[
+  {
+    "target": "Arabic_UAE",
+    "seed": 29,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Arabic_UAE_29_target_only"
+  },
+  {
+    "target": "Arabic_UAE",
+    "seed": 29,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Arabic_UAE_29_target_plus_multilingual"
+  },
+  {
+    "target": "Arabic_UAE",
+    "seed": 43,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Arabic_UAE_43_target_only"
+  },
+  {
+    "target": "Arabic_UAE",
+    "seed": 43,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Arabic_UAE_43_target_plus_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Javanese_29_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Javanese_29_target_plus_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Javanese_43_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "manifest_dir": "reports/gpu/mixtures/manifests",
+    "output": "experiments/mixture_validation/Javanese_43_target_plus_multilingual"
+  }
+]

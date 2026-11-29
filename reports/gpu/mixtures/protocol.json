@@ -1,0 +1,31 @@
+{
+  "exploratory": true,
+  "test_evaluation": false,
+  "targets": [
+    "Arabic_UAE",
+    "Javanese"
+  ],
+  "screen_seed": 17,
+  "validation_seeds": [
+    29,
+    43
+  ],
+  "candidates": [
+    "multilingual_target76",
+    "multilingual_target88",
+    "multilingual_related50"
+  ],
+  "controls": [
+    "target_only",
+    "target_plus_multilingual"
+  ],
+  "learning_rate": 0.0002,
+  "epochs": 3,
+  "batch_size": 8,
+  "rank": 8,
+  "endpoint": "Epoch 3 dev sentence paired accuracy; epochs 1 and 2 diagnostic only.",
+  "selection": "Choose one common candidate across languages by mean epoch-3 paired accuracy on seed 17; ties: mean balanced accuracy, then candidate list order. Freeze before validation.",
+  "validation": "Compare frozen candidate with fresh target_only and original multilingual on seeds 29 and 43, separately by language and averaged. No further selection from validation seeds.",
+  "interpretation": "Seeds validate training stability on the SAME 19 dev idioms per language; they are not an independent data holdout. No guarantee or claim of test improvement.",
+  "construction": "Retain original 25 target core pairs, then add nested samples of original target-only pairs. Related auxiliary pool is the union of original one-auxiliary and multilingual manifests; others use original multilingual pools. All three auxiliary languages retained. 50 distinct pairs, 100 balanced rows per epoch."
+}

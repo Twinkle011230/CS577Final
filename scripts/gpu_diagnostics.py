@@ -20,13 +20,15 @@ def args_parser():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("mode", choices=["preflight", "reload-check", "train"])
     p.add_argument("--data", type=Path, default=Path("midi_manifests"))
+    p.add_argument("--manifest-dir", type=Path, help="Alternate training manifests; dev and model revision still come from --data")
     p.add_argument("--notebook", type=Path, default=Path("CS_577.ipynb"))
     p.add_argument("--output", type=Path, default=Path("experiments/dev_pilot"))
     p.add_argument("--local-model", type=Path, help="Exact pinned HF snapshot, including tokenizer")
     p.add_argument("--target", choices=["Arabic_UAE", "Javanese"], default="Javanese")
     p.add_argument("--seed", type=int, default=17)
     p.add_argument("--conditions", nargs="+", default=["target_only", "target_plus_multilingual"],
-                   choices=["target_only", "target_repetition", "target_plus_one", "target_plus_multilingual"])
+                   choices=["target_only", "target_repetition", "target_plus_one", "target_plus_multilingual",
+                            "multilingual_target76", "multilingual_target88", "multilingual_related50"])
     p.add_argument("--learning-rates", type=float, nargs="+", default=[2e-4, 1e-4, 5e-5])
     p.add_argument("--epochs", type=int, default=3)
     return p
@@ -68,7 +70,8 @@ def main(args):
         allocator=os.environ.get("PYTORCH_ALLOC_CONF", "default"),
         label_ids=label_ids, label_token_counts={k: len(v) for k, v in label_ids.items()},
         packages={p: version(p) for p in ("torch", "transformers", "peft", "accelerate", "bitsandbytes")},
-        notebook_sha256=hashlib.sha256(args.notebook.read_bytes()).hexdigest())
+        notebook_sha256=hashlib.sha256(args.notebook.read_bytes()).hexdigest(),
+        runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
     args.output.mkdir(parents=True, exist_ok=True)
 
     def load_base(prepare):
@@ -139,7 +142,7 @@ def main(args):
 
     all_results = []
     for condition in args.conditions:
-        train_path = args.data / f"{args.target}_{args.seed}_{condition}.jsonl"
+        train_path = (args.manifest_dir or args.data) / f"{args.target}_{args.seed}_{condition}.jsonl"
         rows = read_jsonl(train_path)
         encoded = [(ns["encode_prompt"](tokenizer, r), label_ids[r["label"]]) for r in rows]
         for lr in args.learning_rates:
