@@ -1,0 +1,44 @@
+{
+  "stage": "Controlled 2x2 batching/objective factorial",
+  "target": "Javanese",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "conditions": [
+    "target_only",
+    "target_plus_multilingual"
+  ],
+  "methods": [
+    [
+      "random",
+      "sft"
+    ],
+    [
+      "balanced",
+      "sft"
+    ],
+    [
+      "random",
+      "discriminative"
+    ],
+    [
+      "balanced",
+      "discriminative"
+    ]
+  ],
+  "learning_rate": 0.0002,
+  "epochs": 3,
+  "rows_per_epoch": 100,
+  "steps_per_epoch": 13,
+  "rank": 8,
+  "endpoint": "Epoch-3 dev paired accuracy; also inspect recalls, collapse frequency, per-epoch metrics, initialization equality and actual batch counts.",
+  "causal_comparisons": "Balanced minus random at the same objective/data/seed; discriminative minus SFT at the same batching/data/seed. Report all seeds and both data conditions.",
+  "success": "Report multilingual versus original random-SFT target-only AND versus target-only using the same improved training recipe. Do not attribute general training improvements to multilingual transfer.",
+  "selection": "After the factorial, choose training recipe by mean multilingual epoch-3 dev paired accuracy over all three seeds; ties balanced accuracy, then fewer candidate forward passes, then balanced batching. Data-mixture follow-ups may then be declared separately.",
+  "evaluation": "Development only; the already inspected test set is not a fresh confirmation set. All tuning remains exploratory.",
+  "determinism": "Enable deterministic algorithms and CUBLAS workspace; record adapter initialization/RNG hashes. Fail on unsupported deterministic operations rather than silently disabling.",
+  "compute": "SFT uses one candidate forward per row; discriminative uses two. Same examples and optimizer steps, not identical FLOPs. All within-recipe language comparisons match compute.",
+  "hardware": "Full NVIDIA A30 via Slurm; all models/caches/checkpoints in project directory."
+}

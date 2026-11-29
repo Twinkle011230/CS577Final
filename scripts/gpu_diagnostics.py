@@ -12,6 +12,7 @@ import sys
 
 from analyze_saved_runs import read_jsonl, metrics, write_csv
 from notebook_functions import load_functions
+from training_interventions import make_batches
 
 MODEL = "google/gemma-3-4b-it"
 
@@ -31,6 +32,9 @@ def args_parser():
                             "multilingual_target76", "multilingual_target88", "multilingual_related50"])
     p.add_argument("--learning-rates", type=float, nargs="+", default=[2e-4, 1e-4, 5e-5])
     p.add_argument("--epochs", type=int, default=3)
+    p.add_argument("--batching", choices=["random", "balanced"], default="random")
+    p.add_argument("--objective", choices=["sft", "discriminative"], default="sft")
+    p.add_argument("--deterministic", action="store_true")
     return p
 
 
@@ -57,6 +61,12 @@ def main(args):
     from peft import LoraConfig, PeftModel, get_peft_model, prepare_model_for_kbit_training
     if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
         raise SystemExit("This pilot requires exactly one allocated CUDA GPU")
+    if args.deterministic:
+        if os.environ.get("CUBLAS_WORKSPACE_CONFIG") != ":4096:8":
+            raise SystemExit("Set CUBLAS_WORKSPACE_CONFIG=:4096:8 before starting Python")
+        torch.use_deterministic_algorithms(True)
+        torch.backends.cudnn.benchmark = False
+        torch.backends.cudnn.deterministic = True
     dtype = torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
     tokenizer = AutoTokenizer.from_pretrained(source, **kwargs)
     ns = load_functions(args.notebook,
@@ -72,6 +82,10 @@ def main(args):
         packages={p: version(p) for p in ("torch", "transformers", "peft", "accelerate", "bitsandbytes")},
         notebook_sha256=hashlib.sha256(args.notebook.read_bytes()).hexdigest(),
         runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+    environment.update(deterministic_algorithms=torch.are_deterministic_algorithms_enabled(),
+        cublas_workspace=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),
+        cuda_version=torch.version.cuda,
+        batching_implementation_sha256=hashlib.sha256(Path(__file__).with_name("training_interventions.py").read_bytes()).hexdigest())
     args.output.mkdir(parents=True, exist_ok=True)
 
     def load_base(prepare):
@@ -149,6 +163,7 @@ def main(args):
             config = dict(target=args.target, seed=args.seed, condition=condition, learning_rate=lr,
                           epochs=args.epochs, batch_size=8, rank=8, alpha=16, dropout=.05,
                           weight_decay=.01, max_grad_norm=1., schedule="constant",
+                          batching=args.batching, objective=args.objective, deterministic=args.deterministic,
                           train_sha256=hashlib.sha256(train_path.read_bytes()).hexdigest(),
                           dev_sha256=hashlib.sha256((args.data / f"{args.target}_dev.jsonl").read_bytes()).hexdigest(),
                           environment=environment)
@@ -167,36 +182,62 @@ def main(args):
                 task_type="CAUSAL_LM", target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
                 exclude_modules=r".*vision_tower.*"))
             trainable = [p for p in model.parameters() if p.requires_grad]
+            init_hash = hashlib.sha256()
+            for name, parameter in model.named_parameters():
+                if parameter.requires_grad:
+                    init_hash.update(name.encode())
+                    init_hash.update(parameter.detach().float().cpu().numpy().tobytes())
+            (destination / "initialization.json").write_text(json.dumps(dict(
+                trainable_sha256=init_hash.hexdigest(),
+                cpu_rng_sha256=hashlib.sha256(torch.get_rng_state().numpy().tobytes()).hexdigest(),
+                cuda_rng_sha256=hashlib.sha256(torch.cuda.get_rng_state().cpu().numpy().tobytes()).hexdigest()), indent=2)+"\n")
             optimizer = torch.optim.AdamW(trainable, lr=lr, weight_decay=.01)
-            rng, logs = random.Random(args.seed), []
+            rng, logs, batch_logs = random.Random(args.seed), [], []
             for epoch in range(1, args.epochs + 1):
                 model.train()  # Evaluation switches to eval mode; restore dropout for every epoch.
-                order = list(range(len(rows)))
-                rng.shuffle(order)
+                batches = make_batches(rows, rng, args.batching)
                 losses = []
-                for start in range(0, len(order), 8):
-                    batch = order[start:start+8]
+                for step, batch in enumerate(batches, 1):
                     optimizer.zero_grad(set_to_none=True)
                     for index in batch:
                         prefix, ids = encoded[index]
-                        logits = ns["completion_logits"](model, prefix, ids)
-                        loss = F.cross_entropy(logits, torch.tensor(ids, device=logits.device))
+                        if args.objective == "sft":
+                            logits = ns["completion_logits"](model, prefix, ids)
+                            loss = F.cross_entropy(logits, torch.tensor(ids, device=logits.device))
+                        else:
+                            candidate_scores = []
+                            for candidate in ["literal", "figurative"]:
+                                candidate_ids = label_ids[candidate]
+                                logits = ns["completion_logits"](model, prefix, candidate_ids)
+                                candidate_scores.append(-F.cross_entropy(logits,
+                                    torch.tensor(candidate_ids, device=logits.device)))
+                            scores = torch.stack(candidate_scores).unsqueeze(0)
+                            loss = F.cross_entropy(scores, torch.tensor(
+                                [int(rows[index]["label"] == "figurative")], device=scores.device))
                         if not torch.isfinite(loss):
                             raise FloatingPointError("Non-finite training loss")
                         (loss / len(batch)).backward()
                         losses.append(loss.detach().item())
+                        if args.objective == "discriminative":
+                            del candidate_scores, scores
                     torch.nn.utils.clip_grad_norm_(trainable, 1., error_if_nonfinite=True)
                     optimizer.step()
+                    batch_logs.append(dict(epoch=epoch, step=step, indices=batch,
+                        literal=sum(rows[i]["label"]=="literal" for i in batch),
+                        figurative=sum(rows[i]["label"]=="figurative" for i in batch),
+                        loss=sum(losses[-len(batch):])/len(batch)))
                 checkpoint = destination / f"epoch_{epoch}"
                 _, scores = evaluate(model, checkpoint)
                 model.save_pretrained(checkpoint / "adapter")
                 log = dict(target=args.target, seed=args.seed, condition=condition, lr=lr, epoch=epoch,
+                    batching=args.batching, objective=args.objective,
                     train_loss=sum(losses)/len(losses), prompt_tokens_per_epoch=sum(len(p) for p, _ in encoded),
                     peak_reserved_gib=torch.cuda.max_memory_reserved()/2**30,
                     **scores)
                 logs.append(log)
                 all_results.append(log)
                 (destination / "epochs.json").write_text(json.dumps(logs, indent=2) + "\n")
+                (destination / "batches.json").write_text(json.dumps(batch_logs, indent=2) + "\n")
                 write_csv(args.output / "pilot_summary.csv", all_results)
                 print(log, flush=True)
             del model, base, optimizer, trainable, logits, loss
