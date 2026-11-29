@@ -1,0 +1,32 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/additive_anchors/Javanese_17_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/additive_anchors/Javanese_29_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/additive_anchors/Javanese_43_target_only"
+  }
+]

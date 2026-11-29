@@ -4,6 +4,12 @@
       "array_id": 496786,
       "status": "cancelled before any allocation",
       "hardware": "full A30"
+    },
+    {
+      "array_id": 496787,
+      "hardware": "full A40",
+      "tasks": "0-11",
+      "protocol_commit": "7a18d9df41b0921b0b8d1bb664757598f7f2314e"
     }
   ],
   "reason": "All 12 tasks move together to full A40 before training starts; no outcomes observed."

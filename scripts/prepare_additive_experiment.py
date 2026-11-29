@@ -85,6 +85,10 @@ def main():
         leakage="Existing test text is read only for exact-overlap validation; test labels/predictions/metrics are not used to select or score recipes. Dev is repeatedly reused and results remain exploratory.")
     for name, obj in (("protocol",protocol),("tasks",tasks)):
         (ROOT/f"{name}.json").write_text(json.dumps(obj,indent=2)+"\n")
+    anchors=[dict(target=target,seed=seed,condition="target_only",learning_rate=.0002,
+        epochs=3,batching="random",objective="discriminative",
+        output=f"experiments/additive_anchors/{target}_{seed}_target_only") for seed in SEEDS]
+    (ROOT/"anchor_tasks.json").write_text(json.dumps(anchors,indent=2)+"\n")
     write_csv(ROOT/"composition.csv",composition)
     print(json.dumps(dict(tasks=len(tasks),manifests=len(composition),protocol=str(ROOT/"protocol.json"))))
 

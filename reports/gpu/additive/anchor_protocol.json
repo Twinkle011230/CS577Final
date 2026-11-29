@@ -1,0 +1,23 @@
+{
+  "role": "Target-exposure and original-budget target-only reference, in addition to the primary matched-compute target_repeat150 control.",
+  "conditions": [
+    "target_only"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "hardware": "Full NVIDIA A40, identical software and allocation to the main new experiment.",
+  "learning_rate": 0.0002,
+  "objective": "discriminative",
+  "batching": "random",
+  "epochs": 3,
+  "rows_per_epoch": 100,
+  "updates": 39,
+  "target_presentations": 300,
+  "candidate_training_forwards": 600,
+  "endpoint": "Epoch-3 development sentence paired accuracy; no test evaluation.",
+  "interpretation": "Report additive multilingual against both this original-budget control and the 150-row matched-compute control. Do not claim multilingual benefit solely because extra target-only updates degraded its control.",
+  "declared_before_any_new_results": true
+}
