@@ -42,6 +42,7 @@ def main():
             score_delta=max(abs(u["label_scores"][label]-v["label_scores"][label]) for u,v in zip(x,y) for label in ("literal","figurative"))
             records.append(dict(condition=repeat["condition"],seed=repeat["seed"],epoch=epoch,
                 batching=repeat["batching"],objective=repeat["objective"],
+                reference_gpu=configs[0]["environment"]["gpu"],repeat_gpu=configs[1]["environment"]["gpu"],
                 same_initialization_and_rng=same_init,
                 prediction_flips=sum(u["prediction"]!=v["prediction"] for u,v in zip(x,y)),
                 max_absolute_score_difference=score_delta,

@@ -2,6 +2,12 @@
 
 Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
 
+An additional controlled batching/objective experiment and predeclared
+follow-ups are currently running. Their protocols are in
+[reports/gpu/interventions](gpu/interventions/protocol.json); the completed
+results below remain the earlier audit and mixture study until the new run
+is fully verified.
+
 The archived experiment supports successful task adaptation, but does not
 establish that replacing target examples with auxiliary languages improves
 sentence disambiguation. The weak transfer result is not caused by an arithmetic

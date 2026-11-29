@@ -1,0 +1,10 @@
+condition,seed,epoch,batching,objective,reference_gpu,repeat_gpu,same_initialization_and_rng,prediction_flips,max_absolute_score_difference,loss_difference,paired_difference
+target_only,17,1,random,sft,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,4,0.9411364197731018,0.42213533196627384,-0.21052631578947367
+target_only,17,2,random,sft,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,25,4.1925762593746185,0.23882320808712393,0.42105263157894735
+target_only,17,3,random,sft,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,2,3.55824875831604,0.10096518352773276,0.10526315789473684
+target_plus_multilingual,17,1,random,sft,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,0,0.10940825939178467,-0.012130536198383224,0.0
+target_plus_multilingual,17,2,random,sft,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,0,0.28786563873291016,0.0032523660012520605,0.0
+target_plus_multilingual,17,3,random,sft,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,0,0.9763243198394775,-0.009823968092532609,0.0
+target_only,29,1,balanced,discriminative,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,23,1.3988516330718994,0.03775289397642112,0.15789473684210525
+target_only,29,2,balanced,discriminative,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,6,5.167822748422623,-0.023437287723936606,0.21052631578947373
+target_only,29,3,balanced,discriminative,NVIDIA A30,NVIDIA A30 MIG 1g.6gb,True,2,3.0839903354644775,-0.0398209367104323,0.052631578947368474
