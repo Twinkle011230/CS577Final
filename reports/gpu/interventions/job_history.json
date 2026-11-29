@@ -41,6 +41,13 @@
       "array_id": 496721,
       "stage": "unused migration",
       "status": "cancelled before start when full A30 resources became available"
+    },
+    {
+      "array_id": 496724,
+      "stage": "six-epoch follow-up",
+      "tasks": "0-5",
+      "hardware": "full A30",
+      "selection_commit": "a0aa8fc"
     }
   ],
   "resource_history": "Pending primary jobs were briefly held while checking MIG numerics, then released unchanged. The bridge failed, and no primary outcome uses MIG. Full A30 resources returned before any migration task ran."

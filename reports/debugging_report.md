@@ -2,9 +2,9 @@
 
 Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
 
-The 24-run controlled batching/objective experiment is complete and reported
-below. Its predeclared paired-batch and six-epoch follow-ups are running;
-the final locked test comparison has not started.
+The 24-run controlled batching/objective experiment and six-run paired-batch
+follow-up are complete and reported below. The predeclared six-epoch follow-up
+is running; the final locked test comparison has not started.
 
 The archived experiment supports successful task adaptation, but does not
 establish that replacing target examples with auxiliary languages improves

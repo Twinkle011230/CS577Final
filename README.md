@@ -196,6 +196,51 @@ threshold upper bounds calculated using evaluated labels; these are diagnostic
 quantities, **not** calibrated or deployable accuracy estimates. All model
 files and caches remain in the project directory.
 
+The 24-run factorial is complete: multilingual dev paired accuracy improves
+from 50.9% to 61.4% with candidate CE and random batches, while target-only at
+that recipe reaches 64.9%. Balanced SFT gives target-only 71.9% and multilingual
+59.6%. The independently tested complete-idiom sampler is worse for multilingual
+(42.1%). See the [factorial table](reports/gpu/interventions/summary.csv) and
+[paired-batch table](reports/gpu/interventions/paired/summary.csv).
+
+Reproduce the separate paired-batch experiment with the same full-A30 Slurm
+arguments above, `--array=0-5%2`, and
+`reports/gpu/interventions/paired_tasks.json`. Then run:
+
+```bash
+python scripts/summarize_paired_batches.py
+python scripts/audit_language_batches.py
+```
+
+Do not pool the independent MIG bridge results with these full-A30 method
+comparisons: three repeats changed trajectories despite matching initialization
+and deterministic settings. `scripts/check_intervention_repeats.py` verifies
+and exports that diagnostic.
+
+After all declared dev stages complete, the
+[locked-test protocol](reports/gpu/interventions/final_test_protocol.json)
+selects one common multilingual recipe, plus the best target-only recipe from
+the same candidate set. It also retains the original and matched target-only
+controls. Freeze the selection and exact checkpoint paths before test inference:
+
+```bash
+python scripts/prepare_locked_test.py
+CS577_EVAL_LAST=$(python -c 'import json; print(len(json.load(open("reports/gpu/interventions/test_tasks.json")))-1)')
+sbatch --job-name=cs577-locked-test --array="0-${CS577_EVAL_LAST}%2" \
+  --gres=gpu:nvidia_a30:1 --constraint=A30 \
+  --cpus-per-task=4 --mem=40G --time=00:20:00 \
+  --export=ALL,CS577_RUNNER=scripts/evaluate_locked.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/interventions/test_tasks.json
+# After every evaluation task completes:
+python scripts/summarize_locked_test.py
+MPLCONFIGDIR="$PWD/.cache/matplotlib" python scripts/plot_locked_test.py
+```
+
+Each test task first reproduces its saved dev predictions after adapter reload;
+any prediction change stops that task before test scoring. The original test
+set was inspected earlier, so this final comparison remains exploratory and
+does not justify further tuning on its outcomes.
+
 ### Team handoff
 
 Alexander: inspect the GPU reload comparison and per-epoch development results

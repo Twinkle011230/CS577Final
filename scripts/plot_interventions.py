@@ -67,6 +67,22 @@ def main():
     fig.legend(handles,labels,loc="lower center",ncol=2,bbox_to_anchor=(.5,-.05))
     fig.tight_layout()
     save(fig,"factorial_epochs")
+    if (ROOT/"longer/epochs.csv").is_file():
+        duration=read("longer/epochs.csv")
+        fig,axes=plt.subplots(1,3,figsize=(11,3.8),sharey=True)
+        for ax,seed in zip(axes,(17,29,43)):
+            for ci,condition in enumerate(CONDITIONS):
+                group=sorted([r for r in duration if r["seed"]==seed and r["condition"]==condition],key=lambda r:r["epoch"])
+                ax.plot([r["epoch"] for r in group],[r["paired_accuracy"] for r in group],color=COLORS[ci],marker="o",label="Target only" if ci==0 else "Multilingual")
+            ax.axvline(3,color="gray",ls=":",alpha=.7)
+            ax.set(title=f"Seed {seed}",xlabel="Epoch",xticks=range(1,7),ylim=(-3,103))
+            ax.grid(alpha=.2)
+        axes[0].set_ylabel("Dev paired accuracy (%)")
+        axes[-1].legend(loc="lower right")
+        fig.suptitle("Frozen candidate CE / random-batch recipe: 3 to 6 epochs")
+        fig.tight_layout()
+        fig.text(.08,-.04,"Epoch 6 is the predeclared endpoint. Vertical line: original three-epoch budget.",fontsize=9)
+        save(fig,"longer_epochs")
 
 
 if __name__=="__main__": main()
