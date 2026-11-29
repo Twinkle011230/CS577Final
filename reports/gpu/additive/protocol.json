@@ -35,7 +35,7 @@
   "total_updates": 57,
   "row_presentations": 450,
   "candidate_training_forwards": 900,
-  "composition": "Keep the original 50 target idiom pairs (100 rows) exactly, in original order. Append 25 original multilingual auxiliary pairs, or 25 Sundanese pairs from the original one-auxiliary manifest. The matched target-only control appends the original 25-pair target core, so only the final 50 rows differ.",
+  "composition": "Keep the original 50 target idiom pairs (100 rows) exactly, in original order. Append 25 original multilingual auxiliary pairs, or 25 Sundanese pairs from the original one-auxiliary manifest. The matched target-only control appends the original 25-pair target core. Align auxiliary row labels to the core label sequence, preserving order within label: identical batch indices then have identical per-update label counts in all four groups.",
   "curriculum": "Multilingual target finish uses additive multilingual for epochs 1/2, then the exact target-repeat150 manifest for epoch 3. Preserve optimizer state and RNG; no LR reset. Every epoch retains all 50 distinct target idioms.",
   "target_presentations": {
     "target_repeat150": 450,
@@ -46,5 +46,6 @@
   "control_limits": "Matches row/update/candidate-forward budgets, not exact prompt-token FLOPs. Target-only has more target repetition by design. Existing 100-row CE target-only is a historical target-exposure control, not the same compute budget.",
   "hardware": "Full NVIDIA A40 only, through Slurm; deterministic algorithms, same software and GPU allocation. Caches and checkpoints stay in the project directory.",
   "leakage": "Existing test text is read only for exact-overlap validation; test labels/predictions/metrics are not used to select or score recipes. Dev is repeatedly reused and results remain exploratory.",
-  "hardware_amendment": "Before any training started: full A30 queue estimate exceeded three hours, so all new conditions moved to full A40. Prior A30 results are historical references, not matched hardware controls."
+  "hardware_amendment": "All conditions moved from pending full A30 to full A40 before training because A30 resources were unavailable.",
+  "label_order_amendment": "Stopped the first two A40 runs before any dev checkpoint completed, after a data-only audit found different appended label orders. Aligned auxiliary labels to target-repeat positions and restarted all primary conditions in fresh output directories. No outcome was used for this amendment."
 }

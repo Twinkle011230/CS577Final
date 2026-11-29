@@ -9,7 +9,17 @@
       "array_id": 496787,
       "hardware": "full A40",
       "tasks": "0-11",
-      "protocol_commit": "7a18d9df41b0921b0b8d1bb664757598f7f2314e"
+      "protocol_commit": "7a18d9df41b0921b0b8d1bb664757598f7f2314e",
+      "status": "cancelled; two tasks started but no dev checkpoints completed",
+      "reason": "Data-only audit: align per-index labels across conditions before outcomes",
+      "excluded_from_analysis": true
+    },
+    {
+      "array_id": 496788,
+      "hardware": "full A40",
+      "tasks": "0-2",
+      "stage": "100-row target-only references",
+      "protocol_commit": "bc59f4aa9c3d9d6fa7fa9d0ac6887ee35144a8c2"
     }
   ],
   "reason": "All 12 tasks move together to full A40 before training starts; no outcomes observed."

@@ -14,6 +14,7 @@ from prepare_additive_experiment import CONDITIONS, ROOT, SEEDS
 from training_interventions import make_batches
 
 SCORES = ("paired_accuracy", "balanced_accuracy", "literal_accuracy", "figurative_accuracy", "macro_f1")
+ALL_CONDITIONS = (*CONDITIONS, "target_only")
 
 
 def digest(path):
@@ -21,8 +22,8 @@ def digest(path):
 
 
 def main():
-    tasks = json.loads((ROOT/"tasks.json").read_text())
-    assert {(t["seed"],t["condition"]) for t in tasks} == {(s,c) for s in SEEDS for c in CONDITIONS}
+    tasks = json.loads((ROOT/"tasks.json").read_text()) + json.loads((ROOT/"anchor_tasks.json").read_text())
+    assert {(t["seed"],t["condition"]) for t in tasks} == {(s,c) for s in SEEDS for c in ALL_CONDITIONS}
     all_logs, predictions, inits, configs, batch_audit = [], {}, defaultdict(list), {}, []
     dev_path = Path("midi_manifests/Javanese_dev.jsonl")
     dev = read_jsonl(dev_path)
@@ -36,22 +37,25 @@ def main():
         for field in ("target","seed","condition","learning_rate","epochs","batching","objective"):
             assert config[field]==task[field], (field,task)
         assert config["dev_sha256"]==digest(dev_path)
-        assert config["train_sha256"]==digest(Path(task["manifest_dir"])/f"Javanese_{task['seed']}_{task['condition']}.jsonl")
+        manifest_path=Path(task.get("manifest_dir","midi_manifests"))/f"Javanese_{task['seed']}_{task['condition']}.jsonl"
+        assert config["train_sha256"]==digest(manifest_path)
         env=config["environment"]
         assert env["gpu"]=="NVIDIA A40" and env["gpu_total_memory_gib"]>40
         assert config["deterministic"] and env["deterministic_algorithms"]
         configs[task["seed"],task["condition"]]=config
-        assert [e["path"] for e in config["epoch_manifests"]]==task["epoch_manifests"]
+        assert [e["path"] for e in config["epoch_manifests"]]==task.get("epoch_manifests",[str(manifest_path)]*3)
         batches=json.loads((directory/"batches.json").read_text())
-        assert len(batches)==57
+        expected_rows=100 if task["condition"]=="target_only" else 150
+        expected_steps=math.ceil(expected_rows/8)
+        assert len(batches)==3*expected_steps
         rng=random.Random(task["seed"])
         for epoch,manifest in enumerate(config["epoch_manifests"],1):
             rows=read_jsonl(manifest["path"])
-            assert manifest["sha256"]==digest(manifest["path"]) and manifest["rows"]==len(rows)==150
+            assert manifest["sha256"]==digest(manifest["path"]) and manifest["rows"]==len(rows)==expected_rows
             expected=make_batches(rows,rng,task["batching"])
             actual=[b for b in batches if b["epoch"]==epoch]
             assert [b["indices"] for b in actual]==expected
-            assert [b["step"] for b in actual]==list(range(1,20))
+            assert [b["step"] for b in actual]==list(range(1,expected_steps+1))
             for b in actual:
                 assert math.isfinite(b["loss"])
                 assert all(b[label]==sum(rows[i]["label"]==label for i in b["indices"])
@@ -100,7 +104,7 @@ def main():
             repeat_audit.append(dict(seed=seed,epoch=epoch,prediction_flips=flips,max_score_difference=max_delta,
                                      train_loss_difference=losses[1]-losses[0]))
     summary=[]
-    for condition in CONDITIONS:
+    for condition in ALL_CONDITIONS:
         for epoch in (1,2,3):
             group=[r for r in all_logs if r["condition"]==condition and r["epoch"]==epoch]
             assert len(group)==3
@@ -110,6 +114,7 @@ def main():
     comparisons,idiom_deltas=[],[]
     contrasts=[(c,"target_repeat150") for c in CONDITIONS[1:]]+[
         ("multilingual_target_finish","additive_multilingual"),("additive_related","additive_multilingual")]
+    contrasts += [(c,"target_only") for c in CONDITIONS]
     for treatment,control in contrasts:
         delta=defaultdict(list); seed_deltas={}
         for seed in SEEDS:
@@ -127,7 +132,21 @@ def main():
     for name,rows in (("epochs",all_logs),("summary",summary),("comparisons",comparisons),
                       ("batch_audit",batch_audit),("curriculum_repeatability",repeat_audit),("idiom_deltas",idiom_deltas)):
         write_csv(ROOT/f"{name}.csv",rows)
-    source_hashes={name:digest(ROOT/name) for name in ("protocol.json","tasks.json")}
+    review=[]
+    for index,source in enumerate(dev):
+        row={k:source[k] for k in ("language","idiom_key","label","sentence")}
+        for condition in ALL_CONDITIONS:
+            correct=0
+            for seed in SEEDS:
+                pred=predictions[seed,condition,3][index]
+                row[f"{condition}_seed_{seed}"]=pred["prediction"]
+                correct += pred["prediction"]==source["label"]
+            row[f"{condition}_correct_seeds"]=correct
+        row["human_error_category"]=""
+        row["human_notes"]=""
+        review.append(row)
+    write_csv(ROOT/"dev_error_review.csv",review)
+    source_hashes={name:digest(ROOT/name) for name in ("protocol.json","tasks.json","anchor_protocol.json","anchor_tasks.json")}
     audit=dict(training_runs=len(tasks),checkpoint_metrics=len(all_logs),prediction_records=sum(map(len,predictions.values())),
         all_finite=True,metrics_recomputed=True,all_argmaxes_match=True,identical_initialization_within_seed=True,
         curriculum_prefix_exact=True,full_a40_only=True,test_evaluated=False,protocol_hashes=source_hashes,

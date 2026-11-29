@@ -23,6 +23,12 @@ def build(target_rows, multilingual_rows, related_rows, target="Javanese"):
     assert len(aux) == len(related) == len(core) == 50
     assert len({r["language"] for r in aux}) == 3
     assert {r["language"] for r in related} == {"Sundanese"}
+    # Match labels at every appended index so identical shuffles also give
+    # identical per-update label counts; only example/language identity changes.
+    def align_labels(extra):
+        groups={label:iter([r for r in extra if r["label"]==label]) for label in ("literal","figurative")}
+        return [next(groups[r["label"]]) for r in core]
+    aux,related=align_labels(aux),align_labels(related)
     # Identical first 100 target rows in every condition; only the last 50 differ.
     return dict(target_repeat150=target_rows + core,
                 additive_multilingual=target_rows + aux,
@@ -33,7 +39,7 @@ def build(target_rows, multilingual_rows, related_rows, target="Javanese"):
 def main():
     data = Path("midi_manifests")
     target = "Javanese"
-    destination = ROOT / "manifests"
+    destination = ROOT / "manifests_aligned"
     destination.mkdir(parents=True, exist_ok=False)
     held = [r for split in ("dev", "test") for r in read_jsonl(data / f"{target}_{split}.jsonl")]
     held_keys = {(r["language"], r["idiom_key"]) for r in held}
@@ -67,7 +73,7 @@ def main():
                 manifests[-1] = paths["target_repeat150"]
             tasks.append(dict(target=target,seed=seed,condition=condition,learning_rate=.0002,
                 epochs=3,batching="random",objective="discriminative",manifest_dir=str(destination),
-                epoch_manifests=manifests,output=f"experiments/additive/{target}_{seed}_{condition}"))
+                epoch_manifests=manifests,output=f"experiments/additive_aligned/{target}_{seed}_{condition}"))
     protocol = dict(target=target,seeds=list(SEEDS),conditions=list(CONDITIONS),exploratory=True,
         test_evaluation=False,endpoint="Epoch-3 dev sentence paired accuracy, averaged across all three seeds; earlier epochs are diagnostic only.",
         primary_comparison="additive_multilingual minus target_repeat150, using the same loss, LR, batches, updates and initializations.",
@@ -77,7 +83,7 @@ def main():
         loss="Candidate CE over mean-token label log probabilities",learning_rate=.0002,epochs=3,
         batch_size=8,rank=8,alpha=16,dropout=.05,weight_decay=.01,optimizer="AdamW",schedule="constant",
         rows_per_epoch=150,steps_per_epoch=19,total_updates=57,row_presentations=450,candidate_training_forwards=900,
-        composition="Keep the original 50 target idiom pairs (100 rows) exactly, in original order. Append 25 original multilingual auxiliary pairs, or 25 Sundanese pairs from the original one-auxiliary manifest. The matched target-only control appends the original 25-pair target core, so only the final 50 rows differ.",
+        composition="Keep the original 50 target idiom pairs (100 rows) exactly, in original order. Append 25 original multilingual auxiliary pairs, or 25 Sundanese pairs from the original one-auxiliary manifest. The matched target-only control appends the original 25-pair target core. Align auxiliary row labels to the core label sequence, preserving order within label: identical batch indices then have identical per-update label counts in all four groups.",
         curriculum="Multilingual target finish uses additive multilingual for epochs 1/2, then the exact target-repeat150 manifest for epoch 3. Preserve optimizer state and RNG; no LR reset. Every epoch retains all 50 distinct target idioms.",
         target_presentations=dict(target_repeat150=450,additive_multilingual=300,additive_related=300,multilingual_target_finish=350),
         control_limits="Matches row/update/candidate-forward budgets, not exact prompt-token FLOPs. Target-only has more target repetition by design. Existing 100-row CE target-only is a historical target-exposure control, not the same compute budget.",
