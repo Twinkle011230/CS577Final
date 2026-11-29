@@ -10,6 +10,7 @@ import shutil
 import statistics as st
 
 from analyze_saved_runs import interval, metrics, paired, read_jsonl, write_csv
+from analyze_decision_margins import decompose
 from prepare_additive_experiment import CONDITIONS, ROOT, SEEDS
 from training_interventions import make_batches
 
@@ -25,6 +26,8 @@ def main():
     tasks = json.loads((ROOT/"tasks.json").read_text()) + json.loads((ROOT/"anchor_tasks.json").read_text())
     assert {(t["seed"],t["condition"]) for t in tasks} == {(s,c) for s in SEEDS for c in ALL_CONDITIONS}
     all_logs, predictions, inits, configs, batch_audit = [], {}, defaultdict(list), {}, []
+    margin_diagnostics=[]
+    checkpoints=[]
     dev_path = Path("midi_manifests/Javanese_dev.jsonl")
     dev = read_jsonl(dev_path)
     for task in tasks:
@@ -46,6 +49,10 @@ def main():
         assert env["gpu"]=="NVIDIA A40" and env["gpu_total_memory_gib"]>40
         assert config["deterministic"] and env["deterministic_algorithms"]
         configs[task["seed"],task["condition"]]=config
+        adapter=directory/"epoch_3/adapter"
+        assert (adapter/"adapter_model.safetensors").is_file()
+        checkpoints.append(dict(seed=task["seed"],condition=task["condition"],adapter=str(adapter),
+                                config=str(directory/"config.json"),config_sha256=digest(directory/"config.json")))
         assert [e["path"] for e in config["epoch_manifests"]]==task.get("epoch_manifests",[str(manifest_path)]*3)
         batches=json.loads((directory/"batches.json").read_text())
         expected_rows=100 if task["condition"]=="target_only" else 150
@@ -90,6 +97,7 @@ def main():
             for name in ("dev_sentence_predictions.jsonl","dev_sentence_metrics.json"):
                 shutil.copy2(checkpoint/name,output/name)
             predictions[task["seed"],task["condition"],epoch]=pred
+            margin_diagnostics.append(dict(seed=task["seed"],condition=task["condition"],epoch=epoch,**decompose(pred)))
             all_logs.append(log)
     assert all(all(v==values[0] for v in values) for values in inits.values())
     environments=[c["environment"] for c in configs.values()]
@@ -175,6 +183,8 @@ def main():
         assert sum(counts.values())==57
         patterns.append(dict(condition=condition,**{c:counts[c] for c in ("both_correct","both_literal","both_figurative","reversed")}))
     write_csv(ROOT/"pair_patterns.csv",patterns)
+    write_csv(ROOT/"decision_margins.csv",margin_diagnostics)
+    write_csv(ROOT/"checkpoints.csv",checkpoints)
     hardware_reference=[]
     for seed in SEEDS:
         old_root=Path("reports/gpu/interventions/runs")/f"Javanese_{seed}_target_only_random_discriminative"

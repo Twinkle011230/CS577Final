@@ -33,7 +33,10 @@ def main():
         embed(name,ROOT/f"{name}.csv")
     complete=(ADDITIVE/"audit.json").exists()
     if complete:
-        for name in ("summary","comparisons","dev_error_review","pair_patterns","batch_audit"):
+        audit=json.loads((ADDITIVE/"audit.json").read_text())
+        for name,expected in audit["protocol_hashes"].items():
+            assert hashlib.sha256((ADDITIVE/name).read_bytes()).hexdigest()==expected, "Stale additive audit"
+        for name in ("summary","comparisons","dev_error_review","pair_patterns","batch_audit","checkpoints"):
             embed("additive_"+name,ADDITIVE/f"{name}.csv")
     figures={"locked_test_comparison":base64.b64encode((ROOT/"locked_test_comparison.png").read_bytes()).decode()}
     if complete and (ADDITIVE/"additive_comparison.png").exists():
@@ -176,9 +179,35 @@ The initial full-A30 submission was cancelled while pending due to resource avai
             values=[f"{100*float(r[k]):.1f}%" for k in ("seed_17","seed_29","seed_43","paired_accuracy")]
             lines.append("| "+" | ".join([labels[r["condition"]],*values])+" |")
         md("additive-final-readable","\n".join(lines)+"\n")
+        code("verify-additive-pairs","""# Recompute every new endpoint from the embedded per-example predictions.
+# No data folder, GPU, or previously saved metric implementation is required.
+verified = 0
+for result in TABLES['additive_summary']:
+    if int(result['epoch']) != 3:
+        continue
+    condition = result['condition']
+    per_seed = []
+    for seed in (17, 29, 43):
+        pairs = {}
+        for row in TABLES['additive_dev_error_review']:
+            pair = pairs.setdefault(row['idiom_key'], {})
+            assert row['label'] not in pair
+            pair[row['label']] = row[f'{condition}_seed_{seed}'] == row['label']
+        assert len(pairs) == 19
+        assert all(set(p) == {'literal', 'figurative'} for p in pairs.values())
+        accuracy = sum(all(p.values()) for p in pairs.values()) / len(pairs)
+        assert abs(accuracy - float(result[f'seed_{seed}'])) < 1e-12
+        per_seed.append(accuracy)
+        verified += 1
+    assert abs(sum(per_seed) / 3 - float(result['paired_accuracy'])) < 1e-12
+assert verified == 15
+print('Verified all 15 new epoch-3 paired accuracies from embedded predictions.')
+""")
         display_cell("additive-summary","additive_summary")
         display_cell("additive-comparisons","additive_comparisons")
         display_cell("additive-patterns","additive_pair_patterns")
+        md("additive-checkpoints-note","Alexander: the following are the exact final adapter paths under the Scholar project directory. Weights are local, not embedded in this readout notebook.\n")
+        display_cell("additive-checkpoints","additive_checkpoints")
         md("additive-limits","These tables are development results only. Accuracy and delta values are fractions. Epochs 1/2 are diagnostic; compare epoch 3 across all seeds. Intervals resample 19 idioms with seeds averaged within idiom; repeated dev use and multiple comparisons limit any claim of generalization. The Sundanese-only arm is a related-language diagnostic, not the same three-auxiliary multilingual method.\n")
         png=ADDITIVE/"additive_comparison.png"
         if png.exists():
