@@ -2,6 +2,12 @@
 
 Does multilingual training help Gemma 3 disambiguate unseen idioms?
 
+For a **single-file team handoff**, share
+[CS577_Ke_Team_Update.ipynb](CS577_Ke_Team_Update.ipynb). It embeds the verified
+tables, figures, and Jason's 38-row error-review queue, so it can be read or run
+in Colab without downloading the data folders. Its timestamped status clearly
+separates completed findings from ongoing experiments.
+
 The original Colab experiment is in [CS_577.ipynb](CS_577.ipynb). Ke's debugging
 and interpretation follow-up is in [reports/debugging_report.md](reports/debugging_report.md),
 with reproducible tables in [reports/analysis](reports/analysis).

@@ -36,6 +36,9 @@ def main():
         assert [r["epoch"] for r in logs]==[1,2,3]
         for field in ("target","seed","condition","learning_rate","epochs","batching","objective"):
             assert config[field]==task[field], (field,task)
+        for field,value in dict(batch_size=8,rank=8,alpha=16,dropout=.05,weight_decay=.01,
+                                max_grad_norm=1.,schedule="constant").items():
+            assert config[field]==value,(field,task)
         assert config["dev_sha256"]==digest(dev_path)
         manifest_path=Path(task.get("manifest_dir","midi_manifests"))/f"Javanese_{task['seed']}_{task['condition']}.jsonl"
         assert config["train_sha256"]==digest(manifest_path)
@@ -89,6 +92,10 @@ def main():
             predictions[task["seed"],task["condition"],epoch]=pred
             all_logs.append(log)
     assert all(all(v==values[0] for v in values) for values in inits.values())
+    environments=[c["environment"] for c in configs.values()]
+    for field in ("expected_revision","packages","compute_dtype","label_ids","notebook_sha256",
+                  "runner_sha256","batching_implementation_sha256","cublas_workspace"):
+        assert all(e[field]==environments[0][field] for e in environments),field
     for seed in SEEDS:
         for epoch in (1,2,3):
             vectors=[]

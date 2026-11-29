@@ -2,6 +2,10 @@
 
 Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
 
+For a self-contained notebook to share with the team, use
+[CS577_Ke_Team_Update.ipynb](../CS577_Ke_Team_Update.ipynb). It embeds the
+verified tables, figures, review queue, and the status of the newer additive study.
+
 **Multilingual improved, but stable superiority over target-only was not established.**
 The selected Javanese multilingual recipe raises controlled test paired accuracy
 from **64.9% to 75.4%**. It equals the original archived target-only result
