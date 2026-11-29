@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "array_id": 496786,
+      "status": "cancelled before any allocation",
+      "hardware": "full A30"
+    }
+  ],
+  "reason": "All 12 tasks move together to full A40 before training starts; no outcomes observed."
+}

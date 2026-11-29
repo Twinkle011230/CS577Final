@@ -81,7 +81,7 @@ def main():
         curriculum="Multilingual target finish uses additive multilingual for epochs 1/2, then the exact target-repeat150 manifest for epoch 3. Preserve optimizer state and RNG; no LR reset. Every epoch retains all 50 distinct target idioms.",
         target_presentations=dict(target_repeat150=450,additive_multilingual=300,additive_related=300,multilingual_target_finish=350),
         control_limits="Matches row/update/candidate-forward budgets, not exact prompt-token FLOPs. Target-only has more target repetition by design. Existing 100-row CE target-only is a historical target-exposure control, not the same compute budget.",
-        hardware="Full NVIDIA A30 only, through Slurm; deterministic algorithms, same software and GPU allocation. Caches and checkpoints stay in the project directory.",
+        hardware="Full NVIDIA A40 only, through Slurm; deterministic algorithms, same software and GPU allocation. Caches and checkpoints stay in the project directory.",
         leakage="Existing test text is read only for exact-overlap validation; test labels/predictions/metrics are not used to select or score recipes. Dev is repeatedly reused and results remain exploratory.")
     for name, obj in (("protocol",protocol),("tasks",tasks)):
         (ROOT/f"{name}.json").write_text(json.dumps(obj,indent=2)+"\n")
