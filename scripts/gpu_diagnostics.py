@@ -32,7 +32,7 @@ def args_parser():
                             "multilingual_target76", "multilingual_target88", "multilingual_related50"])
     p.add_argument("--learning-rates", type=float, nargs="+", default=[2e-4, 1e-4, 5e-5])
     p.add_argument("--epochs", type=int, default=3)
-    p.add_argument("--batching", choices=["random", "balanced"], default="random")
+    p.add_argument("--batching", choices=["random", "balanced", "paired"], default="random")
     p.add_argument("--objective", choices=["sft", "discriminative"], default="sft")
     p.add_argument("--deterministic", action="store_true")
     return p

@@ -152,12 +152,56 @@ implementation and evaluation functions are shared with the earlier pilots.
 The primary endpoint is epoch 3; earlier epochs are diagnostic. Seeds 29 and 43
 check training stability on the same dev idioms, not independent held-out data.
 
+### Controlled batching, objective, and training-duration experiments
+
+The next experiment isolates random versus label-balanced batches and SFT
+versus binary cross-entropy on the two candidate-label scores. Its
+[predeclared protocol](reports/gpu/interventions/protocol.json) uses Javanese,
+three seeds, both original data conditions, and all four training recipes:
+24 adapters. Each epoch still presents every one of the 100 rows once in
+13 optimizer steps. The balanced policy uses four rows of each label per
+full batch and two per label in the final batch. Candidate cross-entropy
+uses the same mean-token scores as inference, with two forwards per row;
+SFT uses one. Within each recipe, target-only and multilingual have matched
+examples and update counts. Deterministic algorithms are enabled, with actual
+adapter/RNG hashes, batch indices, and duplicate runs checked separately.
+
+Run through Slurm in fresh output directories (edit task JSON outputs for a
+repeat; existing run directories are rejected):
+
+```bash
+sbatch --job-name=cs577-causal --array=0-23%2 \
+  --gres=gpu:nvidia_a30:1 --constraint=A30 \
+  --cpus-per-task=4 --mem=40G --time=00:20:00 \
+  --export=ALL,CS577_RUNNER=scripts/run_intervention_task.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/interventions/factorial_tasks.json
+# After all 24 runs finish, audit metrics and freeze a recipe:
+python scripts/summarize_interventions.py
+python scripts/analyze_decision_margins.py
+MPLCONFIGDIR="$PWD/.cache/matplotlib" python scripts/plot_interventions.py
+# A separately declared follow-up doubles the horizon for BOTH data conditions:
+python scripts/prepare_longer_training.py
+sbatch --job-name=cs577-longer --array=0-5%2 \
+  --gres=gpu:nvidia_a30:1 --constraint=A30 \
+  --cpus-per-task=4 --mem=40G --time=00:20:00 \
+  --export=ALL,CS577_RUNNER=scripts/run_intervention_task.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/interventions/longer_tasks.json
+python scripts/summarize_longer_training.py  # after the six jobs finish
+```
+
+The six-epoch follow-up selects the recipe from all three factorial seeds;
+its endpoint is epoch 6, with epochs 4/5 diagnostic only. Both stages use the
+same dev idioms and are exploratory. The margin analysis includes oracle
+threshold upper bounds calculated using evaluated labels; these are diagnostic
+quantities, **not** calibrated or deployable accuracy estimates. All model
+files and caches remain in the project directory.
+
 ### Team handoff
 
 Alexander: inspect the GPU reload comparison and per-epoch development results
-before expanding the grid. The next training hypothesis is label-balanced
-minibatches for both baseline and multilingual; the existing data-mixture
-changes did not produce a stable gain. Exact batch compositions can be regenerated
+before expanding the grid. Review the controlled batching/objective experiments
+above alongside the mixture experiments, which did not produce a stable gain.
+Exact batch compositions for the mixture experiment can be regenerated
 with `python scripts/audit_mixture_batches.py`. Jason: use
 [manual_review_with_definitions.csv](reports/analysis/manual_review_with_definitions.csv)
 for interpretation and native-speaker review; fill `review_category` and

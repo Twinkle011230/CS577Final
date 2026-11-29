@@ -16,6 +16,9 @@ SCORES = ("paired_accuracy", "balanced_accuracy", "literal_accuracy", "figurativ
 
 
 def export(tasks):
+    endpoints={t["epochs"] for t in tasks}
+    assert len(endpoints)==1, "Export one fixed training horizon at a time"
+    endpoint=next(iter(endpoints))
     results, predictions, initializations = [], {}, defaultdict(list)
     for task in tasks:
         paths = list(Path(task["output"]).rglob("epochs.json"))
@@ -40,8 +43,11 @@ def export(tasks):
             for b in group:
                 for label in ("literal", "figurative"):
                     assert b[label] == sum(train[i]["label"] == label for i in b["indices"])
-                if task["batching"] == "balanced":
+                if task["batching"] in ("balanced", "paired"):
                     assert b["literal"] == b["figurative"]
+                if task["batching"] == "paired":
+                    keys={(train[i]["language"],train[i]["idiom_key"]) for i in b["indices"]}
+                    assert len(keys)*2==len(b["indices"])
         init = json.loads(path.with_name("initialization.json").read_text())
         initializations[task["target"], task["seed"]].append(init)
         dest = ROOT / "runs" / Path(task["output"]).name
@@ -69,16 +75,16 @@ def export(tasks):
         init_audit.append(dict(target=target, seed=seed, runs=len(values), identical_initialization_and_rng=same, **values[0]))
     write_csv(ROOT / "initialization_audit.csv", init_audit)
     write_csv(ROOT / "epochs.csv", results)
-    final = [r for r in results if r["epoch"] == 3]
+    final = [r for r in results if r["epoch"] == endpoint]
     write_csv(ROOT / "final.csv", final)
     stability=[]
     for condition, batching, objective in sorted({(r["condition"],r["batching"],r["objective"]) for r in results}):
         group=[r for r in results if (r["condition"],r["batching"],r["objective"])==(condition,batching,objective)]
-        end=[r for r in group if r["epoch"]==3]
+        end=[r for r in group if r["epoch"]==endpoint]
         stability.append(dict(condition=condition,batching=batching,objective=objective,
             checkpoints=len(group),zero_recall_checkpoints=sum(min(r["literal_accuracy"],r["figurative_accuracy"])==0 for r in group),
             mean_absolute_recall_gap=st.mean(abs(r["literal_accuracy"]-r["figurative_accuracy"]) for r in group),
-            final_paired_seed_stdev=st.stdev(r["paired_accuracy"] for r in end)))
+            final_paired_seed_stdev=st.stdev(r["paired_accuracy"] for r in end) if len(end)>1 else None))
     write_csv(ROOT / "stability.csv",stability)
     return results, final, predictions
 

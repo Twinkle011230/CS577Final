@@ -29,5 +29,20 @@ class BatchTests(unittest.TestCase):
     def test_rejects_unbalanced_data(self):
         with self.assertRaises(ValueError):make_batches(self.rows[:-1],random.Random(17),"balanced")
 
+    def test_paired_balances_every_language_and_preserves_idiom_pairs(self):
+        rows=[dict(language=str(i%4),idiom_key=str(i),label=label)
+              for i in range(50) for label in ("literal","figurative")]
+        for seed in (17,29,43):
+            batches=make_batches(rows,random.Random(seed),"paired")
+            self.assertEqual(len(batches),13)
+            self.assertEqual(sorted(i for b in batches for i in b),list(range(100)))
+            for batch in batches:
+                keys={(rows[i]["language"],rows[i]["idiom_key"]) for i in batch}
+                self.assertEqual(len(keys)*2,len(batch))
+                for language in {rows[i]["language"] for i in batch}:
+                    labels=[rows[i]["label"] for i in batch if rows[i]["language"]==language]
+                    self.assertEqual(labels.count("literal"),labels.count("figurative"))
+        with self.assertRaises(ValueError):make_batches(rows[:-1],random.Random(17),"paired")
+
 
 if __name__ == "__main__":unittest.main()

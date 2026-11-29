@@ -1,0 +1,9 @@
+{
+  "hypothesis": "Global label balance leaves within-language label imbalance in multilingual batches. Pairing both readings of each idiom makes every language label-balanced in each update.",
+  "design": "Six runs, Javanese, seeds 17/29/43, original target-only and multilingual manifests, SFT, 2e-4, 3 epochs, 100 rows and 13 updates per epoch. Same examples, no duplicates or additions. Four complete idiom pairs per full batch, two in the tail; shuffle pair order then rows within batch.",
+  "endpoint": "Epoch-3 dev paired accuracy. Compare with BOTH random-SFT and globally-balanced-SFT runs at the same seed/data condition; compare multilingual with target-only under paired batches.",
+  "interpretation": "This intervention changes pair grouping, language-label balance, and sample order together; it cannot isolate language balance from within-idiom grouping. Report all seeds and all comparisons; no new best-seed selection.",
+  "relationship": "Separate exploratory follow-up motivated by batch audits during the factorial. Does not change the original 2x2 recipe-selection rule or six-epoch follow-up.",
+  "code": "Adding the paired policy leaves the existing random and balanced implementations unchanged; source hashes record the addition.",
+  "test_evaluation": false
+}
