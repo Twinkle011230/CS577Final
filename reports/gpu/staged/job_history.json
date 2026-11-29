@@ -5,5 +5,7 @@
   "protocol_commit": "2065326",
   "dispatcher_commit": "6279d79",
   "submission": "Held with afterok:496791; release only after additive jobs complete and phase implementation is tested and committed.",
-  "time_limit": "00:20:00"
+  "time_limit": "00:20:00",
+  "implementation_commit": "a404e3c",
+  "released_after_additive_completed": true
 }

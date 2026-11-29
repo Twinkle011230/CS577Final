@@ -1,0 +1,514 @@
+treatment,control,seed,idiom_key,treatment_correct,control_correct,delta
+additive_multilingual,target_repeat150,17,setan katon,1,1,0
+additive_multilingual,target_repeat150,17,gajah marani wantilan,0,1,-1
+additive_multilingual,target_repeat150,17,gabah sinawur,1,1,0
+additive_multilingual,target_repeat150,17,kablowok,0,1,-1
+additive_multilingual,target_repeat150,17,tamba kesel,0,0,0
+additive_multilingual,target_repeat150,17,kebo nyusu gudel,1,1,0
+additive_multilingual,target_repeat150,17,nyolok mata,0,1,-1
+additive_multilingual,target_repeat150,17,pandengan karo srengenge,0,0,0
+additive_multilingual,target_repeat150,17,kakehan tenaga,0,1,-1
+additive_multilingual,target_repeat150,17,macan guguh,1,1,0
+additive_multilingual,target_repeat150,17,mbalang uwohe,1,1,0
+additive_multilingual,target_repeat150,17,nyangoni kawula minggat,0,0,0
+additive_multilingual,target_repeat150,17,kembang sepasang,1,1,0
+additive_multilingual,target_repeat150,17,lonjong endhog,0,0,0
+additive_multilingual,target_repeat150,17,semut marani gula,1,1,0
+additive_multilingual,target_repeat150,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_multilingual,target_repeat150,17,perang batin,0,0,0
+additive_multilingual,target_repeat150,17,nyokot kelut,1,1,0
+additive_multilingual,target_repeat150,17,ngabang bironi,1,1,0
+additive_multilingual,target_repeat150,29,setan katon,0,1,-1
+additive_multilingual,target_repeat150,29,gajah marani wantilan,0,1,-1
+additive_multilingual,target_repeat150,29,gabah sinawur,1,1,0
+additive_multilingual,target_repeat150,29,kablowok,0,1,-1
+additive_multilingual,target_repeat150,29,tamba kesel,1,0,1
+additive_multilingual,target_repeat150,29,kebo nyusu gudel,1,1,0
+additive_multilingual,target_repeat150,29,nyolok mata,0,1,-1
+additive_multilingual,target_repeat150,29,pandengan karo srengenge,0,0,0
+additive_multilingual,target_repeat150,29,kakehan tenaga,0,1,-1
+additive_multilingual,target_repeat150,29,macan guguh,0,1,-1
+additive_multilingual,target_repeat150,29,mbalang uwohe,0,1,-1
+additive_multilingual,target_repeat150,29,nyangoni kawula minggat,0,0,0
+additive_multilingual,target_repeat150,29,kembang sepasang,1,1,0
+additive_multilingual,target_repeat150,29,lonjong endhog,1,0,1
+additive_multilingual,target_repeat150,29,semut marani gula,0,1,-1
+additive_multilingual,target_repeat150,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_multilingual,target_repeat150,29,perang batin,0,1,-1
+additive_multilingual,target_repeat150,29,nyokot kelut,0,1,-1
+additive_multilingual,target_repeat150,29,ngabang bironi,0,1,-1
+additive_multilingual,target_repeat150,43,setan katon,1,1,0
+additive_multilingual,target_repeat150,43,gajah marani wantilan,0,1,-1
+additive_multilingual,target_repeat150,43,gabah sinawur,1,1,0
+additive_multilingual,target_repeat150,43,kablowok,0,1,-1
+additive_multilingual,target_repeat150,43,tamba kesel,1,0,1
+additive_multilingual,target_repeat150,43,kebo nyusu gudel,1,1,0
+additive_multilingual,target_repeat150,43,nyolok mata,0,0,0
+additive_multilingual,target_repeat150,43,pandengan karo srengenge,0,0,0
+additive_multilingual,target_repeat150,43,kakehan tenaga,0,1,-1
+additive_multilingual,target_repeat150,43,macan guguh,0,0,0
+additive_multilingual,target_repeat150,43,mbalang uwohe,1,1,0
+additive_multilingual,target_repeat150,43,nyangoni kawula minggat,0,0,0
+additive_multilingual,target_repeat150,43,kembang sepasang,1,1,0
+additive_multilingual,target_repeat150,43,lonjong endhog,1,1,0
+additive_multilingual,target_repeat150,43,semut marani gula,0,1,-1
+additive_multilingual,target_repeat150,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_multilingual,target_repeat150,43,perang batin,0,1,-1
+additive_multilingual,target_repeat150,43,nyokot kelut,0,0,0
+additive_multilingual,target_repeat150,43,ngabang bironi,1,0,1
+additive_related,target_repeat150,17,setan katon,1,1,0
+additive_related,target_repeat150,17,gajah marani wantilan,1,1,0
+additive_related,target_repeat150,17,gabah sinawur,1,1,0
+additive_related,target_repeat150,17,kablowok,1,1,0
+additive_related,target_repeat150,17,tamba kesel,0,0,0
+additive_related,target_repeat150,17,kebo nyusu gudel,1,1,0
+additive_related,target_repeat150,17,nyolok mata,1,1,0
+additive_related,target_repeat150,17,pandengan karo srengenge,0,0,0
+additive_related,target_repeat150,17,kakehan tenaga,1,1,0
+additive_related,target_repeat150,17,macan guguh,1,1,0
+additive_related,target_repeat150,17,mbalang uwohe,1,1,0
+additive_related,target_repeat150,17,nyangoni kawula minggat,0,0,0
+additive_related,target_repeat150,17,kembang sepasang,1,1,0
+additive_related,target_repeat150,17,lonjong endhog,0,0,0
+additive_related,target_repeat150,17,semut marani gula,1,1,0
+additive_related,target_repeat150,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,target_repeat150,17,perang batin,0,0,0
+additive_related,target_repeat150,17,nyokot kelut,1,1,0
+additive_related,target_repeat150,17,ngabang bironi,1,1,0
+additive_related,target_repeat150,29,setan katon,1,1,0
+additive_related,target_repeat150,29,gajah marani wantilan,1,1,0
+additive_related,target_repeat150,29,gabah sinawur,1,1,0
+additive_related,target_repeat150,29,kablowok,1,1,0
+additive_related,target_repeat150,29,tamba kesel,0,0,0
+additive_related,target_repeat150,29,kebo nyusu gudel,1,1,0
+additive_related,target_repeat150,29,nyolok mata,1,1,0
+additive_related,target_repeat150,29,pandengan karo srengenge,0,0,0
+additive_related,target_repeat150,29,kakehan tenaga,0,1,-1
+additive_related,target_repeat150,29,macan guguh,1,1,0
+additive_related,target_repeat150,29,mbalang uwohe,1,1,0
+additive_related,target_repeat150,29,nyangoni kawula minggat,0,0,0
+additive_related,target_repeat150,29,kembang sepasang,1,1,0
+additive_related,target_repeat150,29,lonjong endhog,0,0,0
+additive_related,target_repeat150,29,semut marani gula,1,1,0
+additive_related,target_repeat150,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,target_repeat150,29,perang batin,1,1,0
+additive_related,target_repeat150,29,nyokot kelut,1,1,0
+additive_related,target_repeat150,29,ngabang bironi,1,1,0
+additive_related,target_repeat150,43,setan katon,1,1,0
+additive_related,target_repeat150,43,gajah marani wantilan,1,1,0
+additive_related,target_repeat150,43,gabah sinawur,1,1,0
+additive_related,target_repeat150,43,kablowok,1,1,0
+additive_related,target_repeat150,43,tamba kesel,0,0,0
+additive_related,target_repeat150,43,kebo nyusu gudel,1,1,0
+additive_related,target_repeat150,43,nyolok mata,1,0,1
+additive_related,target_repeat150,43,pandengan karo srengenge,0,0,0
+additive_related,target_repeat150,43,kakehan tenaga,1,1,0
+additive_related,target_repeat150,43,macan guguh,1,0,1
+additive_related,target_repeat150,43,mbalang uwohe,1,1,0
+additive_related,target_repeat150,43,nyangoni kawula minggat,0,0,0
+additive_related,target_repeat150,43,kembang sepasang,1,1,0
+additive_related,target_repeat150,43,lonjong endhog,0,1,-1
+additive_related,target_repeat150,43,semut marani gula,1,1,0
+additive_related,target_repeat150,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,target_repeat150,43,perang batin,1,1,0
+additive_related,target_repeat150,43,nyokot kelut,1,0,1
+additive_related,target_repeat150,43,ngabang bironi,1,0,1
+multilingual_target_finish,target_repeat150,17,setan katon,1,1,0
+multilingual_target_finish,target_repeat150,17,gajah marani wantilan,1,1,0
+multilingual_target_finish,target_repeat150,17,gabah sinawur,1,1,0
+multilingual_target_finish,target_repeat150,17,kablowok,1,1,0
+multilingual_target_finish,target_repeat150,17,tamba kesel,0,0,0
+multilingual_target_finish,target_repeat150,17,kebo nyusu gudel,1,1,0
+multilingual_target_finish,target_repeat150,17,nyolok mata,1,1,0
+multilingual_target_finish,target_repeat150,17,pandengan karo srengenge,0,0,0
+multilingual_target_finish,target_repeat150,17,kakehan tenaga,1,1,0
+multilingual_target_finish,target_repeat150,17,macan guguh,1,1,0
+multilingual_target_finish,target_repeat150,17,mbalang uwohe,1,1,0
+multilingual_target_finish,target_repeat150,17,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,target_repeat150,17,kembang sepasang,1,1,0
+multilingual_target_finish,target_repeat150,17,lonjong endhog,0,0,0
+multilingual_target_finish,target_repeat150,17,semut marani gula,1,1,0
+multilingual_target_finish,target_repeat150,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,target_repeat150,17,perang batin,0,0,0
+multilingual_target_finish,target_repeat150,17,nyokot kelut,1,1,0
+multilingual_target_finish,target_repeat150,17,ngabang bironi,0,1,-1
+multilingual_target_finish,target_repeat150,29,setan katon,0,1,-1
+multilingual_target_finish,target_repeat150,29,gajah marani wantilan,0,1,-1
+multilingual_target_finish,target_repeat150,29,gabah sinawur,1,1,0
+multilingual_target_finish,target_repeat150,29,kablowok,0,1,-1
+multilingual_target_finish,target_repeat150,29,tamba kesel,1,0,1
+multilingual_target_finish,target_repeat150,29,kebo nyusu gudel,1,1,0
+multilingual_target_finish,target_repeat150,29,nyolok mata,1,1,0
+multilingual_target_finish,target_repeat150,29,pandengan karo srengenge,0,0,0
+multilingual_target_finish,target_repeat150,29,kakehan tenaga,0,1,-1
+multilingual_target_finish,target_repeat150,29,macan guguh,0,1,-1
+multilingual_target_finish,target_repeat150,29,mbalang uwohe,0,1,-1
+multilingual_target_finish,target_repeat150,29,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,target_repeat150,29,kembang sepasang,1,1,0
+multilingual_target_finish,target_repeat150,29,lonjong endhog,1,0,1
+multilingual_target_finish,target_repeat150,29,semut marani gula,0,1,-1
+multilingual_target_finish,target_repeat150,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,target_repeat150,29,perang batin,0,1,-1
+multilingual_target_finish,target_repeat150,29,nyokot kelut,0,1,-1
+multilingual_target_finish,target_repeat150,29,ngabang bironi,0,1,-1
+multilingual_target_finish,target_repeat150,43,setan katon,1,1,0
+multilingual_target_finish,target_repeat150,43,gajah marani wantilan,1,1,0
+multilingual_target_finish,target_repeat150,43,gabah sinawur,1,1,0
+multilingual_target_finish,target_repeat150,43,kablowok,0,1,-1
+multilingual_target_finish,target_repeat150,43,tamba kesel,0,0,0
+multilingual_target_finish,target_repeat150,43,kebo nyusu gudel,0,1,-1
+multilingual_target_finish,target_repeat150,43,nyolok mata,1,0,1
+multilingual_target_finish,target_repeat150,43,pandengan karo srengenge,0,0,0
+multilingual_target_finish,target_repeat150,43,kakehan tenaga,0,1,-1
+multilingual_target_finish,target_repeat150,43,macan guguh,0,0,0
+multilingual_target_finish,target_repeat150,43,mbalang uwohe,1,1,0
+multilingual_target_finish,target_repeat150,43,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,target_repeat150,43,kembang sepasang,1,1,0
+multilingual_target_finish,target_repeat150,43,lonjong endhog,0,1,-1
+multilingual_target_finish,target_repeat150,43,semut marani gula,1,1,0
+multilingual_target_finish,target_repeat150,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,target_repeat150,43,perang batin,1,1,0
+multilingual_target_finish,target_repeat150,43,nyokot kelut,0,0,0
+multilingual_target_finish,target_repeat150,43,ngabang bironi,0,0,0
+multilingual_target_finish,additive_multilingual,17,setan katon,1,1,0
+multilingual_target_finish,additive_multilingual,17,gajah marani wantilan,1,0,1
+multilingual_target_finish,additive_multilingual,17,gabah sinawur,1,1,0
+multilingual_target_finish,additive_multilingual,17,kablowok,1,0,1
+multilingual_target_finish,additive_multilingual,17,tamba kesel,0,0,0
+multilingual_target_finish,additive_multilingual,17,kebo nyusu gudel,1,1,0
+multilingual_target_finish,additive_multilingual,17,nyolok mata,1,0,1
+multilingual_target_finish,additive_multilingual,17,pandengan karo srengenge,0,0,0
+multilingual_target_finish,additive_multilingual,17,kakehan tenaga,1,0,1
+multilingual_target_finish,additive_multilingual,17,macan guguh,1,1,0
+multilingual_target_finish,additive_multilingual,17,mbalang uwohe,1,1,0
+multilingual_target_finish,additive_multilingual,17,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,additive_multilingual,17,kembang sepasang,1,1,0
+multilingual_target_finish,additive_multilingual,17,lonjong endhog,0,0,0
+multilingual_target_finish,additive_multilingual,17,semut marani gula,1,1,0
+multilingual_target_finish,additive_multilingual,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,additive_multilingual,17,perang batin,0,0,0
+multilingual_target_finish,additive_multilingual,17,nyokot kelut,1,1,0
+multilingual_target_finish,additive_multilingual,17,ngabang bironi,0,1,-1
+multilingual_target_finish,additive_multilingual,29,setan katon,0,0,0
+multilingual_target_finish,additive_multilingual,29,gajah marani wantilan,0,0,0
+multilingual_target_finish,additive_multilingual,29,gabah sinawur,1,1,0
+multilingual_target_finish,additive_multilingual,29,kablowok,0,0,0
+multilingual_target_finish,additive_multilingual,29,tamba kesel,1,1,0
+multilingual_target_finish,additive_multilingual,29,kebo nyusu gudel,1,1,0
+multilingual_target_finish,additive_multilingual,29,nyolok mata,1,0,1
+multilingual_target_finish,additive_multilingual,29,pandengan karo srengenge,0,0,0
+multilingual_target_finish,additive_multilingual,29,kakehan tenaga,0,0,0
+multilingual_target_finish,additive_multilingual,29,macan guguh,0,0,0
+multilingual_target_finish,additive_multilingual,29,mbalang uwohe,0,0,0
+multilingual_target_finish,additive_multilingual,29,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,additive_multilingual,29,kembang sepasang,1,1,0
+multilingual_target_finish,additive_multilingual,29,lonjong endhog,1,1,0
+multilingual_target_finish,additive_multilingual,29,semut marani gula,0,0,0
+multilingual_target_finish,additive_multilingual,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,additive_multilingual,29,perang batin,0,0,0
+multilingual_target_finish,additive_multilingual,29,nyokot kelut,0,0,0
+multilingual_target_finish,additive_multilingual,29,ngabang bironi,0,0,0
+multilingual_target_finish,additive_multilingual,43,setan katon,1,1,0
+multilingual_target_finish,additive_multilingual,43,gajah marani wantilan,1,0,1
+multilingual_target_finish,additive_multilingual,43,gabah sinawur,1,1,0
+multilingual_target_finish,additive_multilingual,43,kablowok,0,0,0
+multilingual_target_finish,additive_multilingual,43,tamba kesel,0,1,-1
+multilingual_target_finish,additive_multilingual,43,kebo nyusu gudel,0,1,-1
+multilingual_target_finish,additive_multilingual,43,nyolok mata,1,0,1
+multilingual_target_finish,additive_multilingual,43,pandengan karo srengenge,0,0,0
+multilingual_target_finish,additive_multilingual,43,kakehan tenaga,0,0,0
+multilingual_target_finish,additive_multilingual,43,macan guguh,0,0,0
+multilingual_target_finish,additive_multilingual,43,mbalang uwohe,1,1,0
+multilingual_target_finish,additive_multilingual,43,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,additive_multilingual,43,kembang sepasang,1,1,0
+multilingual_target_finish,additive_multilingual,43,lonjong endhog,0,1,-1
+multilingual_target_finish,additive_multilingual,43,semut marani gula,1,0,1
+multilingual_target_finish,additive_multilingual,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,additive_multilingual,43,perang batin,1,0,1
+multilingual_target_finish,additive_multilingual,43,nyokot kelut,0,0,0
+multilingual_target_finish,additive_multilingual,43,ngabang bironi,0,1,-1
+additive_related,additive_multilingual,17,setan katon,1,1,0
+additive_related,additive_multilingual,17,gajah marani wantilan,1,0,1
+additive_related,additive_multilingual,17,gabah sinawur,1,1,0
+additive_related,additive_multilingual,17,kablowok,1,0,1
+additive_related,additive_multilingual,17,tamba kesel,0,0,0
+additive_related,additive_multilingual,17,kebo nyusu gudel,1,1,0
+additive_related,additive_multilingual,17,nyolok mata,1,0,1
+additive_related,additive_multilingual,17,pandengan karo srengenge,0,0,0
+additive_related,additive_multilingual,17,kakehan tenaga,1,0,1
+additive_related,additive_multilingual,17,macan guguh,1,1,0
+additive_related,additive_multilingual,17,mbalang uwohe,1,1,0
+additive_related,additive_multilingual,17,nyangoni kawula minggat,0,0,0
+additive_related,additive_multilingual,17,kembang sepasang,1,1,0
+additive_related,additive_multilingual,17,lonjong endhog,0,0,0
+additive_related,additive_multilingual,17,semut marani gula,1,1,0
+additive_related,additive_multilingual,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,additive_multilingual,17,perang batin,0,0,0
+additive_related,additive_multilingual,17,nyokot kelut,1,1,0
+additive_related,additive_multilingual,17,ngabang bironi,1,1,0
+additive_related,additive_multilingual,29,setan katon,1,0,1
+additive_related,additive_multilingual,29,gajah marani wantilan,1,0,1
+additive_related,additive_multilingual,29,gabah sinawur,1,1,0
+additive_related,additive_multilingual,29,kablowok,1,0,1
+additive_related,additive_multilingual,29,tamba kesel,0,1,-1
+additive_related,additive_multilingual,29,kebo nyusu gudel,1,1,0
+additive_related,additive_multilingual,29,nyolok mata,1,0,1
+additive_related,additive_multilingual,29,pandengan karo srengenge,0,0,0
+additive_related,additive_multilingual,29,kakehan tenaga,0,0,0
+additive_related,additive_multilingual,29,macan guguh,1,0,1
+additive_related,additive_multilingual,29,mbalang uwohe,1,0,1
+additive_related,additive_multilingual,29,nyangoni kawula minggat,0,0,0
+additive_related,additive_multilingual,29,kembang sepasang,1,1,0
+additive_related,additive_multilingual,29,lonjong endhog,0,1,-1
+additive_related,additive_multilingual,29,semut marani gula,1,0,1
+additive_related,additive_multilingual,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,additive_multilingual,29,perang batin,1,0,1
+additive_related,additive_multilingual,29,nyokot kelut,1,0,1
+additive_related,additive_multilingual,29,ngabang bironi,1,0,1
+additive_related,additive_multilingual,43,setan katon,1,1,0
+additive_related,additive_multilingual,43,gajah marani wantilan,1,0,1
+additive_related,additive_multilingual,43,gabah sinawur,1,1,0
+additive_related,additive_multilingual,43,kablowok,1,0,1
+additive_related,additive_multilingual,43,tamba kesel,0,1,-1
+additive_related,additive_multilingual,43,kebo nyusu gudel,1,1,0
+additive_related,additive_multilingual,43,nyolok mata,1,0,1
+additive_related,additive_multilingual,43,pandengan karo srengenge,0,0,0
+additive_related,additive_multilingual,43,kakehan tenaga,1,0,1
+additive_related,additive_multilingual,43,macan guguh,1,0,1
+additive_related,additive_multilingual,43,mbalang uwohe,1,1,0
+additive_related,additive_multilingual,43,nyangoni kawula minggat,0,0,0
+additive_related,additive_multilingual,43,kembang sepasang,1,1,0
+additive_related,additive_multilingual,43,lonjong endhog,0,1,-1
+additive_related,additive_multilingual,43,semut marani gula,1,0,1
+additive_related,additive_multilingual,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,additive_multilingual,43,perang batin,1,0,1
+additive_related,additive_multilingual,43,nyokot kelut,1,0,1
+additive_related,additive_multilingual,43,ngabang bironi,1,1,0
+target_repeat150,target_only,17,setan katon,1,0,1
+target_repeat150,target_only,17,gajah marani wantilan,1,1,0
+target_repeat150,target_only,17,gabah sinawur,1,1,0
+target_repeat150,target_only,17,kablowok,1,1,0
+target_repeat150,target_only,17,tamba kesel,0,0,0
+target_repeat150,target_only,17,kebo nyusu gudel,1,1,0
+target_repeat150,target_only,17,nyolok mata,1,1,0
+target_repeat150,target_only,17,pandengan karo srengenge,0,0,0
+target_repeat150,target_only,17,kakehan tenaga,1,1,0
+target_repeat150,target_only,17,macan guguh,1,1,0
+target_repeat150,target_only,17,mbalang uwohe,1,1,0
+target_repeat150,target_only,17,nyangoni kawula minggat,0,0,0
+target_repeat150,target_only,17,kembang sepasang,1,0,1
+target_repeat150,target_only,17,lonjong endhog,0,0,0
+target_repeat150,target_only,17,semut marani gula,1,1,0
+target_repeat150,target_only,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+target_repeat150,target_only,17,perang batin,0,0,0
+target_repeat150,target_only,17,nyokot kelut,1,1,0
+target_repeat150,target_only,17,ngabang bironi,1,1,0
+target_repeat150,target_only,29,setan katon,1,0,1
+target_repeat150,target_only,29,gajah marani wantilan,1,1,0
+target_repeat150,target_only,29,gabah sinawur,1,1,0
+target_repeat150,target_only,29,kablowok,1,1,0
+target_repeat150,target_only,29,tamba kesel,0,0,0
+target_repeat150,target_only,29,kebo nyusu gudel,1,1,0
+target_repeat150,target_only,29,nyolok mata,1,1,0
+target_repeat150,target_only,29,pandengan karo srengenge,0,0,0
+target_repeat150,target_only,29,kakehan tenaga,1,1,0
+target_repeat150,target_only,29,macan guguh,1,1,0
+target_repeat150,target_only,29,mbalang uwohe,1,0,1
+target_repeat150,target_only,29,nyangoni kawula minggat,0,0,0
+target_repeat150,target_only,29,kembang sepasang,1,1,0
+target_repeat150,target_only,29,lonjong endhog,0,0,0
+target_repeat150,target_only,29,semut marani gula,1,1,0
+target_repeat150,target_only,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+target_repeat150,target_only,29,perang batin,1,0,1
+target_repeat150,target_only,29,nyokot kelut,1,1,0
+target_repeat150,target_only,29,ngabang bironi,1,1,0
+target_repeat150,target_only,43,setan katon,1,0,1
+target_repeat150,target_only,43,gajah marani wantilan,1,1,0
+target_repeat150,target_only,43,gabah sinawur,1,1,0
+target_repeat150,target_only,43,kablowok,1,0,1
+target_repeat150,target_only,43,tamba kesel,0,0,0
+target_repeat150,target_only,43,kebo nyusu gudel,1,1,0
+target_repeat150,target_only,43,nyolok mata,0,1,-1
+target_repeat150,target_only,43,pandengan karo srengenge,0,0,0
+target_repeat150,target_only,43,kakehan tenaga,1,1,0
+target_repeat150,target_only,43,macan guguh,0,1,-1
+target_repeat150,target_only,43,mbalang uwohe,1,1,0
+target_repeat150,target_only,43,nyangoni kawula minggat,0,0,0
+target_repeat150,target_only,43,kembang sepasang,1,1,0
+target_repeat150,target_only,43,lonjong endhog,1,0,1
+target_repeat150,target_only,43,semut marani gula,1,1,0
+target_repeat150,target_only,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+target_repeat150,target_only,43,perang batin,1,0,1
+target_repeat150,target_only,43,nyokot kelut,0,1,-1
+target_repeat150,target_only,43,ngabang bironi,0,1,-1
+additive_multilingual,target_only,17,setan katon,1,0,1
+additive_multilingual,target_only,17,gajah marani wantilan,0,1,-1
+additive_multilingual,target_only,17,gabah sinawur,1,1,0
+additive_multilingual,target_only,17,kablowok,0,1,-1
+additive_multilingual,target_only,17,tamba kesel,0,0,0
+additive_multilingual,target_only,17,kebo nyusu gudel,1,1,0
+additive_multilingual,target_only,17,nyolok mata,0,1,-1
+additive_multilingual,target_only,17,pandengan karo srengenge,0,0,0
+additive_multilingual,target_only,17,kakehan tenaga,0,1,-1
+additive_multilingual,target_only,17,macan guguh,1,1,0
+additive_multilingual,target_only,17,mbalang uwohe,1,1,0
+additive_multilingual,target_only,17,nyangoni kawula minggat,0,0,0
+additive_multilingual,target_only,17,kembang sepasang,1,0,1
+additive_multilingual,target_only,17,lonjong endhog,0,0,0
+additive_multilingual,target_only,17,semut marani gula,1,1,0
+additive_multilingual,target_only,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_multilingual,target_only,17,perang batin,0,0,0
+additive_multilingual,target_only,17,nyokot kelut,1,1,0
+additive_multilingual,target_only,17,ngabang bironi,1,1,0
+additive_multilingual,target_only,29,setan katon,0,0,0
+additive_multilingual,target_only,29,gajah marani wantilan,0,1,-1
+additive_multilingual,target_only,29,gabah sinawur,1,1,0
+additive_multilingual,target_only,29,kablowok,0,1,-1
+additive_multilingual,target_only,29,tamba kesel,1,0,1
+additive_multilingual,target_only,29,kebo nyusu gudel,1,1,0
+additive_multilingual,target_only,29,nyolok mata,0,1,-1
+additive_multilingual,target_only,29,pandengan karo srengenge,0,0,0
+additive_multilingual,target_only,29,kakehan tenaga,0,1,-1
+additive_multilingual,target_only,29,macan guguh,0,1,-1
+additive_multilingual,target_only,29,mbalang uwohe,0,0,0
+additive_multilingual,target_only,29,nyangoni kawula minggat,0,0,0
+additive_multilingual,target_only,29,kembang sepasang,1,1,0
+additive_multilingual,target_only,29,lonjong endhog,1,0,1
+additive_multilingual,target_only,29,semut marani gula,0,1,-1
+additive_multilingual,target_only,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_multilingual,target_only,29,perang batin,0,0,0
+additive_multilingual,target_only,29,nyokot kelut,0,1,-1
+additive_multilingual,target_only,29,ngabang bironi,0,1,-1
+additive_multilingual,target_only,43,setan katon,1,0,1
+additive_multilingual,target_only,43,gajah marani wantilan,0,1,-1
+additive_multilingual,target_only,43,gabah sinawur,1,1,0
+additive_multilingual,target_only,43,kablowok,0,0,0
+additive_multilingual,target_only,43,tamba kesel,1,0,1
+additive_multilingual,target_only,43,kebo nyusu gudel,1,1,0
+additive_multilingual,target_only,43,nyolok mata,0,1,-1
+additive_multilingual,target_only,43,pandengan karo srengenge,0,0,0
+additive_multilingual,target_only,43,kakehan tenaga,0,1,-1
+additive_multilingual,target_only,43,macan guguh,0,1,-1
+additive_multilingual,target_only,43,mbalang uwohe,1,1,0
+additive_multilingual,target_only,43,nyangoni kawula minggat,0,0,0
+additive_multilingual,target_only,43,kembang sepasang,1,1,0
+additive_multilingual,target_only,43,lonjong endhog,1,0,1
+additive_multilingual,target_only,43,semut marani gula,0,1,-1
+additive_multilingual,target_only,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_multilingual,target_only,43,perang batin,0,0,0
+additive_multilingual,target_only,43,nyokot kelut,0,1,-1
+additive_multilingual,target_only,43,ngabang bironi,1,1,0
+additive_related,target_only,17,setan katon,1,0,1
+additive_related,target_only,17,gajah marani wantilan,1,1,0
+additive_related,target_only,17,gabah sinawur,1,1,0
+additive_related,target_only,17,kablowok,1,1,0
+additive_related,target_only,17,tamba kesel,0,0,0
+additive_related,target_only,17,kebo nyusu gudel,1,1,0
+additive_related,target_only,17,nyolok mata,1,1,0
+additive_related,target_only,17,pandengan karo srengenge,0,0,0
+additive_related,target_only,17,kakehan tenaga,1,1,0
+additive_related,target_only,17,macan guguh,1,1,0
+additive_related,target_only,17,mbalang uwohe,1,1,0
+additive_related,target_only,17,nyangoni kawula minggat,0,0,0
+additive_related,target_only,17,kembang sepasang,1,0,1
+additive_related,target_only,17,lonjong endhog,0,0,0
+additive_related,target_only,17,semut marani gula,1,1,0
+additive_related,target_only,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,target_only,17,perang batin,0,0,0
+additive_related,target_only,17,nyokot kelut,1,1,0
+additive_related,target_only,17,ngabang bironi,1,1,0
+additive_related,target_only,29,setan katon,1,0,1
+additive_related,target_only,29,gajah marani wantilan,1,1,0
+additive_related,target_only,29,gabah sinawur,1,1,0
+additive_related,target_only,29,kablowok,1,1,0
+additive_related,target_only,29,tamba kesel,0,0,0
+additive_related,target_only,29,kebo nyusu gudel,1,1,0
+additive_related,target_only,29,nyolok mata,1,1,0
+additive_related,target_only,29,pandengan karo srengenge,0,0,0
+additive_related,target_only,29,kakehan tenaga,0,1,-1
+additive_related,target_only,29,macan guguh,1,1,0
+additive_related,target_only,29,mbalang uwohe,1,0,1
+additive_related,target_only,29,nyangoni kawula minggat,0,0,0
+additive_related,target_only,29,kembang sepasang,1,1,0
+additive_related,target_only,29,lonjong endhog,0,0,0
+additive_related,target_only,29,semut marani gula,1,1,0
+additive_related,target_only,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,target_only,29,perang batin,1,0,1
+additive_related,target_only,29,nyokot kelut,1,1,0
+additive_related,target_only,29,ngabang bironi,1,1,0
+additive_related,target_only,43,setan katon,1,0,1
+additive_related,target_only,43,gajah marani wantilan,1,1,0
+additive_related,target_only,43,gabah sinawur,1,1,0
+additive_related,target_only,43,kablowok,1,0,1
+additive_related,target_only,43,tamba kesel,0,0,0
+additive_related,target_only,43,kebo nyusu gudel,1,1,0
+additive_related,target_only,43,nyolok mata,1,1,0
+additive_related,target_only,43,pandengan karo srengenge,0,0,0
+additive_related,target_only,43,kakehan tenaga,1,1,0
+additive_related,target_only,43,macan guguh,1,1,0
+additive_related,target_only,43,mbalang uwohe,1,1,0
+additive_related,target_only,43,nyangoni kawula minggat,0,0,0
+additive_related,target_only,43,kembang sepasang,1,1,0
+additive_related,target_only,43,lonjong endhog,0,0,0
+additive_related,target_only,43,semut marani gula,1,1,0
+additive_related,target_only,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+additive_related,target_only,43,perang batin,1,0,1
+additive_related,target_only,43,nyokot kelut,1,1,0
+additive_related,target_only,43,ngabang bironi,1,1,0
+multilingual_target_finish,target_only,17,setan katon,1,0,1
+multilingual_target_finish,target_only,17,gajah marani wantilan,1,1,0
+multilingual_target_finish,target_only,17,gabah sinawur,1,1,0
+multilingual_target_finish,target_only,17,kablowok,1,1,0
+multilingual_target_finish,target_only,17,tamba kesel,0,0,0
+multilingual_target_finish,target_only,17,kebo nyusu gudel,1,1,0
+multilingual_target_finish,target_only,17,nyolok mata,1,1,0
+multilingual_target_finish,target_only,17,pandengan karo srengenge,0,0,0
+multilingual_target_finish,target_only,17,kakehan tenaga,1,1,0
+multilingual_target_finish,target_only,17,macan guguh,1,1,0
+multilingual_target_finish,target_only,17,mbalang uwohe,1,1,0
+multilingual_target_finish,target_only,17,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,target_only,17,kembang sepasang,1,0,1
+multilingual_target_finish,target_only,17,lonjong endhog,0,0,0
+multilingual_target_finish,target_only,17,semut marani gula,1,1,0
+multilingual_target_finish,target_only,17,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,target_only,17,perang batin,0,0,0
+multilingual_target_finish,target_only,17,nyokot kelut,1,1,0
+multilingual_target_finish,target_only,17,ngabang bironi,0,1,-1
+multilingual_target_finish,target_only,29,setan katon,0,0,0
+multilingual_target_finish,target_only,29,gajah marani wantilan,0,1,-1
+multilingual_target_finish,target_only,29,gabah sinawur,1,1,0
+multilingual_target_finish,target_only,29,kablowok,0,1,-1
+multilingual_target_finish,target_only,29,tamba kesel,1,0,1
+multilingual_target_finish,target_only,29,kebo nyusu gudel,1,1,0
+multilingual_target_finish,target_only,29,nyolok mata,1,1,0
+multilingual_target_finish,target_only,29,pandengan karo srengenge,0,0,0
+multilingual_target_finish,target_only,29,kakehan tenaga,0,1,-1
+multilingual_target_finish,target_only,29,macan guguh,0,1,-1
+multilingual_target_finish,target_only,29,mbalang uwohe,0,0,0
+multilingual_target_finish,target_only,29,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,target_only,29,kembang sepasang,1,1,0
+multilingual_target_finish,target_only,29,lonjong endhog,1,0,1
+multilingual_target_finish,target_only,29,semut marani gula,0,1,-1
+multilingual_target_finish,target_only,29,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,target_only,29,perang batin,0,0,0
+multilingual_target_finish,target_only,29,nyokot kelut,0,1,-1
+multilingual_target_finish,target_only,29,ngabang bironi,0,1,-1
+multilingual_target_finish,target_only,43,setan katon,1,0,1
+multilingual_target_finish,target_only,43,gajah marani wantilan,1,1,0
+multilingual_target_finish,target_only,43,gabah sinawur,1,1,0
+multilingual_target_finish,target_only,43,kablowok,0,0,0
+multilingual_target_finish,target_only,43,tamba kesel,0,0,0
+multilingual_target_finish,target_only,43,kebo nyusu gudel,0,1,-1
+multilingual_target_finish,target_only,43,nyolok mata,1,1,0
+multilingual_target_finish,target_only,43,pandengan karo srengenge,0,0,0
+multilingual_target_finish,target_only,43,kakehan tenaga,0,1,-1
+multilingual_target_finish,target_only,43,macan guguh,0,1,-1
+multilingual_target_finish,target_only,43,mbalang uwohe,1,1,0
+multilingual_target_finish,target_only,43,nyangoni kawula minggat,0,0,0
+multilingual_target_finish,target_only,43,kembang sepasang,1,1,0
+multilingual_target_finish,target_only,43,lonjong endhog,0,0,0
+multilingual_target_finish,target_only,43,semut marani gula,1,1,0
+multilingual_target_finish,target_only,43,"dhemit ora ndulit, setan ora doyan",0,0,0
+multilingual_target_finish,target_only,43,perang batin,1,0,1
+multilingual_target_finish,target_only,43,nyokot kelut,0,1,-1
+multilingual_target_finish,target_only,43,ngabang bironi,0,1,-1

@@ -19,7 +19,8 @@
       "hardware": "full A40",
       "tasks": "0-2",
       "stage": "100-row target-only references",
-      "protocol_commit": "bc59f4aa9c3d9d6fa7fa9d0ac6887ee35144a8c2"
+      "protocol_commit": "bc59f4aa9c3d9d6fa7fa9d0ac6887ee35144a8c2",
+      "status": "all tasks COMPLETED, exit 0:0"
     },
     {
       "array_id": 496791,
@@ -28,7 +29,8 @@
       "stage": "label-aligned primary experiment",
       "protocol_commit": "d3664c191f5ca58912fd7623c4ed79e3972aa258",
       "time_limit": "tasks 0/1: 00:12:00; tasks 2-11: 00:15:00",
-      "time_limit_note": "Initial reduction for backfill; remaining pending tasks restored to 15 minutes after first-epoch timing showed that a larger buffer is prudent. Model and update budgets unchanged."
+      "time_limit_note": "Initial reduction for backfill; remaining pending tasks restored to 15 minutes after first-epoch timing showed that a larger buffer is prudent. Model and update budgets unchanged.",
+      "status": "all tasks COMPLETED, exit 0:0"
     }
   ],
   "reason": "All 12 tasks move together to full A40 before training starts; no outcomes observed."

@@ -1,0 +1,73 @@
+{
+  "target": "Javanese",
+  "seed": 17,
+  "condition": "additive_multilingual",
+  "learning_rate": 0.0002,
+  "epochs": 3,
+  "batch_size": 8,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "schedule": "constant",
+  "batching": "random",
+  "objective": "discriminative",
+  "deterministic": true,
+  "train_sha256": "cf697c84d6569f2cf222700a3edcc6bfd4b043ccb5a0ac33c4e895599fb4fcc8",
+  "dev_sha256": "876668ad94f4e6062d2b765103178ea0a071e90bb15b451912c793ba2839236b",
+  "environment": {
+    "model": "google/gemma-3-4b-it",
+    "expected_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "local_checkpoint_revision_verified": true,
+    "gpu": "NVIDIA A40",
+    "compute_dtype": "torch.bfloat16",
+    "allocator": "expandable_segments:True",
+    "label_ids": {
+      "literal": [
+        82951
+      ],
+      "figurative": [
+        75010,
+        1280
+      ]
+    },
+    "label_token_counts": {
+      "literal": 1,
+      "figurative": 2
+    },
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "notebook_sha256": "273d2deb398dc32770414c3b922d0b1046e8adbd2296ce3231da688477da4a5c",
+    "runner_sha256": "400247d1196c2953757b362be80460624f59e9c7307122e3fb72fc6e931038cb",
+    "deterministic_algorithms": true,
+    "gpu_total_memory_gib": 44.42193603515625,
+    "slurm_job_id": "496800",
+    "slurm_nodes": "scholar-j000",
+    "cublas_workspace": ":4096:8",
+    "cuda_version": "13.0",
+    "batching_implementation_sha256": "027d73be60b20edd01113f3cf5137cbaa6fc3e8d555d48a0981bd9cc93fbc011"
+  },
+  "epoch_manifests": [
+    {
+      "path": "reports/gpu/additive/manifests_aligned/Javanese_17_additive_multilingual.jsonl",
+      "sha256": "cf697c84d6569f2cf222700a3edcc6bfd4b043ccb5a0ac33c4e895599fb4fcc8",
+      "rows": 150
+    },
+    {
+      "path": "reports/gpu/additive/manifests_aligned/Javanese_17_additive_multilingual.jsonl",
+      "sha256": "cf697c84d6569f2cf222700a3edcc6bfd4b043ccb5a0ac33c4e895599fb4fcc8",
+      "rows": 150
+    },
+    {
+      "path": "reports/gpu/additive/manifests_aligned/Javanese_17_additive_multilingual.jsonl",
+      "sha256": "cf697c84d6569f2cf222700a3edcc6bfd4b043ccb5a0ac33c4e895599fb4fcc8",
+      "rows": 150
+    }
+  ]
+}

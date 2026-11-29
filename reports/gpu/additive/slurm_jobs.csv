@@ -1,0 +1,16 @@
+JobID,JobIDRaw,State,ExitCode,Elapsed,AllocTRES,NodeList
+496788_0,496792,COMPLETED,0:0,00:06:38,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j002
+496788_1,496793,COMPLETED,0:0,00:06:22,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003
+496788_2,496788,COMPLETED,0:0,00:05:43,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003
+496791_0,496798,COMPLETED,0:0,00:08:14,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003
+496791_1,496800,COMPLETED,0:0,00:08:17,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496791_2,496801,COMPLETED,0:0,00:08:09,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003
+496791_3,496802,COMPLETED,0:0,00:08:26,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496791_4,496803,COMPLETED,0:0,00:08:23,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003
+496791_5,496804,COMPLETED,0:0,00:08:27,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496791_6,496805,COMPLETED,0:0,00:08:11,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j002
+496791_7,496806,COMPLETED,0:0,00:09:29,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496791_8,496807,COMPLETED,0:0,00:08:18,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j002
+496791_9,496808,COMPLETED,0:0,00:08:05,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003
+496791_10,496809,COMPLETED,0:0,00:08:13,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496791_11,496791,COMPLETED,0:0,00:08:33,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j001

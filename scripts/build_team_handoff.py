@@ -11,6 +11,7 @@ import subprocess
 
 ROOT=Path("reports/gpu/interventions")
 ADDITIVE=Path("reports/gpu/additive")
+STAGED=Path("reports/gpu/staged")
 OUTPUT=Path("CS577_Ke_Team_Update.ipynb")
 GITHUB="https://github.com/Twinkle011230/CS577Final/blob/ke/debugging-error-analysis/"
 
@@ -39,6 +40,14 @@ def main():
         for name in ("summary","comparisons","dev_error_review","pair_patterns","batch_audit","checkpoints"):
             embed("additive_"+name,ADDITIVE/f"{name}.csv")
     figures={"locked_test_comparison":base64.b64encode((ROOT/"locked_test_comparison.png").read_bytes()).decode()}
+    staged_complete=(STAGED/"audit.json").exists()
+    if staged_complete:
+        staged_audit=json.loads((STAGED/"audit.json").read_text())
+        for name,expected in staged_audit["protocol_hashes"].items():
+            assert hashlib.sha256((STAGED/name).read_bytes()).hexdigest()==expected, "Stale staged audit"
+        for name in ("summary","comparisons","dev_error_review","batch_audit","checkpoints"):
+            embed("staged_"+name,STAGED/f"{name}.csv")
+        figures["staged_comparison"]=base64.b64encode((STAGED/"staged_comparison.png").read_bytes()).decode()
     if complete and (ADDITIVE/"additive_comparison.png").exists():
         figures["additive_comparison"]=base64.b64encode((ADDITIVE/"additive_comparison.png").read_bytes()).decode()
     all_tasks=[]
@@ -61,6 +70,7 @@ def main():
     metadata=dict(snapshot_time=timestamp,source_commit=commit,csv_sha256=hashes,
                   completed_additive_runs=completed,planned_additive_runs=len(all_tasks),
                   additive_results_verified=complete)
+    metadata["staged_results_verified"]=staged_complete
     cells=[]
     def md(id,text):
         cells.append(dict(cell_type="markdown",id=id,metadata={},source=text.splitlines(keepends=True)))
@@ -225,6 +235,46 @@ print('Verified all 15 new epoch-3 paired accuracies from embedded predictions.'
                                                                  "text/plain":"Additive dev comparisons"})])
     else:
         md("pending-note","**No conclusion about the new methods yet.** The notebook will be regenerated with every condition and seed after all results are verified; partial seeds or early epochs are not used to declare success.\n")
+    md("staged-design",f"""## Separated pretraining follow-up — {"completed and audited" if staged_complete else "pending final verification"}
+
+Six fixed runs compare **three auxiliary-only warmup epochs, then three full target-language epochs**, against a target-only control with the same stages, LR schedule, and compute. Warmup uses 50 rows at LR 2e-4. The target stage uses the exact original 100 target rows at LR 1e-4, with a fresh AdamW optimizer at epoch 4. Each run uses 450 row presentations and 60 updates. Seeds: 17, 29, 43; full A40; candidate CE.
+
+The fixed endpoint is **epoch-6 dev**. This follow-up was declared after inspecting the first two additive seeds. It is exploratory, with no new test evaluation. Relative to joint additive training, this package changes data order, target LR, and optimizer reset together; it does not isolate their individual effects. The language contrast within this study holds those choices fixed. The original 100-row and compute-matched 150-row target-only controls remain additional references.
+
+[Frozen protocol]({GITHUB}reports/gpu/staged/protocol.json). This is the final planned follow-up; no earlier-epoch selection or threshold tuning is counted as an improvement.
+""")
+    if staged_complete:
+        final=[r for r in tables["staged_summary"] if int(r["epoch"])==6]
+        lines=["### Fixed epoch-6 dev results", "", "| Condition | Seed 17 | Seed 29 | Seed 43 | Mean |", "|---|---:|---:|---:|---:|"]
+        for r in final:
+            values=[f"{100*float(r[k]):.1f}%" for k in ("seed_17","seed_29","seed_43","paired_accuracy")]
+            lines.append("| "+" | ".join([r["condition"],*values])+" |")
+        md("staged-final-readable","\n".join(lines)+"\n")
+        code("verify-staged-pairs","""verified = 0
+for result in TABLES['staged_summary']:
+    if int(result['epoch']) != 6:
+        continue
+    per_seed = []
+    for seed in (17, 29, 43):
+        pairs = {}
+        for row in TABLES['staged_dev_error_review']:
+            pair = pairs.setdefault(row['idiom_key'], {})
+            assert row['label'] not in pair
+            pair[row['label']] = row[f"{result['condition']}_seed_{seed}"] == row['label']
+        assert len(pairs) == 19 and all(set(p) == {'literal', 'figurative'} for p in pairs.values())
+        accuracy = sum(all(p.values()) for p in pairs.values()) / 19
+        assert abs(accuracy - float(result[f'seed_{seed}'])) < 1e-12
+        per_seed.append(accuracy)
+        verified += 1
+    assert abs(sum(per_seed) / 3 - float(result['paired_accuracy'])) < 1e-12
+assert verified == 6
+print('Verified all six staged epoch-6 endpoints from embedded predictions.')
+""")
+        display_cell("staged-summary","staged_summary")
+        display_cell("staged-comparisons","staged_comparisons")
+        display_cell("staged-checkpoints","staged_checkpoints")
+        code("staged-figure","display(Image(data=base64.b64decode(FIGURES['staged_comparison'])))\n",[
+            dict(output_type="display_data",metadata={},data={"image/png":figures["staged_comparison"],"text/plain":"Staged dev comparisons"})])
     md("sources",f"""## Provenance and files to sync
 
 Share **`{OUTPUT.name}`** as the single readout file. It embeds the data needed to inspect the tables and export Jason's review queue. For training reproduction, use the GitHub branch and its scripts/protocols; this handoff notebook deliberately contains no training job submission or credentials.

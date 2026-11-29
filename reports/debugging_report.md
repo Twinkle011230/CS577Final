@@ -680,3 +680,83 @@ It is reproducible without a GPU with
 `python scripts/audit_intervention_artifacts.py`. All new predictions, metrics,
 protocols, plots, and error-analysis tables are tracked in this branch; model
 weights, caches, and credentials are excluded from Git.
+
+## Full-target-coverage follow-up: 15 completed A40 runs
+
+The fixed epoch-3 development endpoint is now complete for all three seeds.
+These runs retain all 50 target idioms; they do **not** evaluate the test set.
+All use candidate CE, random batches, LR `2e-4`, and full A40 GPUs. The four
+150-row arms match 57 updates, 450 row presentations, initialization, and
+per-update label counts. The 100-row target-only reference uses 39 updates.
+
+| Recipe | Seed 17 | Seed 29 | Seed 43 | Mean dev paired accuracy |
+| --- | ---: | ---: | ---: | ---: |
+| Target-only, original 100 rows | 57.9% | 57.9% | 57.9% | 57.9% |
+| Target-only repetition, 150 rows | 68.4% | 73.7% | 57.9% | 66.7% |
+| Full target + original three auxiliary languages | 47.4% | 26.3% | 42.1% | 38.6% |
+| Full target + Sundanese only | 68.4% | 68.4% | 73.7% | 70.2% |
+| Two multilingual epochs, then one target-only epoch | 63.2% | 31.6% | 42.1% | 45.6% |
+
+**Retaining the full target set is insufficient to fix the original multilingual
+mixture.** It trails compute-matched target-only in every seed, by 28.1 percentage
+points on average. The idiom-bootstrap descriptive interval is [−49.1, −8.8].
+The target-only finishing epoch raises the multilingual mean by 7.0 points, but
+still trails the compute-matched control by 21.1 points. Both curricula have
+exactly identical scores and training losses through the first two epochs in
+each seed, verifying that the final-epoch switch is the intended intervention.
+Target exposure still differs: 450 target presentations in the repetition
+control versus 300 in additive multilingual, so these comparisons do not
+isolate every possible exposure effect.
+
+**Sundanese-only auxiliary training has a small numerical lead:** 70.2% versus
+66.7%, or +3.5 points, with descriptive interval [−5.3, +12.3]. Its seed-wise
+differences are 0.0, −5.3, and +15.8 points. It also exceeds the 100-row reference
+by 12.3 points. This is a bilingual related-language result on reused dev data,
+not a robust victory for the original three-auxiliary multilingual method.
+Changing auxiliary composition also changes the specific training examples;
+these results cannot identify Japanese or Syrian Arabic as individually harmful.
+
+### Error mechanism: a strong final-epoch figurative bias
+
+Across 57 idiom–seed pairs, additive multilingual gets 22 pairs fully correct
+and predicts **figurative for both readings in 32 pairs**. The matched target
+control gets 38 pairs correct, with only nine all-figurative pairs. This is a
+measured decision-pattern shift, rather than a metric computation error.
+
+For seed 29, multilingual dev paired accuracy moves **5.3 → 68.4 → 26.3%**.
+At epoch 3, figurative recall reaches 100%, while literal recall falls to 26.3%.
+Training loss rises from 0.569 to 0.710 between epochs 2 and 3; this case should
+not be described as monotonically decreasing training loss with overfitting.
+The final checkpoint still orders the figurative context above the literal
+context in 89.5% of idioms. An oracle common threshold raises paired accuracy
+to 63.2%, below the matched target control's actual 73.7%. The oracle uses dev
+labels and is only a diagnostic upper bound; it is neither a trained calibrator
+nor an improvement to claim. Both decision offset and inadequate separation
+can contribute, and changing a threshold alone does not account for the gap.
+
+A fresh original-budget A40 target-only reference averages 57.9% dev, versus
+64.9% for the earlier full-A30 reference. Initialization hashes match, but
+predictions differ. Do not pool these hardware settings or attribute their
+between-study difference to a training intervention. All primary comparisons
+above use A40 controls from this same study.
+
+The [audit](gpu/additive/audit.json) checks **45 checkpoint metrics and 1,710
+prediction records**, all finite scores/argmaxes, matched batch label counts,
+initialization, hardware/software, and exact shared curriculum prefixes.
+[Exact results](gpu/additive/summary.csv), [contrasts](gpu/additive/comparisons.csv),
+[decision margins](gpu/additive/decision_margins.csv),
+[38-row dev review](gpu/additive/dev_error_review.csv), and
+[final adapter paths](gpu/additive/checkpoints.csv) are available for the team.
+
+![Full-target-coverage development results](gpu/additive/additive_comparison.png)
+
+### Final planned follow-up: separated pretraining
+
+A [fixed six-run protocol](gpu/staged/protocol.json) tests three auxiliary-only
+warmup epochs followed by three full-target epochs, with a fresh AdamW optimizer
+and target-stage LR `1e-4`. The matched target-only control uses target-core
+warmup and the identical phase schedule, reset, update count, and label order.
+The protocol was declared after inspecting the first two additive seeds;
+its fixed endpoint is epoch-6 dev, with no new test evaluation or further
+adaptive configuration search. All runs use full A40 and stay in this project.
+Results will be appended after all six runs and optimizer-state audits finish.

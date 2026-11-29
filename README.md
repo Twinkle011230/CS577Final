@@ -12,7 +12,7 @@ The original Colab experiment is in [CS_577.ipynb](CS_577.ipynb). Ke's debugging
 and interpretation follow-up is in [reports/debugging_report.md](reports/debugging_report.md),
 with reproducible tables in [reports/analysis](reports/analysis).
 
-The latest follow-up completed **39 training runs and 15 locked test evaluations**.
+The loss/batching follow-up completed **39 training runs and 15 locked test evaluations**.
 Javanese multilingual test paired accuracy improves from 64.9% to **75.4%**
 against fresh full-A30 controls, but it does not establish superiority over
 target-only: the fresh original, matched-recipe, and dev-tuned target-only
@@ -31,6 +31,20 @@ epochs followed by one target-only epoch. All use candidate CE at LR `2e-4`.
 Main groups match 57 updates, row budgets, and per-update label counts; the
 100-row reference retains the original 39-update budget. All new groups use full
 A40, with seeds 17/29/43 and an epoch-3 **dev-only** endpoint.
+
+All **15 runs are complete and audited**. Mean dev paired accuracy: target-only
+100 rows **57.9%**, target-only 150 rows **66.7%**, additive multilingual
+**38.6%**, Sundanese-only auxiliary **70.2%**, and target finish **45.6%**.
+The related-language arm has a small numerical lead, but its +3.5-point
+difference from the matched control is inconsistent across seeds; it is not
+a demonstrated win for the original three-language auxiliary mixture.
+See the [results](reports/gpu/additive/summary.csv) and
+[full interpretation](reports/debugging_report.md).
+
+A final [six-run staged follow-up](reports/gpu/staged/protocol.json) separates
+auxiliary pretraining from full-target training with a fresh optimizer and
+lower target LR. Its results are pending; the same handoff notebook will be
+updated once every fixed epoch-6 dev endpoint is verified.
 
 Live training manifests are in `reports/gpu/additive/manifests_aligned/`.
 The earlier `manifests/` preserve the initial unaligned declaration; those runs
