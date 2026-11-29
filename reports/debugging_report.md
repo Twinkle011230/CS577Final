@@ -2,11 +2,9 @@
 
 Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
 
-An additional controlled batching/objective experiment and predeclared
-follow-ups are currently running. Their protocols are in
-[reports/gpu/interventions](gpu/interventions/protocol.json); the completed
-results below remain the earlier audit and mixture study until the new run
-is fully verified.
+The 24-run controlled batching/objective experiment is complete and reported
+below. Its predeclared paired-batch and six-epoch follow-ups are running;
+the final locked test comparison has not started.
 
 The archived experiment supports successful task adaptation, but does not
 establish that replacing target examples with auxiliary languages improves
@@ -23,8 +21,9 @@ setting over `1e-4` and `5e-5` at the same budget. A subsequent **22-run**
 multilingual mixture experiment did not find a stable improvement over fresh
 target-only controls. The frozen 76% target mixture was 5.3 points below
 target-only for UAE Arabic and 2.6 points below for Javanese on the additional
-training seeds, evaluated on dev. Batch-level label imbalance is a concrete
-next training hypothesis; its causal effect has not yet been tested.
+training seeds, evaluated on dev. The subsequent 24-run factorial improves
+multilingual dev accuracy through batch and loss changes, but target-only
+also improves; none of its four recipes has positive mean multilingual transfer.
 
 ### What the original results say
 
@@ -371,3 +370,96 @@ The Slurm runner, package pins, and reproduction commands are in the
 inside this project directory. Original artifacts are preserved. The team's
 report should retain the original experiment as primary and label this work as
 exploratory debugging with AI assistance and subsequent human verification.
+
+
+### Controlled training interventions: completed 24-run factorial
+
+This follow-up targets Javanese, where the original sentence decline was
+largest. It changes training mechanics while preserving each original training
+manifest, prompt, candidate labels, independent prediction rule, and dev split.
+All four recipes are run for both target-only and multilingual at seeds 17,
+29, and 43. The endpoint is epoch 3, not the best checkpoint for each seed.
+LR remains `2e-4`, LoRA rank 8 / alpha 16 / dropout .05, with 100 rows and
+13 optimizer updates per epoch. All 24 primary runs use full NVIDIA A30 GPUs.
+
+The two factors are:
+
+- **Batch construction:** the original random-row shuffle, or four literal
+  and four figurative rows in each full batch, with two of each in the tail.
+  Every row is presented exactly once each epoch in either policy.
+- **Loss:** the original SFT loss on the correct label, or cross-entropy over
+  the two candidate scores. For candidate score `s(c)`, equal to the mean
+  token log probability used at inference, the new loss is
+  `-s(correct) + logsumexp(s(literal), s(figurative))`. It directly trains the
+  score comparison. It requires two forwards per row, versus one for SFT;
+  target-only receives the same compute as multilingual within each recipe.
+
+Mean **dev paired accuracy**, with the three individual seeds retained in
+[summary.csv](gpu/interventions/summary.csv):
+
+| Training recipe, 3 epochs | Target-only | Multilingual | Multilingual minus matched target-only |
+| --- | ---: | ---: | ---: |
+| SFT, random batches | 50.9% | 50.9% | 0.0 pp |
+| SFT, balanced labels | 71.9% | 59.6% | −12.3 pp |
+| Candidate CE, random batches | 64.9% | 61.4% | −3.5 pp |
+| Candidate CE, balanced labels | 63.2% | 57.9% | −5.3 pp |
+
+![Every seed in the controlled factorial](gpu/interventions/factorial_accuracy.png)
+
+Balanced batching improves SFT multilingual by 8.8 points, but improves
+SFT target-only by 21.1 points. Changing only the loss improves multilingual
+by 10.5 points, with gains of 10.5, 15.8, and 5.3 points on the three seeds;
+target-only improves by 14.0 points. These are useful training improvements,
+but the multilingual data does not produce a positive mean transfer effect
+under any of the four recipes. Combining both interventions is worse for
+multilingual than either alone. The dev bootstrap interval for balanced-SFT
+transfer is [−26.3, −1.8] points; the other three intervals cross zero. These
+are descriptive intervals after exploratory tuning on only 19 dev idioms,
+with the three training seeds fixed, not independent confirmatory tests.
+
+The controls also weaken the simple last-batch explanation. Random-SFT
+multilingual seed 29 predicts literal for every dev example at epoch 1.
+With globally balanced batches it instead predicts figurative for every dev
+example at epoch 1. Thus removing global batch-label imbalance is not sufficient
+to prevent collapse. Candidate CE with random batches has three checkpoints
+with zero recall for one class, despite improving all three final multilingual
+results. See the [curves](gpu/interventions/factorial_epochs.png),
+[stability diagnostics](gpu/interventions/stability.csv), and
+[matched effects](gpu/interventions/paired_effects.csv).
+
+Decision margins help distinguish the failure modes. An idiom has correct
+relative ordering if its figurative sentence receives a higher figurative-minus-
+literal score than its literal sentence. Original multilingual averages 82.5%
+on this diagnostic, despite 50.9% paired accuracy; candidate CE reaches 84.2%
+and 61.4%, respectively. Choosing one oracle threshold per adapter, shared across
+its idioms, and averaging seeds gives 57.9% for original multilingual and 64.9%
+for candidate CE on these same dev labels. Thus the CE improvement includes better separation under a
+common threshold and better placement of the actual zero threshold; it is not
+simply proof of acquiring substantially more idiom knowledge. These oracle
+threshold values are diagnostic upper bounds using evaluated labels, **not**
+deployable accuracy estimates. Headline results keep the original independent
+argmax classifier. [Decision margins](gpu/interventions/decision_margins.csv)
+include every checkpoint.
+
+All **72** checkpoint metrics were recomputed from their predictions. All
+training rows, 13-step epochs, actual batch-label counts, manifest hashes, and
+dev row identities were checked. Adapter initialization and CPU/CUDA RNG hashes
+match across all eight recipes/conditions within each seed. The frozen
+[factorial selection](gpu/interventions/selection.json) chooses random batches
+with candidate CE for the separately declared six-epoch follow-up; it was
+committed before that follow-up was submitted. Complete-idiom batching is a
+separate predeclared experiment and does not alter this selection rule.
+
+A resource check also found substantial environment sensitivity. Three runs
+were repeated on A30 MIG slices with the same initialization/RNG and batching.
+Relative to full A30, final dev paired accuracy changed by +10.5 points for
+seed-17 target-only SFT, 0.0 for seed-17 multilingual SFT, and +5.3 for seed-29
+target-only balanced candidate CE. Earlier trajectories differ more, despite
+PyTorch deterministic algorithms being enabled. GPU partition and allocated CPU
+resources differed; this does not isolate a particular kernel or numerical cause,
+nor explain the original within-environment multilingual decline. The MIG
+results are kept **outside** every primary method comparison. Full A30 capacity
+returned, so all primary runs retained the original hardware plan. See the
+[bridge protocol](gpu/interventions/hardware_bridge_protocol.json),
+[measured differences](gpu/interventions/repeatability.csv), and
+[job history](gpu/interventions/job_history.json).
