@@ -1,0 +1,9 @@
+{
+  "literal_accuracy": 0.6842105263157895,
+  "figurative_accuracy": 0.6842105263157895,
+  "balanced_accuracy": 0.6842105263157895,
+  "macro_f1": 0.6842105263157895,
+  "paired_accuracy": 0.42105263157894735,
+  "invalid_predictions": 0,
+  "idioms": 19
+}

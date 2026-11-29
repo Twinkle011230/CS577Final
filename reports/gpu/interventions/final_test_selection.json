@@ -1,0 +1,110 @@
+{
+  "selected": {
+    "recipe": "random_discriminative_ep3",
+    "batching": "random",
+    "objective": "discriminative",
+    "epochs": 3,
+    "stage": "factorial",
+    "tasks_file": "factorial_tasks.json",
+    "paired_accuracy": 0.6140350877192983,
+    "balanced_accuracy": 0.7807017543859649,
+    "target_only_paired_accuracy": 0.6491228070175439,
+    "target_only_balanced_accuracy": 0.7807017543859649,
+    "forward_calls": 600
+  },
+  "best_target_only": {
+    "recipe": "balanced_sft_ep3",
+    "batching": "balanced",
+    "objective": "sft",
+    "epochs": 3,
+    "stage": "factorial",
+    "tasks_file": "factorial_tasks.json",
+    "paired_accuracy": 0.5964912280701754,
+    "balanced_accuracy": 0.7807017543859649,
+    "target_only_paired_accuracy": 0.7192982456140351,
+    "target_only_balanced_accuracy": 0.8245614035087719,
+    "forward_calls": 300
+  },
+  "ranking": [
+    {
+      "recipe": "random_discriminative_ep3",
+      "batching": "random",
+      "objective": "discriminative",
+      "epochs": 3,
+      "stage": "factorial",
+      "tasks_file": "factorial_tasks.json",
+      "paired_accuracy": 0.6140350877192983,
+      "balanced_accuracy": 0.7807017543859649,
+      "target_only_paired_accuracy": 0.6491228070175439,
+      "target_only_balanced_accuracy": 0.7807017543859649,
+      "forward_calls": 600
+    },
+    {
+      "recipe": "balanced_sft_ep3",
+      "batching": "balanced",
+      "objective": "sft",
+      "epochs": 3,
+      "stage": "factorial",
+      "tasks_file": "factorial_tasks.json",
+      "paired_accuracy": 0.5964912280701754,
+      "balanced_accuracy": 0.7807017543859649,
+      "target_only_paired_accuracy": 0.7192982456140351,
+      "target_only_balanced_accuracy": 0.8245614035087719,
+      "forward_calls": 300
+    },
+    {
+      "recipe": "balanced_discriminative_ep3",
+      "batching": "balanced",
+      "objective": "discriminative",
+      "epochs": 3,
+      "stage": "factorial",
+      "tasks_file": "factorial_tasks.json",
+      "paired_accuracy": 0.5789473684210527,
+      "balanced_accuracy": 0.7456140350877193,
+      "target_only_paired_accuracy": 0.631578947368421,
+      "target_only_balanced_accuracy": 0.7719298245614035,
+      "forward_calls": 600
+    },
+    {
+      "recipe": "random_sft_ep3",
+      "batching": "random",
+      "objective": "sft",
+      "epochs": 3,
+      "stage": "factorial",
+      "tasks_file": "factorial_tasks.json",
+      "paired_accuracy": 0.5087719298245614,
+      "balanced_accuracy": 0.7456140350877193,
+      "target_only_paired_accuracy": 0.5087719298245614,
+      "target_only_balanced_accuracy": 0.7280701754385964,
+      "forward_calls": 300
+    },
+    {
+      "recipe": "random_discriminative_ep6",
+      "batching": "random",
+      "objective": "discriminative",
+      "epochs": 6,
+      "stage": "longer",
+      "tasks_file": "longer_tasks.json",
+      "paired_accuracy": 0.49122807017543857,
+      "balanced_accuracy": 0.7105263157894737,
+      "target_only_paired_accuracy": 0.5789473684210527,
+      "target_only_balanced_accuracy": 0.7719298245614035,
+      "forward_calls": 1200
+    },
+    {
+      "recipe": "paired_sft_ep3",
+      "batching": "paired",
+      "objective": "sft",
+      "epochs": 3,
+      "stage": "paired",
+      "tasks_file": "paired_tasks.json",
+      "paired_accuracy": 0.42105263157894735,
+      "balanced_accuracy": 0.6754385964912281,
+      "target_only_paired_accuracy": 0.6140350877192983,
+      "target_only_balanced_accuracy": 0.7631578947368421,
+      "forward_calls": 300
+    }
+  ],
+  "protocol_sha256": "7215cd7ca4f6ae05c388c4800569d0d3afa2d1d6f625db2324f6de8a19b0893f",
+  "test_evaluated_at_freeze": false
+}

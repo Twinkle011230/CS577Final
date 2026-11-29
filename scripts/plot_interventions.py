@@ -28,6 +28,8 @@ def read(name):
 def save(fig,name):
     fig.savefig(ROOT/f"{name}.png",dpi=180,bbox_inches="tight")
     fig.savefig(ROOT/f"{name}.svg",bbox_inches="tight")
+    svg=ROOT/f"{name}.svg"
+    svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines())+"\n")
     plt.close(fig)
 
 

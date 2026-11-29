@@ -45,6 +45,8 @@ def main():
     fig.tight_layout()
     for extension in ("png","svg"):
         fig.savefig(ROOT/f"locked_test_comparison.{extension}",dpi=180,bbox_inches="tight")
+    svg=ROOT/"locked_test_comparison.svg"
+    svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines())+"\n")
 
 
 if __name__=="__main__":main()

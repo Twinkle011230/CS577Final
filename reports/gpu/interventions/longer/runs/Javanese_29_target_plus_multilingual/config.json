@@ -1,0 +1,56 @@
+{
+  "target": "Javanese",
+  "seed": 29,
+  "condition": "target_plus_multilingual",
+  "learning_rate": 0.0002,
+  "epochs": 6,
+  "batch_size": 8,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "schedule": "constant",
+  "batching": "random",
+  "objective": "discriminative",
+  "deterministic": true,
+  "train_sha256": "4ab4a1627145539221570bdc04ac98d7026a8bb9588f3f914fe5e4fdedc6546e",
+  "dev_sha256": "876668ad94f4e6062d2b765103178ea0a071e90bb15b451912c793ba2839236b",
+  "environment": {
+    "model": "google/gemma-3-4b-it",
+    "expected_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "local_checkpoint_revision_verified": true,
+    "gpu": "NVIDIA A30",
+    "compute_dtype": "torch.bfloat16",
+    "allocator": "expandable_segments:True",
+    "label_ids": {
+      "literal": [
+        82951
+      ],
+      "figurative": [
+        75010,
+        1280
+      ]
+    },
+    "label_token_counts": {
+      "literal": 1,
+      "figurative": 2
+    },
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "notebook_sha256": "fc5d23cc4b84712bb4437b0f6487d982ee8316ed6fa3a3c3585a8a4a8f7788e5",
+    "runner_sha256": "8f640bcd1f1f09cf304becce0878735e9203e4880fc73bfebe92dc3f4f5d94ff",
+    "deterministic_algorithms": true,
+    "gpu_total_memory_gib": 23.596923828125,
+    "slurm_job_id": "496730",
+    "slurm_nodes": "scholar-h000",
+    "cublas_workspace": ":4096:8",
+    "cuda_version": "13.0",
+    "batching_implementation_sha256": "027d73be60b20edd01113f3cf5137cbaa6fc3e8d555d48a0981bd9cc93fbc011"
+  }
+}

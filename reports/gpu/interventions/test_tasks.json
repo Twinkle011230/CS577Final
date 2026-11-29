@@ -1,0 +1,137 @@
+[
+  {
+    "recipe": "random_discriminative_ep3",
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_17_target_only_random_discriminative/Javanese/17/target_only/lr_0.0002_01c1615342b2/config.json",
+    "checkpoint": "experiments/interventions/Javanese_17_target_only_random_discriminative/Javanese/17/target_only/lr_0.0002_01c1615342b2/epoch_3",
+    "output": "experiments/locked_test/random_discriminative_ep3/17/target_only"
+  },
+  {
+    "recipe": "random_discriminative_ep3",
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "training_config": "experiments/interventions/Javanese_17_target_plus_multilingual_random_discriminative/Javanese/17/target_plus_multilingual/lr_0.0002_6d7d85fad547/config.json",
+    "checkpoint": "experiments/interventions/Javanese_17_target_plus_multilingual_random_discriminative/Javanese/17/target_plus_multilingual/lr_0.0002_6d7d85fad547/epoch_3",
+    "output": "experiments/locked_test/random_discriminative_ep3/17/target_plus_multilingual"
+  },
+  {
+    "recipe": "random_discriminative_ep3",
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_29_target_only_random_discriminative/Javanese/29/target_only/lr_0.0002_aaa7fcabba7a/config.json",
+    "checkpoint": "experiments/interventions/Javanese_29_target_only_random_discriminative/Javanese/29/target_only/lr_0.0002_aaa7fcabba7a/epoch_3",
+    "output": "experiments/locked_test/random_discriminative_ep3/29/target_only"
+  },
+  {
+    "recipe": "random_discriminative_ep3",
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_plus_multilingual",
+    "training_config": "experiments/interventions/Javanese_29_target_plus_multilingual_random_discriminative/Javanese/29/target_plus_multilingual/lr_0.0002_96bfabedac6a/config.json",
+    "checkpoint": "experiments/interventions/Javanese_29_target_plus_multilingual_random_discriminative/Javanese/29/target_plus_multilingual/lr_0.0002_96bfabedac6a/epoch_3",
+    "output": "experiments/locked_test/random_discriminative_ep3/29/target_plus_multilingual"
+  },
+  {
+    "recipe": "random_discriminative_ep3",
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_43_target_only_random_discriminative/Javanese/43/target_only/lr_0.0002_ee10eebdbf84/config.json",
+    "checkpoint": "experiments/interventions/Javanese_43_target_only_random_discriminative/Javanese/43/target_only/lr_0.0002_ee10eebdbf84/epoch_3",
+    "output": "experiments/locked_test/random_discriminative_ep3/43/target_only"
+  },
+  {
+    "recipe": "random_discriminative_ep3",
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_plus_multilingual",
+    "training_config": "experiments/interventions/Javanese_43_target_plus_multilingual_random_discriminative/Javanese/43/target_plus_multilingual/lr_0.0002_89959ded8728/config.json",
+    "checkpoint": "experiments/interventions/Javanese_43_target_plus_multilingual_random_discriminative/Javanese/43/target_plus_multilingual/lr_0.0002_89959ded8728/epoch_3",
+    "output": "experiments/locked_test/random_discriminative_ep3/43/target_plus_multilingual"
+  },
+  {
+    "recipe": "random_sft_ep3",
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_17_target_only_random_sft/Javanese/17/target_only/lr_0.0002_3a952949a660/config.json",
+    "checkpoint": "experiments/interventions/Javanese_17_target_only_random_sft/Javanese/17/target_only/lr_0.0002_3a952949a660/epoch_3",
+    "output": "experiments/locked_test/random_sft_ep3/17/target_only"
+  },
+  {
+    "recipe": "random_sft_ep3",
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "training_config": "experiments/interventions/Javanese_17_target_plus_multilingual_random_sft/Javanese/17/target_plus_multilingual/lr_0.0002_31914b6c3133/config.json",
+    "checkpoint": "experiments/interventions/Javanese_17_target_plus_multilingual_random_sft/Javanese/17/target_plus_multilingual/lr_0.0002_31914b6c3133/epoch_3",
+    "output": "experiments/locked_test/random_sft_ep3/17/target_plus_multilingual"
+  },
+  {
+    "recipe": "random_sft_ep3",
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_29_target_only_random_sft/Javanese/29/target_only/lr_0.0002_1210e3b1f0e3/config.json",
+    "checkpoint": "experiments/interventions/Javanese_29_target_only_random_sft/Javanese/29/target_only/lr_0.0002_1210e3b1f0e3/epoch_3",
+    "output": "experiments/locked_test/random_sft_ep3/29/target_only"
+  },
+  {
+    "recipe": "random_sft_ep3",
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_plus_multilingual",
+    "training_config": "experiments/interventions/Javanese_29_target_plus_multilingual_random_sft/Javanese/29/target_plus_multilingual/lr_0.0002_2ba1f1e7f946/config.json",
+    "checkpoint": "experiments/interventions/Javanese_29_target_plus_multilingual_random_sft/Javanese/29/target_plus_multilingual/lr_0.0002_2ba1f1e7f946/epoch_3",
+    "output": "experiments/locked_test/random_sft_ep3/29/target_plus_multilingual"
+  },
+  {
+    "recipe": "random_sft_ep3",
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_43_target_only_random_sft/Javanese/43/target_only/lr_0.0002_a5dbdd99226d/config.json",
+    "checkpoint": "experiments/interventions/Javanese_43_target_only_random_sft/Javanese/43/target_only/lr_0.0002_a5dbdd99226d/epoch_3",
+    "output": "experiments/locked_test/random_sft_ep3/43/target_only"
+  },
+  {
+    "recipe": "random_sft_ep3",
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_plus_multilingual",
+    "training_config": "experiments/interventions/Javanese_43_target_plus_multilingual_random_sft/Javanese/43/target_plus_multilingual/lr_0.0002_0c9a704ecfe7/config.json",
+    "checkpoint": "experiments/interventions/Javanese_43_target_plus_multilingual_random_sft/Javanese/43/target_plus_multilingual/lr_0.0002_0c9a704ecfe7/epoch_3",
+    "output": "experiments/locked_test/random_sft_ep3/43/target_plus_multilingual"
+  },
+  {
+    "recipe": "balanced_sft_ep3",
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_17_target_only_balanced_sft/Javanese/17/target_only/lr_0.0002_7916ef6ece39/config.json",
+    "checkpoint": "experiments/interventions/Javanese_17_target_only_balanced_sft/Javanese/17/target_only/lr_0.0002_7916ef6ece39/epoch_3",
+    "output": "experiments/locked_test/balanced_sft_ep3/17/target_only"
+  },
+  {
+    "recipe": "balanced_sft_ep3",
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_29_target_only_balanced_sft/Javanese/29/target_only/lr_0.0002_24a036160960/config.json",
+    "checkpoint": "experiments/interventions/Javanese_29_target_only_balanced_sft/Javanese/29/target_only/lr_0.0002_24a036160960/epoch_3",
+    "output": "experiments/locked_test/balanced_sft_ep3/29/target_only"
+  },
+  {
+    "recipe": "balanced_sft_ep3",
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_43_target_only_balanced_sft/Javanese/43/target_only/lr_0.0002_204d41b7fe0f/config.json",
+    "checkpoint": "experiments/interventions/Javanese_43_target_only_balanced_sft/Javanese/43/target_only/lr_0.0002_204d41b7fe0f/epoch_3",
+    "output": "experiments/locked_test/balanced_sft_ep3/43/target_only"
+  }
+]
