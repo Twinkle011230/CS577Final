@@ -10,11 +10,13 @@ ROOT=Path("reports/gpu/interventions")
 
 def main():
     batches,summary=[],[]
+    initializations=defaultdict(set)
     tasks=sum([json.loads((ROOT/name).read_text()) for name in ("factorial_tasks.json","paired_tasks.json")],[])
     for task in tasks:
         paths=list(Path(task["output"]).rglob("batches.json"))
         assert len(paths)==1,task
         logs=json.loads(paths[0].read_text())
+        initializations[task["seed"]].add(paths[0].with_name("initialization.json").read_text())
         assert len(logs)==39,task
         data=read_jsonl(Path("midi_manifests")/f"{task['target']}_{task['seed']}_{task['condition']}.jsonl")
         totals=Counter()
@@ -39,6 +41,7 @@ def main():
             language_imbalance_fraction=totals["within_language_label_imbalance"]/totals["rows"]))
     write_csv(ROOT/"language_batch_audit.csv",batches)
     write_csv(ROOT/"language_batch_summary.csv",summary)
+    assert all(len(values)==1 for values in initializations.values()),"Initialization differs across factorial/paired-batch comparisons"
     print(f"Audited {len(batches)} actual optimizer updates across {len(tasks)} runs.")
 
 

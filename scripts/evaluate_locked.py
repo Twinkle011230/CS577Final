@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Slurm-only evaluation of frozen checkpoint paths, with a dev reload gate."""
 import hashlib
+from importlib.metadata import version
 import json
 import os
 from pathlib import Path
@@ -36,6 +37,10 @@ def main():
     torch.backends.cudnn.benchmark=False
     torch.backends.cudnn.deterministic=True
     config=json.loads(Path(task["training_config"]).read_text())
+    for key in ("target","seed","condition"):
+        assert config[key]==task[key]
+    assert task["recipe"]==f"{config['batching']}_{config['objective']}_ep{config['epochs']}"
+    assert all(version(package)==pinned for package,pinned in config["environment"]["packages"].items())
     assert config["environment"]["gpu"]==gpu
     assert config["environment"]["compute_dtype"]=="torch.bfloat16"
     source=config["environment"]["model"]
@@ -62,6 +67,8 @@ def main():
         max_absolute_score_difference=max(abs(a["label_scores"][l]-b["label_scores"][l]) for a,b in zip(stored,rows) for l in label_ids))
     metadata=dict(task=task,revision=revision,gpu=gpu,slurm_job_id=os.environ["SLURM_JOB_ID"],
         adapter_sha256=hashlib.sha256((checkpoint/"adapter/adapter_model.safetensors").read_bytes()).hexdigest(),
+        training_config_sha256=hashlib.sha256(Path(task["training_config"]).read_bytes()).hexdigest(),
+        notebook_sha256=hashlib.sha256(Path("CS_577.ipynb").read_bytes()).hexdigest(),
         tasks_sha256=hashlib.sha256(tasks_path.read_bytes()).hexdigest(),dev_reload=check)
     (destination/"metadata.json").write_text(json.dumps(metadata,indent=2)+"\n")
     if check["prediction_flips"]:raise RuntimeError("Dev reload changed predictions; stopped before reading/scoring test")

@@ -463,3 +463,41 @@ returned, so all primary runs retained the original hardware plan. See the
 [bridge protocol](gpu/interventions/hardware_bridge_protocol.json),
 [measured differences](gpu/interventions/repeatability.csv), and
 [job history](gpu/interventions/job_history.json).
+
+
+### Complete-idiom batching: a rejected follow-up
+
+Global label balance still permits within-language imbalance in multilingual
+updates. In seed 29, for example, the sum over batches/languages of
+`abs(literal_count - figurative_count)` falls only from 142 to 128 over 300
+row presentations when moving from random to globally balanced batches;
+for target-only it falls from 68 to zero. We therefore tested complete idiom
+pairs in each batch: four pairs per full batch, two in the tail, keeping
+100 rows and 13 updates per epoch. This guarantees label balance separately
+for every language in every update. Six additional SFT runs use both original
+data conditions and all three seeds at the same LR and three-epoch endpoint.
+
+| SFT batch policy | Target-only dev paired | Multilingual dev paired |
+| --- | ---: | ---: |
+| Original random | 50.9% | 50.9% |
+| Global label balance | 71.9% | 59.6% |
+| Complete idiom pairs | 61.4% | 42.1% |
+
+The paired multilingual runs score 42.1%, 36.8%, and 47.4% on seeds 17, 29,
+and 43: all worse than their original random-batch counterparts. This
+intervention should **not** be adopted. Its multilingual figurative recall
+rises to 82.5%, but literal recall falls to 52.6%; improving one reading alone
+does not solve paired disambiguation. Complete pairing changes sample order,
+within-idiom grouping, and language-label balance together, so this does not
+prove language imbalance is helpful. It does show that enforcing these balance
+constraints is not a sufficient fix under the tested SFT recipe.
+
+All 18 additional checkpoint metrics were recomputed. The actual batch audit
+covers **1,170 optimizer updates across 30 factorial/paired runs**, verifies
+every paired batch's complete idioms and zero within-language label imbalance,
+and checks identical initialization/RNG within seed across both experiments.
+The [paired protocol](gpu/interventions/paired_protocol.json),
+[results](gpu/interventions/paired/summary.csv),
+[matched differences](gpu/interventions/paired/effects.csv), and
+[batch audit](gpu/interventions/language_batch_summary.csv) retain the negative
+results alongside the improvements.

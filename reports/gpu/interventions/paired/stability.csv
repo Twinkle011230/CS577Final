@@ -1,0 +1,3 @@
+condition,batching,objective,checkpoints,zero_recall_checkpoints,mean_absolute_recall_gap,final_paired_seed_stdev
+target_only,paired,sft,9,1,0.3859649122807018,0.12154742509255281
+target_plus_multilingual,paired,sft,9,1,0.33918128654970764,0.05263157894736842
