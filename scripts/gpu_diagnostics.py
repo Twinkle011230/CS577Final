@@ -13,6 +13,7 @@ import sys
 from analyze_saved_runs import read_jsonl, metrics, write_csv
 from notebook_functions import load_functions
 from training_interventions import make_batches
+from training_phases import phase_plan, optimizer_steps
 
 MODEL = "google/gemma-3-4b-it"
 
@@ -34,6 +35,8 @@ def args_parser():
                             "target_repeat150", "additive_multilingual", "additive_related", "multilingual_target_finish"])
     p.add_argument("--learning-rates", type=float, nargs="+", default=[2e-4, 1e-4, 5e-5])
     p.add_argument("--epochs", type=int, default=3)
+    p.add_argument("--epoch-learning-rates", type=float, nargs="+")
+    p.add_argument("--reset-optimizer-epochs", type=int, nargs="+", default=[])
     p.add_argument("--batching", choices=["random", "balanced", "paired"], default="random")
     p.add_argument("--objective", choices=["sft", "discriminative"], default="sft")
     p.add_argument("--deterministic", action="store_true")
@@ -41,6 +44,10 @@ def args_parser():
 
 
 def main(args):
+    if args.epoch_learning_rates is not None and len(args.learning_rates) != 1:
+        raise ValueError("An epoch learning-rate plan requires exactly one base learning rate")
+    for base_lr in args.learning_rates:
+        phase_plan(args.epochs, base_lr, args.epoch_learning_rates, args.reset_optimizer_epochs)
     from huggingface_hub import get_token, hf_hub_download
     revision = (args.data / "gemma3/model_revision.txt").read_text().strip()
     if args.local_model:
@@ -89,6 +96,7 @@ def main(args):
         slurm_job_id=os.environ.get("SLURM_JOB_ID"), slurm_nodes=os.environ.get("SLURM_JOB_NODELIST"),
         cublas_workspace=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),
         cuda_version=torch.version.cuda,
+        phase_implementation_sha256=hashlib.sha256(Path(__file__).with_name("training_phases.py").read_bytes()).hexdigest(),
         batching_implementation_sha256=hashlib.sha256(Path(__file__).with_name("training_interventions.py").read_bytes()).hexdigest())
     args.output.mkdir(parents=True, exist_ok=True)
 
@@ -170,9 +178,11 @@ def main(args):
         epoch_encoded = [[(ns["encode_prompt"](tokenizer, r), label_ids[r["label"]]) for r in rows]
                          for rows in epoch_rows]
         for lr in args.learning_rates:
+            epoch_lrs, reset_epochs = phase_plan(args.epochs, lr, args.epoch_learning_rates, args.reset_optimizer_epochs)
             config = dict(target=args.target, seed=args.seed, condition=condition, learning_rate=lr,
                           epochs=args.epochs, batch_size=8, rank=8, alpha=16, dropout=.05,
-                          weight_decay=.01, max_grad_norm=1., schedule="constant",
+                          weight_decay=.01, max_grad_norm=1., schedule="per_epoch" if args.epoch_learning_rates is not None else "constant",
+                          epoch_learning_rates=epoch_lrs, reset_optimizer_epochs=reset_epochs,
                           batching=args.batching, objective=args.objective, deterministic=args.deterministic,
                           train_sha256=hashlib.sha256(train_path.read_bytes()).hexdigest(),
                           dev_sha256=hashlib.sha256((args.data / f"{args.target}_dev.jsonl").read_bytes()).hexdigest(),
@@ -206,6 +216,14 @@ def main(args):
             optimizer = torch.optim.AdamW(trainable, lr=lr, weight_decay=.01)
             rng, logs, batch_logs = random.Random(args.seed), [], []
             for epoch in range(1, args.epochs + 1):
+                epoch_lr = epoch_lrs[epoch-1]
+                reset_optimizer = epoch in reset_epochs
+                if reset_optimizer:
+                    optimizer = torch.optim.AdamW(trainable, lr=epoch_lr, weight_decay=.01)
+                else:
+                    for group in optimizer.param_groups:
+                        group["lr"] = epoch_lr
+                steps_before = optimizer_steps(optimizer)
                 rows, encoded = epoch_rows[epoch-1], epoch_encoded[epoch-1]
                 model.train()  # Evaluation switches to eval mode; restore dropout for every epoch.
                 batches = make_batches(rows, rng, args.batching)
@@ -242,7 +260,9 @@ def main(args):
                 checkpoint = destination / f"epoch_{epoch}"
                 _, scores = evaluate(model, checkpoint)
                 model.save_pretrained(checkpoint / "adapter")
-                log = dict(target=args.target, seed=args.seed, condition=condition, lr=lr, epoch=epoch,
+                log = dict(target=args.target, seed=args.seed, condition=condition, lr=epoch_lr, epoch=epoch,
+                    optimizer_reset=reset_optimizer, optimizer_steps_before=steps_before,
+                    optimizer_steps_after=optimizer_steps(optimizer),
                     batching=args.batching, objective=args.objective,
                     train_loss=sum(losses)/len(losses), prompt_tokens_per_epoch=sum(len(p) for p, _ in encoded),
                     peak_reserved_gib=torch.cuda.max_memory_reserved()/2**30,
