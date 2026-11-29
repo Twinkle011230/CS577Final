@@ -2,9 +2,9 @@
 
 Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
 
-The 24-run controlled batching/objective experiment and six-run paired-batch
-follow-up are complete and reported below. The predeclared six-epoch follow-up
-is running; the final locked test comparison has not started.
+All 39 new training runs are complete: 24 factorial, six paired-batch, six
+longer-training, and three separate hardware-bridge runs. The final locked
+test comparison is running; its configuration and checkpoints are frozen.
 
 The archived experiment supports successful task adaptation, but does not
 establish that replacing target examples with auxiliary languages improves
@@ -501,3 +501,64 @@ The [paired protocol](gpu/interventions/paired_protocol.json),
 [matched differences](gpu/interventions/paired/effects.csv), and
 [batch audit](gpu/interventions/language_batch_summary.csv) retain the negative
 results alongside the improvements.
+
+
+### Training longer: lower training loss, worse development performance
+
+The factorial selected random batches with candidate CE, before the
+six-epoch follow-up began. Six new runs keep that recipe and both original
+data conditions, doubling the budget for both sides from 300 to 600 row
+presentations and from 39 to 78 optimizer updates. The endpoint was fixed
+at epoch 6; epochs 4/5 were diagnostic.
+
+| Candidate CE with random batches | Target-only dev paired | Multilingual dev paired |
+| --- | ---: | ---: |
+| Epoch 3 | 64.9% | 61.4% |
+| Epoch 6 | 57.9% | 49.1% |
+
+Multilingual declines on **all three seeds**: 63.2 → 42.1%, 63.2 → 52.6%,
+and 57.9 → 52.6%, averaging −12.3 points. Target-only averages −7.0 points.
+Mean training loss nevertheless falls from 0.448 to 0.051 for multilingual
+and from 0.504 to 0.014 for target-only. This rules out assuming that the
+three-epoch result simply needs more updates under this recipe. It supports
+stopping earlier and tracking held-out performance, rather than optimizing
+training loss alone. It does not prove every longer schedule or smaller LR
+would fail.
+
+![The complete six-epoch trajectories](gpu/interventions/longer_epochs.png)
+
+The first three epochs of all six fresh runs **exactly reproduce** their
+factorial references: identical losses, candidate scores, and predictions
+across 18 checkpoints / 684 dev row predictions. Unlike the MIG bridge,
+these comparisons hold the full-A30 execution configuration fixed. Thus
+this duration comparison starts from verified identical trajectories.
+All 36 checkpoint metrics were recomputed. See the
+[duration effects](gpu/interventions/longer/duration_effects.csv),
+[summary](gpu/interventions/longer/summary.csv), and
+[repeatability check](gpu/interventions/longer/epoch3_repeatability.csv).
+
+### Final selection and locked exploratory test
+
+Selection and exact checkpoint paths were committed as `676c042` before
+Slurm array 496734 was submitted. The final candidate set contains the four
+three-epoch factorial recipes, complete-idiom SFT at three epochs, and the
+frozen six-epoch CE recipe. The rule chooses one common recipe across seeds
+by mean multilingual dev paired accuracy, then balanced accuracy, fewer
+forward calls, and the declared identifier tiebreak. Target-only is also
+allowed its own selection from the same candidate set.
+
+The selected multilingual recipe is **candidate CE, random batches, LR
+`2e-4`, three epochs, rank 8 / alpha 16 / dropout .05, batch 8**. Its matched
+target-only control uses identical settings. The independently dev-selected
+target-only recipe is **SFT with globally balanced labels, three epochs**.
+The original random-SFT controls are retained. CE uses 600 training forwards
+per run versus 300 for three-epoch SFT; rows and update counts match at
+300 and 39. No threshold calibration or per-seed checkpoint selection is added.
+
+The [locked protocol](gpu/interventions/final_test_protocol.json),
+[selection and candidate ranking](gpu/interventions/final_test_selection.json),
+and [checkpoint list](gpu/interventions/test_tasks.json) specify all 15
+sentence-test evaluations. Each adapter must reproduce its saved dev
+predictions after reload before test scoring. The original test set was
+inspected before this debugging effort, so this remains exploratory;
+no further model/configuration choice will use these new test outcomes.
