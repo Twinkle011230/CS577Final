@@ -4,7 +4,8 @@
   "selection": "Choose one common recipe by mean multilingual dev paired accuracy over seeds 17/29/43; tie: mean balanced accuracy, then fewer forward calls (100 rows x epochs x 1 for SFT or 2 for discriminative), then lexicographically smallest recipe identifier. Freeze selection and checkpoint paths before test inference.",
   "evaluate": "Both target-only and multilingual at the selected recipe; also both original random-SFT epoch-3 controls. Three seeds each; deduplicate identical adapters. Sentence endpoint only.",
   "loading": "Use the pinned model, full A30, native BF16 4-bit base, and matched preparation of nonquantized weights. Reload each saved adapter and first verify dev predictions against its training-time checkpoint; stop that task before test scoring if any dev prediction flips. Record score changes.",
-  "comparisons": "Selected multilingual versus original-recipe target-only, selected-recipe target-only, and original multilingual. Report all seeds, mean metrics, paired idiom differences, and descriptive idiom-bootstrap intervals with seeds fixed. Different compute budgets must be explicit.",
+  "comparisons": "Selected multilingual versus original-recipe target-only, selected-recipe target-only, dev-selected best target-only, and original multilingual. Report all seeds, mean metrics, paired idiom differences, and descriptive idiom-bootstrap intervals with seeds fixed. Different compute budgets must be explicit.",
   "interpretation": "The original test split was inspected before this debugging effort. This is post-selection exploratory evaluation, not a new untouched-test confirmation. Do not tune further or choose another recipe from these test results.",
-  "test_evaluation_before_selection": false
+  "test_evaluation_before_selection": false,
+  "stronger_baseline": "Additionally select the best target-only recipe from the SAME six dev candidates, with the same paired/balanced/forward-call/lexicographic tie rules. Evaluate its three target-only adapters if not already included. This is a practical tuned-baseline comparison, separate from the within-recipe transfer comparison."
 }
