@@ -15,6 +15,8 @@ if __name__ == "__main__":
     task = json.loads(Path(sys.argv[1]).read_text())[int(os.environ["SLURM_ARRAY_TASK_ID"])]
     print(json.dumps(task), flush=True)
     extra = ["--manifest-dir", task["manifest_dir"]] if "manifest_dir" in task else []
+    if "epoch_manifests" in task:
+        extra += ["--epoch-manifests", *task["epoch_manifests"]]
     main(args_parser().parse_args(["train", "--target", task["target"], "--seed", str(task["seed"]),
         "--conditions", task["condition"], "--learning-rates", str(task["learning_rate"]),
         "--epochs", str(task["epochs"]), "--batching", task["batching"], "--objective", task["objective"],

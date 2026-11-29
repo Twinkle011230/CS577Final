@@ -22,6 +22,7 @@ def args_parser():
     p.add_argument("mode", choices=["preflight", "reload-check", "train"])
     p.add_argument("--data", type=Path, default=Path("midi_manifests"))
     p.add_argument("--manifest-dir", type=Path, help="Alternate training manifests; dev and model revision still come from --data")
+    p.add_argument("--epoch-manifests", type=Path, nargs="+", help="One training JSONL per epoch, for a fixed curriculum")
     p.add_argument("--notebook", type=Path, default=Path("CS_577.ipynb"))
     p.add_argument("--output", type=Path, default=Path("experiments/dev_pilot"))
     p.add_argument("--local-model", type=Path, help="Exact pinned HF snapshot, including tokenizer")
@@ -29,7 +30,8 @@ def args_parser():
     p.add_argument("--seed", type=int, default=17)
     p.add_argument("--conditions", nargs="+", default=["target_only", "target_plus_multilingual"],
                    choices=["target_only", "target_repetition", "target_plus_one", "target_plus_multilingual",
-                            "multilingual_target76", "multilingual_target88", "multilingual_related50"])
+                            "multilingual_target76", "multilingual_target88", "multilingual_related50",
+                            "target_repeat150", "additive_multilingual", "additive_related", "multilingual_target_finish"])
     p.add_argument("--learning-rates", type=float, nargs="+", default=[2e-4, 1e-4, 5e-5])
     p.add_argument("--epochs", type=int, default=3)
     p.add_argument("--batching", choices=["random", "balanced", "paired"], default="random")
@@ -159,8 +161,14 @@ def main(args):
     all_results = []
     for condition in args.conditions:
         train_path = (args.manifest_dir or args.data) / f"{args.target}_{args.seed}_{condition}.jsonl"
-        rows = read_jsonl(train_path)
-        encoded = [(ns["encode_prompt"](tokenizer, r), label_ids[r["label"]]) for r in rows]
+        train_paths = args.epoch_manifests or [train_path] * args.epochs
+        if len(train_paths) != args.epochs:
+            raise ValueError("Provide exactly one training manifest per epoch")
+        epoch_rows = [read_jsonl(p) for p in train_paths]
+        if any(not rows for rows in epoch_rows):
+            raise ValueError("Training manifests must not be empty")
+        epoch_encoded = [[(ns["encode_prompt"](tokenizer, r), label_ids[r["label"]]) for r in rows]
+                         for rows in epoch_rows]
         for lr in args.learning_rates:
             config = dict(target=args.target, seed=args.seed, condition=condition, learning_rate=lr,
                           epochs=args.epochs, batch_size=8, rank=8, alpha=16, dropout=.05,
@@ -169,6 +177,8 @@ def main(args):
                           train_sha256=hashlib.sha256(train_path.read_bytes()).hexdigest(),
                           dev_sha256=hashlib.sha256((args.data / f"{args.target}_dev.jsonl").read_bytes()).hexdigest(),
                           environment=environment)
+            config["epoch_manifests"] = [dict(path=str(p), sha256=hashlib.sha256(p.read_bytes()).hexdigest(),
+                                             rows=len(rows)) for p, rows in zip(train_paths, epoch_rows)]
             fingerprint = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()[:12]
             destination = args.output / args.target / str(args.seed) / condition / f"lr_{lr:g}_{fingerprint}"
             # Refuse to mix fresh runs with partially completed or old results.
@@ -196,6 +206,7 @@ def main(args):
             optimizer = torch.optim.AdamW(trainable, lr=lr, weight_decay=.01)
             rng, logs, batch_logs = random.Random(args.seed), [], []
             for epoch in range(1, args.epochs + 1):
+                rows, encoded = epoch_rows[epoch-1], epoch_encoded[epoch-1]
                 model.train()  # Evaluation switches to eval mode; restore dropout for every epoch.
                 batches = make_batches(rows, rng, args.batching)
                 losses = []

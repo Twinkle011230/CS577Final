@@ -1,0 +1,194 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_repeat150",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_17_target_repeat150.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_target_repeat150.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_target_repeat150.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_17_target_repeat150"
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "additive_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_17_additive_multilingual.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_additive_multilingual.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_additive_multilingual.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_17_additive_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "additive_related",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_17_additive_related.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_additive_related.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_additive_related.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_17_additive_related"
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "multilingual_target_finish",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_17_multilingual_target_finish.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_multilingual_target_finish.jsonl",
+      "reports/gpu/additive/manifests/Javanese_17_target_repeat150.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_17_multilingual_target_finish"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_repeat150",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_29_target_repeat150.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_target_repeat150.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_target_repeat150.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_29_target_repeat150"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "additive_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_29_additive_multilingual.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_additive_multilingual.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_additive_multilingual.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_29_additive_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "additive_related",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_29_additive_related.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_additive_related.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_additive_related.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_29_additive_related"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "multilingual_target_finish",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_29_multilingual_target_finish.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_multilingual_target_finish.jsonl",
+      "reports/gpu/additive/manifests/Javanese_29_target_repeat150.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_29_multilingual_target_finish"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_repeat150",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_43_target_repeat150.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_target_repeat150.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_target_repeat150.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_43_target_repeat150"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "additive_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_43_additive_multilingual.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_additive_multilingual.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_additive_multilingual.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_43_additive_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "additive_related",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_43_additive_related.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_additive_related.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_additive_related.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_43_additive_related"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "multilingual_target_finish",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/additive/manifests",
+    "epoch_manifests": [
+      "reports/gpu/additive/manifests/Javanese_43_multilingual_target_finish.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_multilingual_target_finish.jsonl",
+      "reports/gpu/additive/manifests/Javanese_43_target_repeat150.jsonl"
+    ],
+    "output": "experiments/additive/Javanese_43_multilingual_target_finish"
+  }
+]
