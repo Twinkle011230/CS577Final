@@ -11,10 +11,11 @@ ROOT=Path("reports/gpu/interventions")
 
 
 def main():
-    references=json.loads((ROOT/"factorial_tasks.json").read_text())[:2]
+    references=json.loads((ROOT/"factorial_tasks.json").read_text())
     repeats=json.loads((ROOT/"repeat_tasks.json").read_text())
     records=[]
-    for reference, repeat in zip(references,repeats):
+    for repeat in repeats:
+        reference=next(t for t in references if all(t[k]==repeat[k] for k in ("target","seed","condition","batching","objective")))
         paths=[]
         for task in (reference,repeat):
             found=list(Path(task["output"]).rglob("epochs.json"))
@@ -27,7 +28,7 @@ def main():
         same_init=(a/"initialization.json").read_bytes()==(b/"initialization.json").read_bytes()
         same_batches=[[(r["epoch"],r["step"],r["indices"]) for r in json.loads((p/"batches.json").read_text())] for p in paths]
         assert same_batches[0]==same_batches[1]
-        dest=ROOT/"repeats"/repeat["condition"]
+        dest=ROOT/"repeats"/str(repeat["seed"])/repeat["condition"]/f"{repeat['batching']}_{repeat['objective']}"
         dest.mkdir(parents=True,exist_ok=True)
         for name in ("config.json","epochs.json","initialization.json","batches.json"):
             shutil.copy2(b/name,dest/name)
@@ -40,6 +41,7 @@ def main():
             assert [(r["idiom_key"],r["label"]) for r in x]==[(r["idiom_key"],r["label"]) for r in y]
             score_delta=max(abs(u["label_scores"][label]-v["label_scores"][label]) for u,v in zip(x,y) for label in ("literal","figurative"))
             records.append(dict(condition=repeat["condition"],seed=repeat["seed"],epoch=epoch,
+                batching=repeat["batching"],objective=repeat["objective"],
                 same_initialization_and_rng=same_init,
                 prediction_flips=sum(u["prediction"]!=v["prediction"] for u,v in zip(x,y)),
                 max_absolute_score_difference=score_delta,

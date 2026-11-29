@@ -18,5 +18,15 @@
     "learning_rate": 0.0002,
     "epochs": 3,
     "output": "experiments/intervention_repeats/Javanese_17_target_plus_multilingual_random_sft"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "batching": "balanced",
+    "objective": "discriminative",
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "output": "experiments/intervention_repeats/Javanese_29_target_only_balanced_discriminative"
   }
 ]

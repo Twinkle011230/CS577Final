@@ -1,0 +1,8 @@
+{
+  "reason": "Full A30 resources became unavailable during the factorial, with other users occupying h000 and h001. Use idle A30 MIG slices only after a numerical bridge check.",
+  "bridge_runs": "Repeat seed-17 random-SFT target-only/multilingual and seed-29 balanced-discriminative target-only, each originally trained on full A30. Same manifests, initialization, batch algorithm, learning rate, dropout and deterministic settings.",
+  "criterion": "Compare every epoch loss, label score and prediction, plus initialization/RNG. Zero prediction flips and exact scores/losses support continuing on MIG; if discrepancies occur, assess magnitude and rerun matched controls before pooling hardware-sensitive comparisons.",
+  "scope": "Same A30 GPU architecture, different resource partition. This checks reproducibility for the three configurations tested, not all possible models/hardware. Original full-A30 results stay preserved.",
+  "changes": "Only new paired-policy branch and environment metadata were added after the earliest runs; random/balanced arithmetic is unchanged.",
+  "repeat_tasks_file": "repeat_tasks.json"
+}

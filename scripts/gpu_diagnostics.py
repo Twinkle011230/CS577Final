@@ -83,6 +83,8 @@ def main(args):
         notebook_sha256=hashlib.sha256(args.notebook.read_bytes()).hexdigest(),
         runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
     environment.update(deterministic_algorithms=torch.are_deterministic_algorithms_enabled(),
+        gpu_total_memory_gib=torch.cuda.get_device_properties(0).total_memory/2**30,
+        slurm_job_id=os.environ.get("SLURM_JOB_ID"), slurm_nodes=os.environ.get("SLURM_JOB_NODELIST"),
         cublas_workspace=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),
         cuda_version=torch.version.cuda,
         batching_implementation_sha256=hashlib.sha256(Path(__file__).with_name("training_interventions.py").read_bytes()).hexdigest())
