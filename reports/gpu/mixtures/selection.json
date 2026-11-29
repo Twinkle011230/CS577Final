@@ -1,0 +1,28 @@
+{
+  "selected": {
+    "condition": "multilingual_target76",
+    "mean_paired": 0.5789473684210527,
+    "mean_balanced": 0.7894736842105263
+  },
+  "ranking": [
+    {
+      "condition": "multilingual_target76",
+      "mean_paired": 0.5789473684210527,
+      "mean_balanced": 0.7894736842105263
+    },
+    {
+      "condition": "multilingual_target88",
+      "mean_paired": 0.5526315789473684,
+      "mean_balanced": 0.75
+    },
+    {
+      "condition": "multilingual_related50",
+      "mean_paired": 0.5789473684210527,
+      "mean_balanced": 0.7763157894736842
+    }
+  ],
+  "protocol": "Choose one common candidate across languages by mean epoch-3 paired accuracy on seed 17; ties: mean balanced accuracy, then candidate list order. Freeze before validation.",
+  "test_evaluated": false,
+  "screening_seed": 17,
+  "protocol_sha256": "4e4c4dcd3f3c99d1cee2902f026cca439e19be3782b7f9f7e9e0f0ae4a8c55c5"
+}
