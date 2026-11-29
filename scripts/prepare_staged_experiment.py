@@ -24,6 +24,7 @@ def main():
         full_path.write_bytes(Path(f"midi_manifests/Javanese_{seed}_target_only.jsonl").read_bytes())
         full=read_jsonl(full_path)
         assert len(full)==100 and len(pairs(full))==50
+        assert not(set(pairs(full)) & held_keys)
         labels=[]
         for condition,source in (("target_only","target_repeat150"),("target_plus_multilingual","additive_multilingual")):
             original=Path(f"reports/gpu/additive/manifests_aligned/Javanese_{seed}_{source}.jsonl")
