@@ -1,0 +1,5 @@
+target,candidate,control,paired_delta,idiom_bootstrap_low,idiom_bootstrap_high,caveat,delta_seed_29,delta_seed_43
+Arabic_UAE,multilingual_target76,target_only,-0.05263157894736842,-0.23684210526315788,0.13157894736842105,Exploratory dev; same idioms used for screen; two seeds held fixed in bootstrap.,0,-0.10526315789473684
+Arabic_UAE,multilingual_target76,target_plus_multilingual,-0.02631578947368421,-0.18421052631578946,0.13157894736842105,Exploratory dev; same idioms used for screen; two seeds held fixed in bootstrap.,0.05263157894736842,-0.10526315789473684
+Javanese,multilingual_target76,target_only,-0.02631578947368421,-0.15789473684210525,0.10526315789473684,Exploratory dev; same idioms used for screen; two seeds held fixed in bootstrap.,0.21052631578947367,-0.2631578947368421
+Javanese,multilingual_target76,target_plus_multilingual,-0.02631578947368421,-0.18421052631578946,0.13157894736842105,Exploratory dev; same idioms used for screen; two seeds held fixed in bootstrap.,0.15789473684210525,-0.21052631578947367

@@ -1,0 +1,53 @@
+[
+  {
+    "target": "Arabic_UAE",
+    "seed": 29,
+    "condition": "multilingual_target76",
+    "lr": 0.0002,
+    "epoch": 1,
+    "train_loss": 1.354007434746418,
+    "prompt_tokens_per_epoch": 6304,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.9473684210526315,
+    "figurative_accuracy": 0.5263157894736842,
+    "balanced_accuracy": 0.7368421052631579,
+    "macro_f1": 0.7246376811594203,
+    "paired_accuracy": 0.47368421052631576,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Arabic_UAE",
+    "seed": 29,
+    "condition": "multilingual_target76",
+    "lr": 0.0002,
+    "epoch": 2,
+    "train_loss": 0.29582053244899725,
+    "prompt_tokens_per_epoch": 6304,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.8421052631578947,
+    "figurative_accuracy": 0.8421052631578947,
+    "balanced_accuracy": 0.8421052631578947,
+    "macro_f1": 0.8421052631578947,
+    "paired_accuracy": 0.7368421052631579,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Arabic_UAE",
+    "seed": 29,
+    "condition": "multilingual_target76",
+    "lr": 0.0002,
+    "epoch": 3,
+    "train_loss": 0.19736839802113537,
+    "prompt_tokens_per_epoch": 6304,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.7894736842105263,
+    "figurative_accuracy": 0.9473684210526315,
+    "balanced_accuracy": 0.868421052631579,
+    "macro_f1": 0.867595818815331,
+    "paired_accuracy": 0.7368421052631579,
+    "invalid_predictions": 0,
+    "idioms": 19
+  }
+]

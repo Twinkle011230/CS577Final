@@ -1,0 +1,38 @@
+{"language": "Arabic_UAE", "idiom_key": "على هالخشم", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.03841591998934746, "figurative": -1.64918053150177}}
+{"language": "Arabic_UAE", "idiom_key": "على هالخشم", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.224079132080078, "figurative": -0.002831473248079419}}
+{"language": "Arabic_UAE", "idiom_key": "هب ريح", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.003963591996580362, "figurative": -2.848613739013672}}
+{"language": "Arabic_UAE", "idiom_key": "هب ريح", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.455889701843262, "figurative": -0.006259435787796974}}
+{"language": "Arabic_UAE", "idiom_key": "حشاشة اليوف", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.014751880429685116, "figurative": -2.148322343826294}}
+{"language": "Arabic_UAE", "idiom_key": "حشاشة اليوف", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -2.9052116870880127, "figurative": -0.02871769480407238}}
+{"language": "Arabic_UAE", "idiom_key": "جلب الدنيا فوق تحت", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -2.920518398284912, "figurative": -0.02805306389927864}}
+{"language": "Arabic_UAE", "idiom_key": "جلب الدنيا فوق تحت", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.49078893661499, "figurative": -0.002213399624451995}}
+{"language": "Arabic_UAE", "idiom_key": "كل من هب ودب", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0019044610671699047, "figurative": -3.223081111907959}}
+{"language": "Arabic_UAE", "idiom_key": "كل من هب ودب", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.551397323608398, "figurative": -0.005493098869919777}}
+{"language": "Arabic_UAE", "idiom_key": "ويهي احترق", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0010617101797834039, "figurative": -3.5296504497528076}}
+{"language": "Arabic_UAE", "idiom_key": "ويهي احترق", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.3907089233398438, "figurative": -0.017842287197709084}}
+{"language": "Arabic_UAE", "idiom_key": "ما يعرف كوعه من بوعه", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -3.7783873081207275, "figurative": -0.011991622857749462}}
+{"language": "Arabic_UAE", "idiom_key": "ما يعرف كوعه من بوعه", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.932182788848877, "figurative": -0.010292262770235538}}
+{"language": "Arabic_UAE", "idiom_key": "ما ينبلع", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.07920686900615692, "figurative": -1.291424036026001}}
+{"language": "Arabic_UAE", "idiom_key": "ما ينبلع", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.8553948402404785, "figurative": -0.004086734727025032}}
+{"language": "Arabic_UAE", "idiom_key": "رايتك بيضا", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.010278978385031223, "figurative": -2.3173153400421143}}
+{"language": "Arabic_UAE", "idiom_key": "رايتك بيضا", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -7.966686248779297, "figurative": -0.00023645530745852739}}
+{"language": "Arabic_UAE", "idiom_key": "كبر في عيني", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.010405220091342926, "figurative": -2.3121674060821533}}
+{"language": "Arabic_UAE", "idiom_key": "كبر في عيني", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.662394046783447, "figurative": -0.0018504548352211714}}
+{"language": "Arabic_UAE", "idiom_key": "طاح الحطب", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.005942771211266518, "figurative": -2.6310060024261475}}
+{"language": "Arabic_UAE", "idiom_key": "طاح الحطب", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.947622299194336, "figurative": -0.0014410095755010843}}
+{"language": "Arabic_UAE", "idiom_key": "عطاك عمره", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -4.451981067657471, "figurative": -0.006473887246102095}}
+{"language": "Arabic_UAE", "idiom_key": "عطاك عمره", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -7.785270690917969, "figurative": -0.00027088934439234436}}
+{"language": "Arabic_UAE", "idiom_key": "ما عنده دم", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -0.5676162838935852, "figurative": -0.4227260649204254}}
+{"language": "Arabic_UAE", "idiom_key": "ما عنده دم", "label": "figurative", "prediction": "literal", "label_scores": {"literal": -0.2933075726032257, "figurative": -0.6890794038772583}}
+{"language": "Arabic_UAE", "idiom_key": "سنافي", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.004133610054850578, "figurative": -2.7859690189361572}}
+{"language": "Arabic_UAE", "idiom_key": "سنافي", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -7.0805158615112305, "figurative": -0.00047923001693561673}}
+{"language": "Arabic_UAE", "idiom_key": "ضاق صدره", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.17993924021720886, "figurative": -0.9101751446723938}}
+{"language": "Arabic_UAE", "idiom_key": "ضاق صدره", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.484633684158325, "figurative": -0.015792449936270714}}
+{"language": "Arabic_UAE", "idiom_key": "نشف ريجه", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.04075557738542557, "figurative": -1.626437783241272}}
+{"language": "Arabic_UAE", "idiom_key": "نشف ريجه", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.990640640258789, "figurative": -0.0036296506877988577}}
+{"language": "Arabic_UAE", "idiom_key": "تفق برزة", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0007267932523973286, "figurative": -3.7553768157958984}}
+{"language": "Arabic_UAE", "idiom_key": "تفق برزة", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.911097049713135, "figurative": -0.0038779403548687696}}
+{"language": "Arabic_UAE", "idiom_key": "مب هين", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -4.388220310211182, "figurative": -0.006454646587371826}}
+{"language": "Arabic_UAE", "idiom_key": "مب هين", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.0187957286834717, "figurative": -0.025107253342866898}}
+{"language": "Arabic_UAE", "idiom_key": "ما عليه زود", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -1.4150093793869019, "figurative": -0.1407105177640915}}
+{"language": "Arabic_UAE", "idiom_key": "ما عليه زود", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.797410488128662, "figurative": -0.0016428630333393812}}

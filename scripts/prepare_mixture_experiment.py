@@ -32,6 +32,7 @@ def build(target, seed, data):
     target_pool = pairs(original["target_only"])
     core = pairs([r for r in original["target_plus_multilingual"] if r["language"] == target])
     assert len(core) == 25 and set(core) <= set(target_pool) and len(target_pool) == 50
+    assert all(core[k] == target_pool[k] for k in core), "Shared target core must have identical rows"
     extra = sorted(set(target_pool) - set(core))
     random.Random(seed).shuffle(extra)
     target_order = sorted(core) + extra
@@ -106,6 +107,9 @@ def main():
     (ROOT / "protocol.json").write_text(json.dumps(protocol, indent=2) + "\n")
     tasks = [make_task(t, 17, c, "screen") for t in TARGETS for c in CONDITIONS]
     (ROOT / "screen_tasks.json").write_text(json.dumps(tasks, indent=2) + "\n")
+    controls = [make_task(t, seed, c, "validation") for t in TARGETS for seed in [29, 43]
+                for c in CONDITIONS[:2]]
+    (ROOT / "validation_control_tasks.json").write_text(json.dumps(controls, indent=2) + "\n")
     print(json.dumps(dict(manifests=len(summary), screening_jobs=len(tasks), protocol=protocol), indent=2))
 
 

@@ -1,0 +1,21 @@
+{
+  "candidate": "multilingual_target76",
+  "seed_validation_only": true,
+  "test_evaluated": false,
+  "comparisons": [
+    {
+      "control": "target_only",
+      "mean_paired_delta": -0.039473684210526314,
+      "positive_language_seed_cases": 1,
+      "tied_language_seed_cases": 1,
+      "negative_language_seed_cases": 2
+    },
+    {
+      "control": "target_plus_multilingual",
+      "mean_paired_delta": -0.02631578947368421,
+      "positive_language_seed_cases": 2,
+      "tied_language_seed_cases": 0,
+      "negative_language_seed_cases": 2
+    }
+  ]
+}

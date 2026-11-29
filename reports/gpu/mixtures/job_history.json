@@ -1,0 +1,212 @@
+{
+  "jobs": [
+    {
+      "job_id_raw": "496630",
+      "job_id": "496629_0",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:05:13",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496631",
+      "job_id": "496629_1",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:05:13",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496629",
+      "job_id": "496629_[2-9%6]",
+      "state": "CANCELLED by 2237029",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00",
+      "node": "None assigned",
+      "allocated_resources": ""
+    },
+    {
+      "job_id_raw": "496634",
+      "job_id": "496632_2",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:05",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496635",
+      "job_id": "496632_3",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:05",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496636",
+      "job_id": "496632_4",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:53",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496637",
+      "job_id": "496632_5",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:56",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496638",
+      "job_id": "496632_6",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:06",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496639",
+      "job_id": "496632_7",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:07",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496641",
+      "job_id": "496632_8",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496632",
+      "job_id": "496632_9",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496642",
+      "job_id": "496633_0",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:06",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496643",
+      "job_id": "496633_1",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:05",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496647",
+      "job_id": "496633_2",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496648",
+      "job_id": "496633_3",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496649",
+      "job_id": "496633_4",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:07",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496650",
+      "job_id": "496633_5",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:07",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496653",
+      "job_id": "496633_6",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496633",
+      "job_id": "496633_7",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496654",
+      "job_id": "496644_2",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:04",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496655",
+      "job_id": "496644_5",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:03:04",
+      "node": "scholar-h003",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496657",
+      "job_id": "496644_8",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    },
+    {
+      "job_id_raw": "496644",
+      "job_id": "496644_11",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:02:57",
+      "node": "scholar-h002",
+      "allocated_resources": "billing=3,cpu=3,gres/gpu=1,mem=24G,node=1"
+    }
+  ],
+  "note": "Initial pending screening array tasks 2\u20139 were requeued as array 496632 before execution. All 22 actual training tasks completed successfully."
+}

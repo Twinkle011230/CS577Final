@@ -1,0 +1,153 @@
+target,seed,idiom_key,candidate,control,candidate_pair_correct,control_pair_correct,delta
+Arabic_UAE,29,على هالخشم,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,هب ريح,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,حشاشة اليوف,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,جلب الدنيا فوق تحت,multilingual_target76,target_only,0,0,0
+Arabic_UAE,29,كل من هب ودب,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,ويهي احترق,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,ما يعرف كوعه من بوعه,multilingual_target76,target_only,0,0,0
+Arabic_UAE,29,ما ينبلع,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,رايتك بيضا,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,كبر في عيني,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,طاح الحطب,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,عطاك عمره,multilingual_target76,target_only,0,0,0
+Arabic_UAE,29,ما عنده دم,multilingual_target76,target_only,0,1,-1
+Arabic_UAE,29,سنافي,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,ضاق صدره,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,نشف ريجه,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,تفق برزة,multilingual_target76,target_only,1,1,0
+Arabic_UAE,29,مب هين,multilingual_target76,target_only,0,0,0
+Arabic_UAE,29,ما عليه زود,multilingual_target76,target_only,1,0,1
+Arabic_UAE,43,على هالخشم,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,هب ريح,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,حشاشة اليوف,multilingual_target76,target_only,0,1,-1
+Arabic_UAE,43,جلب الدنيا فوق تحت,multilingual_target76,target_only,1,0,1
+Arabic_UAE,43,كل من هب ودب,multilingual_target76,target_only,0,1,-1
+Arabic_UAE,43,ويهي احترق,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,ما يعرف كوعه من بوعه,multilingual_target76,target_only,0,0,0
+Arabic_UAE,43,ما ينبلع,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,رايتك بيضا,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,كبر في عيني,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,طاح الحطب,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,عطاك عمره,multilingual_target76,target_only,0,0,0
+Arabic_UAE,43,ما عنده دم,multilingual_target76,target_only,0,1,-1
+Arabic_UAE,43,سنافي,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,ضاق صدره,multilingual_target76,target_only,0,1,-1
+Arabic_UAE,43,نشف ريجه,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,تفق برزة,multilingual_target76,target_only,1,1,0
+Arabic_UAE,43,مب هين,multilingual_target76,target_only,0,0,0
+Arabic_UAE,43,ما عليه زود,multilingual_target76,target_only,1,0,1
+Arabic_UAE,29,على هالخشم,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,هب ريح,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,حشاشة اليوف,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,جلب الدنيا فوق تحت,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,29,كل من هب ودب,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,ويهي احترق,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,ما يعرف كوعه من بوعه,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,29,ما ينبلع,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,رايتك بيضا,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,كبر في عيني,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,طاح الحطب,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,عطاك عمره,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,29,ما عنده دم,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,29,سنافي,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,ضاق صدره,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,نشف ريجه,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,تفق برزة,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,29,مب هين,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,29,ما عليه زود,multilingual_target76,target_plus_multilingual,1,0,1
+Arabic_UAE,43,على هالخشم,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,هب ريح,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,حشاشة اليوف,multilingual_target76,target_plus_multilingual,0,1,-1
+Arabic_UAE,43,جلب الدنيا فوق تحت,multilingual_target76,target_plus_multilingual,1,0,1
+Arabic_UAE,43,كل من هب ودب,multilingual_target76,target_plus_multilingual,0,1,-1
+Arabic_UAE,43,ويهي احترق,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,ما يعرف كوعه من بوعه,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,43,ما ينبلع,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,رايتك بيضا,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,كبر في عيني,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,طاح الحطب,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,عطاك عمره,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,43,ما عنده دم,multilingual_target76,target_plus_multilingual,0,1,-1
+Arabic_UAE,43,سنافي,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,ضاق صدره,multilingual_target76,target_plus_multilingual,0,1,-1
+Arabic_UAE,43,نشف ريجه,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,تفق برزة,multilingual_target76,target_plus_multilingual,1,1,0
+Arabic_UAE,43,مب هين,multilingual_target76,target_plus_multilingual,0,0,0
+Arabic_UAE,43,ما عليه زود,multilingual_target76,target_plus_multilingual,1,0,1
+Javanese,29,setan katon,multilingual_target76,target_only,1,0,1
+Javanese,29,gajah marani wantilan,multilingual_target76,target_only,1,0,1
+Javanese,29,gabah sinawur,multilingual_target76,target_only,1,1,0
+Javanese,29,kablowok,multilingual_target76,target_only,1,0,1
+Javanese,29,tamba kesel,multilingual_target76,target_only,0,0,0
+Javanese,29,kebo nyusu gudel,multilingual_target76,target_only,0,1,-1
+Javanese,29,nyolok mata,multilingual_target76,target_only,1,1,0
+Javanese,29,pandengan karo srengenge,multilingual_target76,target_only,0,0,0
+Javanese,29,kakehan tenaga,multilingual_target76,target_only,0,0,0
+Javanese,29,macan guguh,multilingual_target76,target_only,1,1,0
+Javanese,29,mbalang uwohe,multilingual_target76,target_only,1,0,1
+Javanese,29,nyangoni kawula minggat,multilingual_target76,target_only,1,0,1
+Javanese,29,kembang sepasang,multilingual_target76,target_only,1,1,0
+Javanese,29,lonjong endhog,multilingual_target76,target_only,0,0,0
+Javanese,29,semut marani gula,multilingual_target76,target_only,1,1,0
+Javanese,29,"dhemit ora ndulit, setan ora doyan",multilingual_target76,target_only,0,0,0
+Javanese,29,perang batin,multilingual_target76,target_only,0,0,0
+Javanese,29,nyokot kelut,multilingual_target76,target_only,1,1,0
+Javanese,29,ngabang bironi,multilingual_target76,target_only,0,0,0
+Javanese,43,setan katon,multilingual_target76,target_only,0,0,0
+Javanese,43,gajah marani wantilan,multilingual_target76,target_only,0,1,-1
+Javanese,43,gabah sinawur,multilingual_target76,target_only,1,1,0
+Javanese,43,kablowok,multilingual_target76,target_only,0,1,-1
+Javanese,43,tamba kesel,multilingual_target76,target_only,0,0,0
+Javanese,43,kebo nyusu gudel,multilingual_target76,target_only,1,1,0
+Javanese,43,nyolok mata,multilingual_target76,target_only,0,1,-1
+Javanese,43,pandengan karo srengenge,multilingual_target76,target_only,0,0,0
+Javanese,43,kakehan tenaga,multilingual_target76,target_only,0,1,-1
+Javanese,43,macan guguh,multilingual_target76,target_only,1,1,0
+Javanese,43,mbalang uwohe,multilingual_target76,target_only,1,1,0
+Javanese,43,nyangoni kawula minggat,multilingual_target76,target_only,0,0,0
+Javanese,43,kembang sepasang,multilingual_target76,target_only,1,1,0
+Javanese,43,lonjong endhog,multilingual_target76,target_only,0,0,0
+Javanese,43,semut marani gula,multilingual_target76,target_only,1,1,0
+Javanese,43,"dhemit ora ndulit, setan ora doyan",multilingual_target76,target_only,0,0,0
+Javanese,43,perang batin,multilingual_target76,target_only,0,0,0
+Javanese,43,nyokot kelut,multilingual_target76,target_only,1,1,0
+Javanese,43,ngabang bironi,multilingual_target76,target_only,0,1,-1
+Javanese,29,setan katon,multilingual_target76,target_plus_multilingual,1,0,1
+Javanese,29,gajah marani wantilan,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,gabah sinawur,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,kablowok,multilingual_target76,target_plus_multilingual,1,0,1
+Javanese,29,tamba kesel,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,kebo nyusu gudel,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,nyolok mata,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,pandengan karo srengenge,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,kakehan tenaga,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,macan guguh,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,mbalang uwohe,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,nyangoni kawula minggat,multilingual_target76,target_plus_multilingual,1,0,1
+Javanese,29,kembang sepasang,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,lonjong endhog,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,semut marani gula,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,29,"dhemit ora ndulit, setan ora doyan",multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,perang batin,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,29,nyokot kelut,multilingual_target76,target_plus_multilingual,1,0,1
+Javanese,29,ngabang bironi,multilingual_target76,target_plus_multilingual,0,1,-1
+Javanese,43,setan katon,multilingual_target76,target_plus_multilingual,0,1,-1
+Javanese,43,gajah marani wantilan,multilingual_target76,target_plus_multilingual,0,1,-1
+Javanese,43,gabah sinawur,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,43,kablowok,multilingual_target76,target_plus_multilingual,0,1,-1
+Javanese,43,tamba kesel,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,43,kebo nyusu gudel,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,43,nyolok mata,multilingual_target76,target_plus_multilingual,0,1,-1
+Javanese,43,pandengan karo srengenge,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,43,kakehan tenaga,multilingual_target76,target_plus_multilingual,0,1,-1
+Javanese,43,macan guguh,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,43,mbalang uwohe,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,43,nyangoni kawula minggat,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,43,kembang sepasang,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,43,lonjong endhog,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,43,semut marani gula,multilingual_target76,target_plus_multilingual,1,1,0
+Javanese,43,"dhemit ora ndulit, setan ora doyan",multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,43,perang batin,multilingual_target76,target_plus_multilingual,0,0,0
+Javanese,43,nyokot kelut,multilingual_target76,target_plus_multilingual,1,0,1
+Javanese,43,ngabang bironi,multilingual_target76,target_plus_multilingual,0,0,0

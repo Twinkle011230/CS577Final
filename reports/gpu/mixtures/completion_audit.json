@@ -1,0 +1,8 @@
+{
+  "completed_training_runs": 22,
+  "checkpoint_weight_files": 66,
+  "recomputed_checkpoint_metrics": 66,
+  "original_notebook_cells_preserved": true,
+  "notebook_code_parses": true,
+  "test_evaluated": false
+}

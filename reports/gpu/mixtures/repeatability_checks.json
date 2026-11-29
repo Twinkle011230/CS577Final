@@ -1,0 +1,22 @@
+[
+  {
+    "condition": "target_only",
+    "same_train_hash": true,
+    "same_dev_hash": true,
+    "same_model_revision": true,
+    "same_packages": true,
+    "same_gpu_type": true,
+    "same_dtype": true,
+    "cause_isolated": false
+  },
+  {
+    "condition": "target_plus_multilingual",
+    "same_train_hash": true,
+    "same_dev_hash": true,
+    "same_model_revision": true,
+    "same_packages": true,
+    "same_gpu_type": true,
+    "same_dtype": true,
+    "cause_isolated": false
+  }
+]

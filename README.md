@@ -108,10 +108,57 @@ run. Set a new `EXPERIMENT_TAG` in its setup cell before changing learning rate,
 batch size, epoch count, or rank. The original archive remains the original
 experiment; the standalone runner implements the follow-up protocol.
 
+### Multilingual mixture experiment
+
+The multilingual mixture follow-up is specified in
+[protocol.json](reports/gpu/mixtures/protocol.json). It fixes the training budget
+and compares the original controls with 76% target, 88% target, and a 50% target
+mixture emphasizing the related auxiliary language. Every mixture retains all
+three auxiliary languages. Training manifests and composition hashes are tracked
+in [reports/gpu/mixtures](reports/gpu/mixtures); the builder is
+`scripts/prepare_mixture_experiment.py` (it refuses to overwrite existing manifests).
+
+All 22 runs are complete. The frozen 76% target mixture did not beat the fresh
+target-only mean on the additional seeds: UAE 68.4% versus 73.7%, Javanese 47.4%
+versus 50.0%, on dev. See the [full report](reports/debugging_report.md),
+[validation table](reports/gpu/mixtures/validation_summary.csv), and
+[figure](reports/gpu/mixtures/mixture_results.png). All 66 checkpoint metrics
+were recomputed from their predictions. No new test evaluation was performed.
+
+Reproduce the two-stage experiment in fresh output directories (edit the task
+JSON output paths when rerunning):
+
+```bash
+sbatch --array=0-9%2 --gres=gpu:1 --constraint=A30-MIG \
+  --cpus-per-task=2 --mem=24G --time=00:20:00 \
+  --export=ALL,CS577_RUNNER=scripts/run_mixture_task.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/mixtures/screen_tasks.json
+# After all screening tasks complete, freeze one shared mixture using seed 17:
+python scripts/summarize_mixture_experiment.py screen
+sbatch --array=0-11%2 --gres=gpu:1 --constraint=A30-MIG \
+  --cpus-per-task=2 --mem=24G --time=00:20:00 \
+  --export=ALL,CS577_RUNNER=scripts/run_mixture_task.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/mixtures/validation_tasks.json
+# After all validation tasks complete:
+python scripts/summarize_mixture_experiment.py validation
+MPLCONFIGDIR="$PWD/.cache/matplotlib" python scripts/plot_mixture_experiment.py
+```
+
+For the actual run, the eight validation controls were queued independently
+using `validation_control_tasks.json`; after selection only indices `2,5,8,11`
+of `validation_tasks.json` need submission. Do not submit the controls twice.
+The mixture dispatcher uses the cached pinned model offline. The training
+implementation and evaluation functions are shared with the earlier pilots.
+The primary endpoint is epoch 3; earlier epochs are diagnostic. Seeds 29 and 43
+check training stability on the same dev idioms, not independent held-out data.
+
 ### Team handoff
 
 Alexander: inspect the GPU reload comparison and per-epoch development results
-before expanding the grid. Jason: use
+before expanding the grid. The next training hypothesis is label-balanced
+minibatches for both baseline and multilingual; the existing data-mixture
+changes did not produce a stable gain. Exact batch compositions can be regenerated
+with `python scripts/audit_mixture_batches.py`. Jason: use
 [manual_review_with_definitions.csv](reports/analysis/manual_review_with_definitions.csv)
 for interpretation and native-speaker review; fill `review_category` and
 `reviewer_notes` in a copy because regeneration replaces generated tables.

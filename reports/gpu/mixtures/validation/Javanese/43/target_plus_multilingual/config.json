@@ -1,0 +1,46 @@
+{
+  "target": "Javanese",
+  "seed": 43,
+  "condition": "target_plus_multilingual",
+  "learning_rate": 0.0002,
+  "epochs": 3,
+  "batch_size": 8,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "schedule": "constant",
+  "train_sha256": "bd13c14ca59b34cf9b538117bcff2cf2708058daa0bba278bada10a9588261b6",
+  "dev_sha256": "876668ad94f4e6062d2b765103178ea0a071e90bb15b451912c793ba2839236b",
+  "environment": {
+    "model": "google/gemma-3-4b-it",
+    "expected_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "local_checkpoint_revision_verified": true,
+    "gpu": "NVIDIA A30 MIG 1g.6gb",
+    "compute_dtype": "torch.bfloat16",
+    "allocator": "expandable_segments:True",
+    "label_ids": {
+      "literal": [
+        82951
+      ],
+      "figurative": [
+        75010,
+        1280
+      ]
+    },
+    "label_token_counts": {
+      "literal": 1,
+      "figurative": 2
+    },
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "notebook_sha256": "428cc40b2eb4237d4b3a852ca0c2e0ea07503a76fbfb87fa30083c49458d5f8f",
+    "runner_sha256": "5b673150ab03b3168fa6bbb54c6fc1ed2c1e7b57a92a928b017db935690b38d0"
+  }
+}

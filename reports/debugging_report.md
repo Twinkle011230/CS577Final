@@ -12,10 +12,13 @@ The first is now guarded. The second changed scores but flipped no predictions
 in the two adapters tested on identical development examples; it does not
 explain their observed transfer difference.
 
-Six fresh GPU training pilots also favored the existing `2e-4`, three-epoch
-setting over `1e-4` and `5e-5` at the same budget. Keep the current defaults for
-now. A matched data-mixture experiment is a better next diagnostic than simply
-lowering the learning rate.
+Six fresh GPU training pilots favored the existing `2e-4`, three-epoch
+setting over `1e-4` and `5e-5` at the same budget. A subsequent **22-run**
+multilingual mixture experiment did not find a stable improvement over fresh
+target-only controls. The frozen 76% target mixture was 5.3 points below
+target-only for UAE Arabic and 2.6 points below for Javanese on the additional
+training seeds, evaluated on dev. Batch-level label imbalance is a concrete
+next training hypothesis; its causal effect has not yet been tested.
 
 ### What the original results say
 
@@ -242,14 +245,120 @@ and predictions are preserved under `reports/gpu/`; trained weights remain in
 the ignored `experiments/pilot_target_only_v2` and `experiments/pilot_multilingual_v2`
 directories.
 
-### Next experiment
+### Multilingual mixture follow-up
 
-A separate data experiment could test
-roughly 75% target / 25% related auxiliary (38 target pairs and 12 auxiliary
-pairs at the current 50-pair budget) versus the current 50/50 allocation, or a
-related-language-heavy multilingual mixture. That changes the scientific
-question and requires regenerated, matched manifests and controls. Increasing
-rank or epochs immediately is less informative than these controlled checks.
+Ke's follow-up asks whether a smaller, more related auxiliary mixture can beat
+the target-only control. The [protocol](gpu/mixtures/protocol.json), training
+manifests, and selection code were committed as `09b71e9` before the screening
+results were complete. This is an exploratory extension of the original
+replacement experiment, using the same existing train/dev split.
+
+All candidates retain three auxiliary languages. Counts below are **rows per
+epoch**, with one literal and one figurative row per idiom. The related language
+is Syrian Arabic for UAE Arabic, and Sundanese for Javanese.
+
+| Candidate | Target rows | Related auxiliary | Each of the other two auxiliaries |
+| --- | ---: | ---: | ---: |
+| `multilingual_target76` | 76 | 12 | 6 |
+| `multilingual_target88` | 88 | 8 | 2 |
+| `multilingual_related50` | 50 | 38 | 6 |
+
+Each manifest has 50 distinct complete pairs, 100 balanced rows, and retains
+the original 25-pair target core. Additional target pairs come from that seed's
+original target-only manifest. Related auxiliary pairs are sampled from the
+union of the original one-auxiliary and multilingual manifests; the other
+auxiliaries come from the original multilingual manifest. Sampling is nested
+and deterministic. All 30 manifests reproduce byte-for-byte and pass exact
+held-out idiom/text exclusion checks. This changes both exposure and sampled
+idiom coverage; it does not isolate language relatedness alone.
+
+Training keeps LR `2e-4`, three epochs, rank 8, alpha 16, dropout .05, and batch
+8: 300 row presentations and 39 optimizer steps per run. Prompt token totals
+are recorded but not fixed across language mixtures. Target-only and the original multilingual mixture are retrained as matched
+controls. The seed-17 screen evaluates all three candidates in both targets;
+one common mixture is selected by mean **epoch-3** dev paired accuracy, then
+balanced accuracy, then the declared candidate order. Earlier epochs are
+diagnostic only. The selected mixture is frozen before runs on seeds 29 and 43.
+Those seeds check training stability on the **same 19 dev idioms per language**;
+they are not an independent example holdout. No new adapter is evaluated on test.
+
+The [composition table](gpu/mixtures/composition.csv) records exact counts and
+manifest hashes. New adapters stay under `experiments/mixture_screen` and
+`experiments/mixture_validation`; only small evidence files are tracked in Git.
+
+Screening results, seed 17, epoch-3 **dev** paired accuracy:
+
+| Training | UAE Arabic | Javanese | Mean |
+| --- | ---: | ---: | ---: |
+| Fresh target-only | 57.9% | 68.4% | 63.2% |
+| Fresh original multilingual | 68.4% | 52.6% | 60.5% |
+| 76% target multilingual | 63.2% | 52.6% | 57.9% |
+| 88% target multilingual | 68.4% | 42.1% | 55.3% |
+| 50% target, related-heavy | 68.4% | 47.4% | 57.9% |
+
+The 76% mixture ties the related-heavy mixture on mean paired accuracy and
+wins the predeclared balanced-accuracy tiebreak (78.9% versus 77.6%). It was
+frozen in [selection.json](gpu/mixtures/selection.json), commit `f5980a0`, before
+validation candidate runs. **Best among these candidates does not mean better
+than baseline:** it is 5.3 points below the fresh target-only mean in the screen.
+
+Validation on seeds **29 and 43**, keeping the selected mixture and epoch fixed:
+
+| Training | UAE Arabic mean | Javanese mean |
+| --- | ---: | ---: |
+| Fresh target-only | 73.7% | 50.0% |
+| Fresh original multilingual | 71.1% | 50.0% |
+| Frozen 76% target multilingual | 68.4% | 47.4% |
+
+| Target / seed | Target-only | Original multilingual | 76% target multilingual | Change vs target-only |
+| --- | ---: | ---: | ---: | ---: |
+| UAE / 29 | 73.7% | 68.4% | 73.7% | 0.0 pp |
+| UAE / 43 | 73.7% | 73.7% | 63.2% | −10.5 pp |
+| Javanese / 29 | 36.8% | 42.1% | 57.9% | +21.1 pp |
+| Javanese / 43 | 63.2% | 57.9% | 36.8% | −26.3 pp |
+
+![Multilingual mixture screen and additional-seed validation](gpu/mixtures/mixture_results.png)
+
+The candidate wins one of four language/seed comparisons with target-only,
+ties one, and loses two; its equal-weight mean change is **−3.9 pp**. Against
+the original multilingual control it wins two and loses two, averaging
+**−2.6 pp**. The isolated +21.1-point Javanese result cannot support a stable
+improvement claim. The tested mixture changes should **not** replace the
+original configuration on this evidence. This does not establish that other
+multilingual training methods cannot help.
+
+All **22 adapters and 66 checkpoint evaluations** completed; all 66 metrics
+were independently recomputed from the saved predictions. There were 10 screen
+runs and 12 additional-seed runs, all on A30 MIG GPUs through Slurm. No new
+test evaluation was performed. [Validation metrics](gpu/mixtures/validation_summary.csv),
+[per-seed comparisons](gpu/mixtures/validation_comparisons.csv), and
+[per-idiom gains/losses](gpu/mixtures/validation_idiom_deltas.csv) are available
+for Alexander and Jason. The descriptive idiom-bootstrap intervals all cross
+zero; they reuse the screened dev idioms and hold the two seeds fixed, so they
+are not independent confirmatory intervals.
+
+Two diagnostics affect interpretation. First, the repeated seed-17 Javanese
+target-only run finishes at 68.4%, versus 73.7% in the earlier LR pilot; the
+original multilingual repeat remains at 52.6%. Train/dev hashes, pinned model,
+core packages, GPU type, and dtype match, but the training trajectories differ.
+The runner seeds the random generators but does not enable deterministic
+PyTorch algorithms. The reason has not been isolated; do not attribute the one-idiom difference to
+a hyperparameter improvement. See the [repeat comparison](gpu/mixtures/repeatability.csv)
+and [configuration checks](gpu/mixtures/repeatability_checks.json).
+
+Second, dataset-level balance does not ensure batch-level balance. Reconstructing
+the exact shuffles shows that the new seed-17 mixtures finish epoch 2 with a
+four-row, all-literal batch. The Javanese 76% run has literal recall 100% and
+figurative recall 5.3% at that checkpoint, despite lower training loss. This is
+an association, not proof that the last batch caused the collapse. The original
+multilingual Javanese seed-29 run provides another example: its first epoch
+predicts literal for every dev row after 11 of the final 12 training rows were
+literal (including an all-literal eight-row batch). A subsequent
+controlled experiment should compare label-balanced minibatches for **both**
+target-only and multilingual, keeping the same 100 rows and 13 optimizer steps
+per epoch. [Batch counts](gpu/mixtures/batch_label_counts.csv) are reproducible
+with `scripts/audit_mixture_batches.py`. The present mixture experiment keeps
+the original random-row batching throughout.
 
 The Slurm runner, package pins, and reproduction commands are in the
 [README](../README.md). All model files, caches, adapters, and job outputs stay

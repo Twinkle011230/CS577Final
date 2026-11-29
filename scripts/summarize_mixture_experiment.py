@@ -76,6 +76,26 @@ def freeze(path, content):
         path.write_text(json.dumps(content, indent=2) + "\n")
 
 
+def compare_previous_pilot():
+    rows, checks = [], []
+    for condition in ["target_only", "target_plus_multilingual"]:
+        old = Path("reports/gpu/pilots") / condition / "lr_0.0002"
+        new = ROOT / "screen/Javanese/17" / condition
+        a, b = [json.loads((p / "config.json").read_text()) for p in [old, new]]
+        checks.append(dict(condition=condition, same_train_hash=a["train_sha256"]==b["train_sha256"],
+            same_dev_hash=a["dev_sha256"]==b["dev_sha256"],
+            same_model_revision=a["environment"]["expected_revision"]==b["environment"]["expected_revision"],
+            same_packages=a["environment"]["packages"]==b["environment"]["packages"],
+            same_gpu_type=a["environment"]["gpu"]==b["environment"]["gpu"],
+            same_dtype=a["environment"]["compute_dtype"]==b["environment"]["compute_dtype"],
+            cause_isolated=False))
+        for x, y in zip(json.loads((old/"epochs.json").read_text()), json.loads((new/"epochs.json").read_text())):
+            rows.append(dict(condition=condition, epoch=x["epoch"], previous_paired=x["paired_accuracy"],
+                current_paired=y["paired_accuracy"], previous_loss=x["train_loss"], current_loss=y["train_loss"]))
+    write_csv(ROOT / "repeatability.csv", rows)
+    (ROOT / "repeatability_checks.json").write_text(json.dumps(checks, indent=2) + "\n")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=["screen", "validation"])
@@ -91,6 +111,7 @@ def main():
         tasks = [make_task(t, seed, c, "validation") for t in TARGETS for seed in [29, 43]
                  for c in protocol["controls"] + [selected["condition"]]]
         freeze(ROOT / "validation_tasks.json", tasks)
+        compare_previous_pilot()
         print(json.dumps(selection, indent=2))
     else:
         selection = json.loads((ROOT / "selection.json").read_text())
@@ -125,7 +146,19 @@ def main():
         write_csv(ROOT / "validation_summary.csv", summaries)
         write_csv(ROOT / "validation_comparisons.csv", comparisons)
         write_csv(ROOT / "validation_idiom_deltas.csv", idiom_rows)
-        print(json.dumps(dict(summary=summaries, comparisons=comparisons), indent=2))
+        aggregate = []
+        for control in protocol["controls"]:
+            deltas = [r[f"delta_seed_{seed}"] for r in comparisons if r["control"] == control
+                      for seed in [29, 43]]
+            assert len(deltas) == 4
+            aggregate.append(dict(control=control, mean_paired_delta=statistics.mean(deltas),
+                positive_language_seed_cases=sum(x>0 for x in deltas),
+                tied_language_seed_cases=sum(x==0 for x in deltas),
+                negative_language_seed_cases=sum(x<0 for x in deltas)))
+        conclusion = dict(candidate=selected, seed_validation_only=True, test_evaluated=False,
+                          comparisons=aggregate)
+        (ROOT / "validation_conclusion.json").write_text(json.dumps(conclusion, indent=2) + "\n")
+        print(json.dumps(dict(summary=summaries, comparisons=comparisons, aggregate=aggregate), indent=2))
 
 
 if __name__ == "__main__":
