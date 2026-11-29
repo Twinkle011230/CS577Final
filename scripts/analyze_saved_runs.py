@@ -88,7 +88,7 @@ def write_csv(path, rows):
         return
     fields = list(dict.fromkeys(k for row in rows for k in row))
     with Path(path).open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fields)
+        w = csv.DictWriter(f, fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
