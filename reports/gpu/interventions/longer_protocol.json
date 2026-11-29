@@ -1,0 +1,24 @@
+{
+  "purpose": "Test whether the multilingual condition needs more updates, after the full batching/objective factorial.",
+  "recipe": "Use the frozen winning recipe in selection.json, chosen from all three seeds by the factorial protocol; no early-seed selection.",
+  "targets": [
+    "Javanese"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "conditions": [
+    "target_only",
+    "target_plus_multilingual"
+  ],
+  "learning_rate": 0.0002,
+  "epochs": 6,
+  "rows_per_epoch": 100,
+  "steps_per_epoch": 13,
+  "endpoint": "Epoch 6 dev paired accuracy; compare within-run epoch 3 to epoch 6, and multilingual to matched epoch-6 target-only plus the original random-SFT epoch-3 target-only. Epochs 4/5 are diagnostic, not substitutes for the primary endpoint.",
+  "repeatability": "Fresh six-epoch runs should reproduce the first three epochs of the matching factorial configuration; verify actual predictions, losses and initialization.",
+  "compute": "Double the epoch-3 examples and optimizer updates for BOTH conditions; within-recipe compute matches.",
+  "evaluation": "Same dev idioms, exploratory; no test evaluation or selection in this stage."
+}

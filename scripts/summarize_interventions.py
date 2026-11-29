@@ -71,6 +71,15 @@ def export(tasks):
     write_csv(ROOT / "epochs.csv", results)
     final = [r for r in results if r["epoch"] == 3]
     write_csv(ROOT / "final.csv", final)
+    stability=[]
+    for condition, batching, objective in sorted({(r["condition"],r["batching"],r["objective"]) for r in results}):
+        group=[r for r in results if (r["condition"],r["batching"],r["objective"])==(condition,batching,objective)]
+        end=[r for r in group if r["epoch"]==3]
+        stability.append(dict(condition=condition,batching=batching,objective=objective,
+            checkpoints=len(group),zero_recall_checkpoints=sum(min(r["literal_accuracy"],r["figurative_accuracy"])==0 for r in group),
+            mean_absolute_recall_gap=st.mean(abs(r["literal_accuracy"]-r["figurative_accuracy"]) for r in group),
+            final_paired_seed_stdev=st.stdev(r["paired_accuracy"] for r in end)))
+    write_csv(ROOT / "stability.csv",stability)
     return results, final, predictions
 
 
