@@ -49,6 +49,13 @@ def main():
         paths=list(Path(t["output"]).rglob("epochs.json"))
         if len(paths)==1 and len(json.loads(paths[0].read_text()))==t["epochs"]:completed+=1
     if complete:completed=len(all_tasks)
+    new_result_note="The new study has no verified aggregate result yet."
+    if complete:
+        end={r["condition"]:100*float(r["paired_accuracy"]) for r in tables["additive_summary"] if int(r["epoch"])==3}
+        new_result_note=(f"**New full-A40 dev means:** multilingual {end['additive_multilingual']:.1f}%, "
+            f"target-finish {end['multilingual_target_finish']:.1f}%, Sundanese auxiliary {end['additive_related']:.1f}%; "
+            f"matched-compute target-only {end['target_repeat150']:.1f}% and original-budget target-only {end['target_only']:.1f}%. "
+            "These are exploratory development results, not new test scores.")
     timestamp=datetime.now().astimezone().isoformat(timespec="seconds")
     commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
     metadata=dict(snapshot_time=timestamp,source_commit=commit,csv_sha256=hashes,
@@ -74,6 +81,8 @@ For Alexander, Jason, Ke, and Dinmukhamed. Snapshot: **{timestamp}**.
 **Completed finding:** changing the training objective improved Javanese multilingual sentence paired accuracy from **64.9% to 75.4%**, but matched candidate-CE target-only reached **80.7%**. We have not established positive multilingual transfer. The archived target-only baseline was also **75.4%**.
 
 **New follow-up:** {completed}/{len(all_tasks)} additive/curriculum training runs completed at this snapshot; {"all results verified below" if complete else "experiments are still running and are not final results"}. These use **dev only**, with full-A40 controls. Earlier locked test results below are from full A30; do not pool the two hardware settings.
+
+{new_result_note}
 
 [Full report]({GITHUB}reports/debugging_report.md) · [Original training notebook]({GITHUB}CS_577.ipynb) · [Branch]({GITHUB.removesuffix('blob/ke/debugging-error-analysis/')}tree/ke/debugging-error-analysis)
 """)

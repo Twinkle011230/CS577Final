@@ -1,0 +1,182 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/staged/manifests",
+    "epoch_manifests": [
+      "reports/gpu/staged/manifests/Javanese_17_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_full_target.jsonl"
+    ],
+    "epoch_learning_rates": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "reset_optimizer_epochs": [
+      4
+    ],
+    "output": "experiments/staged/Javanese_17_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/staged/manifests",
+    "epoch_manifests": [
+      "reports/gpu/staged/manifests/Javanese_17_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_17_full_target.jsonl"
+    ],
+    "epoch_learning_rates": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "reset_optimizer_epochs": [
+      4
+    ],
+    "output": "experiments/staged/Javanese_17_target_plus_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/staged/manifests",
+    "epoch_manifests": [
+      "reports/gpu/staged/manifests/Javanese_29_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl"
+    ],
+    "epoch_learning_rates": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "reset_optimizer_epochs": [
+      4
+    ],
+    "output": "experiments/staged/Javanese_29_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/staged/manifests",
+    "epoch_manifests": [
+      "reports/gpu/staged/manifests/Javanese_29_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl"
+    ],
+    "epoch_learning_rates": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "reset_optimizer_epochs": [
+      4
+    ],
+    "output": "experiments/staged/Javanese_29_target_plus_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/staged/manifests",
+    "epoch_manifests": [
+      "reports/gpu/staged/manifests/Javanese_43_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_target_only.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_full_target.jsonl"
+    ],
+    "epoch_learning_rates": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "reset_optimizer_epochs": [
+      4
+    ],
+    "output": "experiments/staged/Javanese_43_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "manifest_dir": "reports/gpu/staged/manifests",
+    "epoch_manifests": [
+      "reports/gpu/staged/manifests/Javanese_43_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_target_plus_multilingual.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_full_target.jsonl",
+      "reports/gpu/staged/manifests/Javanese_43_full_target.jsonl"
+    ],
+    "epoch_learning_rates": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "reset_optimizer_epochs": [
+      4
+    ],
+    "output": "experiments/staged/Javanese_43_target_plus_multilingual"
+  }
+]
