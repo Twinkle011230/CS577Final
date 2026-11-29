@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Verify locked test evidence and compare with original and matched baselines."""
-from collections import defaultdict
+from collections import Counter,defaultdict
 import hashlib
 import json
 import math
@@ -53,6 +53,23 @@ def main():
         summaries.append(dict(recipe=recipe,condition=condition,split=split,
             **{k:st.mean(r[k] for r in group) for k in SCORES},
             **{f"seed_{r['seed']}":r["paired_accuracy"] for r in group}))
+    patterns=[]
+    pattern_counts=defaultdict(Counter)
+    for (recipe,seed,condition),pred in predictions.items():
+        pairs=defaultdict(dict)
+        for row in pred:pairs[row["idiom_key"]][row["label"]]=row["prediction"]
+        for idiom,labels in pairs.items():
+            assert set(labels)=={"literal","figurative"}
+            literal,figurative=labels["literal"],labels["figurative"]
+            pattern=("both_correct" if (literal,figurative)==("literal","figurative") else
+                     "both_literal" if literal==figurative=="literal" else
+                     "both_figurative" if literal==figurative=="figurative" else "reversed")
+            patterns.append(dict(recipe=recipe,condition=condition,seed=seed,idiom_key=idiom,
+                literal_prediction=literal,figurative_prediction=figurative,pattern=pattern))
+            pattern_counts[recipe,condition][pattern]+=1
+    pattern_summary=[dict(recipe=recipe,condition=condition,idiom_seed_pairs=sum(counts.values()),
+        **{k:counts[k] for k in ("both_correct","both_literal","both_figurative","reversed")})
+        for (recipe,condition),counts in sorted(pattern_counts.items())]
     effects,idiom_rows=[],[]
     controls=[("original_target_only","random_sft_ep3","target_only"),
               ("matched_target_only",selected,"target_only"),
@@ -76,21 +93,31 @@ def main():
     review=[]
     for i,row in enumerate(read_jsonl(Path("midi_manifests/Javanese_test.jsonl"))):
         record={k:row[k] for k in ("language","idiom_key","label","sentence")}
-        baseline_correct,candidate_correct=0,0
+        baseline_correct,candidate_correct,best_correct,matched_correct=0,0,0,0
         for seed in (17,29,43):
             a=predictions["random_sft_ep3",seed,"target_only"][i]
             b=predictions[selected,seed,"target_plus_multilingual"][i]
+            c=predictions[best_target,seed,"target_only"][i]
+            d=predictions[selected,seed,"target_only"][i]
             assert (a["idiom_key"],a["label"])==(row["idiom_key"],row["label"])
-            record[f"baseline_seed_{seed}"]=a["prediction"]
+            record[f"original_target_seed_{seed}"]=a["prediction"]
+            record[f"matched_target_seed_{seed}"]=d["prediction"]
+            record[f"dev_tuned_target_seed_{seed}"]=c["prediction"]
             record[f"multilingual_seed_{seed}"]=b["prediction"]
             baseline_correct+=a["prediction"]==row["label"]
             candidate_correct+=b["prediction"]==row["label"]
-        record.update(baseline_correct=baseline_correct,multilingual_correct=candidate_correct,
-                      change=candidate_correct-baseline_correct,review_category="",reviewer_notes="")
+            best_correct+=c["prediction"]==row["label"]
+            matched_correct+=d["prediction"]==row["label"]
+        record.update(original_target_correct=baseline_correct,multilingual_correct=candidate_correct,
+            matched_target_correct=matched_correct,dev_tuned_target_correct=best_correct,
+            change_vs_original_target=candidate_correct-baseline_correct,
+            change_vs_matched_target=candidate_correct-matched_correct,
+            change_vs_dev_tuned_target=candidate_correct-best_correct,review_category="",reviewer_notes="")
         review.append(record)
-    review.sort(key=lambda r:(r["change"],r["idiom_key"],r["label"]))
+    review.sort(key=lambda r:(r["change_vs_dev_tuned_target"],r["idiom_key"],r["label"]))
     for name,rows in [("metrics",results),("summary",summaries),("comparisons",effects),
-                      ("idiom_deltas",idiom_rows),("error_review",review)]:
+                      ("idiom_deltas",idiom_rows),("error_review",review),
+                      ("pair_patterns",patterns),("pattern_summary",pattern_summary)]:
         write_csv(ROOT/f"test_{name}.csv",rows)
     print(json.dumps(dict(selected=selected,summary=summaries,comparisons=effects),indent=2))
 
