@@ -1,0 +1,87 @@
+{
+  "dataset": "Almheiri/MultIdiom",
+  "revision": "56c1d33669e6884d987dea1559d85769e5adb49a",
+  "source_files": [
+    {
+      "language": "Arabic_UAE",
+      "file_label": "literal",
+      "rows": 98,
+      "type_column_counts": {
+        "literal": 98
+      }
+    },
+    {
+      "language": "Arabic_UAE",
+      "file_label": "figurative",
+      "rows": 100,
+      "type_column_counts": {
+        "figurative": 100
+      }
+    },
+    {
+      "language": "Javanese",
+      "file_label": "literal",
+      "rows": 96,
+      "type_column_counts": {
+        "literal": 96
+      }
+    },
+    {
+      "language": "Javanese",
+      "file_label": "figurative",
+      "rows": 104,
+      "type_column_counts": {
+        "figurative": 104
+      }
+    },
+    {
+      "language": "Arabic_Syrian",
+      "file_label": "literal",
+      "rows": 100,
+      "type_column_counts": {
+        "literal": 100
+      }
+    },
+    {
+      "language": "Arabic_Syrian",
+      "file_label": "figurative",
+      "rows": 100,
+      "type_column_counts": {
+        "figurative": 100
+      }
+    },
+    {
+      "language": "Sundanese",
+      "file_label": "literal",
+      "rows": 72,
+      "type_column_counts": {
+        "literal": 72
+      }
+    },
+    {
+      "language": "Sundanese",
+      "file_label": "figurative",
+      "rows": 100,
+      "type_column_counts": {
+        "figurative": 100
+      }
+    },
+    {
+      "language": "Japanese",
+      "file_label": "literal",
+      "rows": 109,
+      "type_column_counts": {
+        "literal": 109
+      }
+    },
+    {
+      "language": "Japanese",
+      "file_label": "figurative",
+      "rows": 115,
+      "type_column_counts": {
+        "figurative": 115
+      }
+    }
+  ],
+  "manifest_rows_verified": 2554
+}

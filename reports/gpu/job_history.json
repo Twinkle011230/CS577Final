@@ -1,0 +1,50 @@
+[
+  {
+    "JobID": "496507",
+    "State": "FAILED",
+    "ExitCode": "1:0",
+    "Elapsed": "00:00:24",
+    "NodeList": "scholar-h002",
+    "note": "Initial positional-logit check used an overly strict BF16 tolerance; stopped before scoring."
+  },
+  {
+    "JobID": "496514",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:01:21",
+    "NodeList": "scholar-h002",
+    "note": "Reload-path check succeeded after allowing BF16 GEMM rounding differences."
+  },
+  {
+    "JobID": "496521",
+    "State": "FAILED",
+    "ExitCode": "1:0",
+    "Elapsed": "00:00:32",
+    "NodeList": "scholar-h002",
+    "note": "Target-only pilot with default allocator exhausted memory before first epoch completed."
+  },
+  {
+    "JobID": "496522",
+    "State": "FAILED",
+    "ExitCode": "1:0",
+    "Elapsed": "00:00:33",
+    "NodeList": "scholar-h002",
+    "note": "Multilingual pilot with default allocator exhausted memory before first epoch completed."
+  },
+  {
+    "JobID": "496523",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:07:54",
+    "NodeList": "scholar-h002",
+    "note": "Three target-only LR pilots completed with expandable allocation."
+  },
+  {
+    "JobID": "496524",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:07:52",
+    "NodeList": "scholar-h002",
+    "note": "Three multilingual LR pilots completed with expandable allocation."
+  }
+]

@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""Dev-only adapter reload checks and fresh LR pilots. Run through Slurm."""
+import argparse
+import gc
+import hashlib
+from importlib.metadata import version
+import json
+import os
+from pathlib import Path
+import random
+import sys
+
+from analyze_saved_runs import read_jsonl, metrics, write_csv
+from notebook_functions import load_functions
+
+MODEL = "google/gemma-3-4b-it"
+
+
+def args_parser():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("mode", choices=["preflight", "reload-check", "train"])
+    p.add_argument("--data", type=Path, default=Path("midi_manifests"))
+    p.add_argument("--notebook", type=Path, default=Path("CS_577.ipynb"))
+    p.add_argument("--output", type=Path, default=Path("experiments/dev_pilot"))
+    p.add_argument("--local-model", type=Path, help="Exact pinned HF snapshot, including tokenizer")
+    p.add_argument("--target", choices=["Arabic_UAE", "Javanese"], default="Javanese")
+    p.add_argument("--seed", type=int, default=17)
+    p.add_argument("--conditions", nargs="+", default=["target_only", "target_plus_multilingual"],
+                   choices=["target_only", "target_repetition", "target_plus_one", "target_plus_multilingual"])
+    p.add_argument("--learning-rates", type=float, nargs="+", default=[2e-4, 1e-4, 5e-5])
+    p.add_argument("--epochs", type=int, default=3)
+    return p
+
+
+def main(args):
+    from huggingface_hub import get_token, hf_hub_download
+    revision = (args.data / "gemma3/model_revision.txt").read_text().strip()
+    if args.local_model:
+        if not (args.local_model / "config.json").is_file():
+            raise SystemExit("Local checkpoint is missing config.json")
+        source, kwargs = str(args.local_model), {"local_files_only": True}
+    else:
+        if not get_token():
+            raise SystemExit("Gemma access unavailable. Run hf auth login locally, or supply --local-model. Do not paste a token into chat or commit it.")
+        hf_hub_download(MODEL, "config.json", revision=revision)
+        source, kwargs = MODEL, {"revision": revision}
+    if args.mode == "preflight":
+        print(json.dumps(dict(model=source, revision=revision, config_access=True)))
+        return
+    if not os.environ.get("SLURM_JOB_ID"):
+        raise SystemExit("Submit this script with slurm/gemma_diagnostics.sbatch; do not run models on the front node.")
+    import torch
+    import torch.nn.functional as F
+    from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, set_seed
+    from peft import LoraConfig, PeftModel, get_peft_model, prepare_model_for_kbit_training
+    if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
+        raise SystemExit("This pilot requires exactly one allocated CUDA GPU")
+    dtype = torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
+    tokenizer = AutoTokenizer.from_pretrained(source, **kwargs)
+    ns = load_functions(args.notebook,
+        ["example_prompt", "encode_prompt", "encode_labels", "completion_logits", "classify_rows"],
+        {"torch": torch, "F": F, "LABELS": ("literal", "figurative"), "MAX_PROMPT_TOKENS": 512})
+    label_ids = ns["encode_labels"](tokenizer)
+    dev = read_jsonl(args.data / f"{args.target}_dev.jsonl")
+    environment = dict(model=source, expected_revision=revision,
+        local_checkpoint_revision_verified=False if args.local_model else True,
+        gpu=torch.cuda.get_device_name(), compute_dtype=str(dtype),
+        allocator=os.environ.get("PYTORCH_ALLOC_CONF", "default"),
+        label_ids=label_ids, label_token_counts={k: len(v) for k, v in label_ids.items()},
+        packages={p: version(p) for p in ("torch", "transformers", "peft", "accelerate", "bitsandbytes")},
+        notebook_sha256=hashlib.sha256(args.notebook.read_bytes()).hexdigest())
+    args.output.mkdir(parents=True, exist_ok=True)
+
+    def load_base(prepare):
+        quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                                  bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=dtype)
+        base = Gemma3ForConditionalGeneration.from_pretrained(source, **kwargs, quantization_config=quant,
+                    device_map={"": 0}, torch_dtype=dtype, attn_implementation="sdpa")
+        base.config.use_cache = False
+        if prepare:
+            base = prepare_model_for_kbit_training(base, use_gradient_checkpointing=False)
+        return base
+
+    def evaluate(model, directory):
+        rows = ns["classify_rows"](model, tokenizer, label_ids, dev)
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / "dev_sentence_predictions.jsonl").write_text(
+            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+        scores = metrics(rows)
+        (directory / "dev_sentence_metrics.json").write_text(json.dumps(scores, indent=2) + "\n")
+        return rows, scores
+
+    def check_logit_positions(model):
+        prefix = ns["encode_prompt"](tokenizer, dev[0])
+        model.eval()
+        with torch.inference_mode():
+            for ids in label_ids.values():
+                x = torch.tensor([prefix + ids], device=model.get_input_embeddings().weight.device)
+                full = model(input_ids=x, use_cache=False).logits[0, len(prefix)-1:-1].float()
+                selected = ns["completion_logits"](model, prefix, ids)
+                # BF16 GEMMs with different output shapes can differ by a few ULPs.
+                # This checks causal positions, not bitwise equality across kernels.
+                torch.testing.assert_close(selected, full, rtol=.02, atol=.125)
+                print("logit_position_check", dict(label_tokens=len(ids),
+                      max_abs_difference=(selected-full).abs().max().item()), flush=True)
+
+    if args.mode == "reload-check":
+        summaries = []
+        for condition in args.conditions:
+            destination = args.output / args.target / str(args.seed) / condition / "reload_check"
+            destination.mkdir(parents=True, exist_ok=False)
+            (destination / "environment.json").write_text(json.dumps(environment, indent=2) + "\n")
+            adapter = args.data / "gemma3" / args.target / str(args.seed) / condition / "adapter"
+            variants = {}
+            for variant, prepare in [("archived_test_loading", False), ("matched_training_loading", True)]:
+                base = load_base(prepare)
+                model = PeftModel.from_pretrained(base, str(adapter), is_trainable=False)
+                check_logit_positions(model)
+                rows, scores = evaluate(model, destination / variant)
+                variants[variant] = rows
+                summaries.append(dict(target=args.target, seed=args.seed, condition=condition, variant=variant,
+                    peak_reserved_gib=torch.cuda.max_memory_reserved()/2**30, **scores))
+                del model, base
+                gc.collect()
+                torch.cuda.empty_cache()
+            a, b = variants.values()
+            saved = read_jsonl(adapter.parent / "dev_sentence_predictions.jsonl")
+            assert [(r["language"], r["idiom_key"], r["label"]) for r in saved] == [
+                (r["language"], r["idiom_key"], r["label"]) for r in b]
+            comparison = dict(flips=sum(x["prediction"] != y["prediction"] for x, y in zip(a, b)),
+                max_score_difference=max(abs(x["label_scores"][label]-y["label_scores"][label])
+                                         for x, y in zip(a, b) for label in label_ids),
+                matched_loading_flips_vs_archived_dev=sum(x["prediction"] != y["prediction"] for x, y in zip(saved, b)),
+                archived_dev_metrics=metrics(saved))
+            (destination / "comparison.json").write_text(json.dumps(comparison, indent=2) + "\n")
+            print(condition, comparison, flush=True)
+        write_csv(args.output / "reload_summary.csv", summaries)
+        return
+
+    all_results = []
+    for condition in args.conditions:
+        train_path = args.data / f"{args.target}_{args.seed}_{condition}.jsonl"
+        rows = read_jsonl(train_path)
+        encoded = [(ns["encode_prompt"](tokenizer, r), label_ids[r["label"]]) for r in rows]
+        for lr in args.learning_rates:
+            config = dict(target=args.target, seed=args.seed, condition=condition, learning_rate=lr,
+                          epochs=args.epochs, batch_size=8, rank=8, alpha=16, dropout=.05,
+                          weight_decay=.01, max_grad_norm=1., schedule="constant",
+                          train_sha256=hashlib.sha256(train_path.read_bytes()).hexdigest(),
+                          dev_sha256=hashlib.sha256((args.data / f"{args.target}_dev.jsonl").read_bytes()).hexdigest(),
+                          environment=environment)
+            fingerprint = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()[:12]
+            destination = args.output / args.target / str(args.seed) / condition / f"lr_{lr:g}_{fingerprint}"
+            # Refuse to mix fresh runs with partially completed or old results.
+            destination.mkdir(parents=True, exist_ok=False)
+            (destination / "config.json").write_text(json.dumps(config, indent=2) + "\n")
+            set_seed(args.seed)
+            base = load_base(False)
+            base = prepare_model_for_kbit_training(base, use_gradient_checkpointing=True,
+                        gradient_checkpointing_kwargs={"use_reentrant": False})
+            # Match the notebook: seed immediately before adapter initialization.
+            set_seed(args.seed)
+            model = get_peft_model(base, LoraConfig(r=8, lora_alpha=16, lora_dropout=.05, bias="none",
+                task_type="CAUSAL_LM", target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+                exclude_modules=r".*vision_tower.*"))
+            trainable = [p for p in model.parameters() if p.requires_grad]
+            optimizer = torch.optim.AdamW(trainable, lr=lr, weight_decay=.01)
+            rng, logs = random.Random(args.seed), []
+            for epoch in range(1, args.epochs + 1):
+                model.train()  # Evaluation switches to eval mode; restore dropout for every epoch.
+                order = list(range(len(rows)))
+                rng.shuffle(order)
+                losses = []
+                for start in range(0, len(order), 8):
+                    batch = order[start:start+8]
+                    optimizer.zero_grad(set_to_none=True)
+                    for index in batch:
+                        prefix, ids = encoded[index]
+                        logits = ns["completion_logits"](model, prefix, ids)
+                        loss = F.cross_entropy(logits, torch.tensor(ids, device=logits.device))
+                        if not torch.isfinite(loss):
+                            raise FloatingPointError("Non-finite training loss")
+                        (loss / len(batch)).backward()
+                        losses.append(loss.detach().item())
+                    torch.nn.utils.clip_grad_norm_(trainable, 1., error_if_nonfinite=True)
+                    optimizer.step()
+                checkpoint = destination / f"epoch_{epoch}"
+                _, scores = evaluate(model, checkpoint)
+                model.save_pretrained(checkpoint / "adapter")
+                log = dict(target=args.target, seed=args.seed, condition=condition, lr=lr, epoch=epoch,
+                    train_loss=sum(losses)/len(losses), prompt_tokens_per_epoch=sum(len(p) for p, _ in encoded),
+                    peak_reserved_gib=torch.cuda.max_memory_reserved()/2**30,
+                    **scores)
+                logs.append(log)
+                all_results.append(log)
+                (destination / "epochs.json").write_text(json.dumps(logs, indent=2) + "\n")
+                write_csv(args.output / "pilot_summary.csv", all_results)
+                print(log, flush=True)
+            del model, base, optimizer, trainable, logits, loss
+            gc.collect()
+            torch.cuda.empty_cache()
+
+
+if __name__ == "__main__":
+    main(args_parser().parse_args())

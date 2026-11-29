@@ -1,0 +1,12 @@
+*.zip
+/midi_manifests/
+/gemma3_test_predictions/
+/wget-log
+/.venv/
+/.cache/
+/experiments/
+/logs/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/

@@ -1,0 +1,2016 @@
+target,seed,condition,split,mode,idiom_key,outcome
+Arabic_UAE,17,target_only,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,17,target_only,dev,sentence,هب ريح,both_correct
+Arabic_UAE,17,target_only,dev,sentence,حشاشة اليوف,both_literal
+Arabic_UAE,17,target_only,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,17,target_only,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,17,target_only,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,17,target_only,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,17,target_only,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,17,target_only,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,17,target_only,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,17,target_only,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,17,target_only,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,17,target_only,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,17,target_only,dev,sentence,سنافي,both_correct
+Arabic_UAE,17,target_only,dev,sentence,ضاق صدره,both_literal
+Arabic_UAE,17,target_only,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,17,target_only,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,17,target_only,dev,sentence,مب هين,both_figurative
+Arabic_UAE,17,target_only,dev,sentence,ما عليه زود,both_correct
+Arabic_UAE,17,target_only,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,17,target_only,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,17,target_only,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,17,target_only,test,dialogue,لوح,both_correct
+Arabic_UAE,17,target_only,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,17,target_only,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,17,target_only,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,17,target_only,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,17,target_only,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_only,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_only,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,17,target_only,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,17,target_only,test,dialogue,بين نارين,both_correct
+Arabic_UAE,17,target_only,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,17,target_only,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,17,target_only,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_only,test,dialogue,بعد قلبي,both_correct
+Arabic_UAE,17,target_only,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,17,target_only,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,17,target_only,test,dialogue,على راسي,both_correct
+Arabic_UAE,17,target_only,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,لوح,both_literal
+Arabic_UAE,17,target_only,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,عض الأرض,both_figurative
+Arabic_UAE,17,target_only,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,17,target_only,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,17,target_only,test,sentence,في عيوني,both_correct
+Arabic_UAE,17,target_only,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,17,target_only,test,sentence,لوح,both_correct
+Arabic_UAE,17,target_only,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,17,target_only,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,17,target_only,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,17,target_only,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,17,target_only,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,17,target_only,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_only,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,17,target_only,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,17,target_only,test,sentence,بين نارين,both_correct
+Arabic_UAE,17,target_only,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_only,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,17,target_only,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_only,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,17,target_only,test,sentence,ياكل الأخضر واليابس,both_literal
+Arabic_UAE,17,target_only,test,sentence,عض الأرض,both_correct
+Arabic_UAE,17,target_only,test,sentence,على راسي,both_literal
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,هب ريح,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,ما يعرف كوعه من بوعه,both_wrong
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,سنافي,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,مب هين,both_figurative
+Arabic_UAE,17,target_plus_multilingual,dev,sentence,ما عليه زود,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,وسّع صدره,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,لوح,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,بين نارين,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,dialogue,على راسي,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,لوح,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,عض الأرض,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,في عيوني,both_literal
+Arabic_UAE,17,target_plus_multilingual,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,لوح,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,17,target_plus_multilingual,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,بين نارين,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_plus_multilingual,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,عض الأرض,both_correct
+Arabic_UAE,17,target_plus_multilingual,test,sentence,على راسي,both_literal
+Arabic_UAE,17,target_plus_one,dev,sentence,على هالخشم,both_figurative
+Arabic_UAE,17,target_plus_one,dev,sentence,هب ريح,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,حشاشة اليوف,both_literal
+Arabic_UAE,17,target_plus_one,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,17,target_plus_one,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,17,target_plus_one,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,17,target_plus_one,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,17,target_plus_one,dev,sentence,سنافي,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,17,target_plus_one,dev,sentence,مب هين,both_figurative
+Arabic_UAE,17,target_plus_one,dev,sentence,ما عليه زود,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,في عيوني,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,لوح,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_plus_one,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,بين نارين,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,بعد قلبي,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,17,target_plus_one,test,dialogue,على راسي,both_correct
+Arabic_UAE,17,target_plus_one,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,لوح,both_literal
+Arabic_UAE,17,target_plus_one,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,17,target_plus_one,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,17,target_plus_one,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,17,target_plus_one,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,في عيوني,both_literal
+Arabic_UAE,17,target_plus_one,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,لوح,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,17,target_plus_one,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,بين نارين,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,عمك أصمخ,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,ياكل الأخضر واليابس,both_literal
+Arabic_UAE,17,target_plus_one,test,sentence,عض الأرض,both_correct
+Arabic_UAE,17,target_plus_one,test,sentence,على راسي,both_literal
+Arabic_UAE,17,target_repetition,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,هب ريح,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,17,target_repetition,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,17,target_repetition,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,17,target_repetition,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,17,target_repetition,dev,sentence,سنافي,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,17,target_repetition,dev,sentence,مب هين,both_figurative
+Arabic_UAE,17,target_repetition,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,17,target_repetition,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,17,target_repetition,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,لوح,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_repetition,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,بين نارين,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,17,target_repetition,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,17,target_repetition,test,dialogue,على راسي,both_correct
+Arabic_UAE,17,target_repetition,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,لوح,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,عض الأرض,both_figurative
+Arabic_UAE,17,target_repetition,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,17,target_repetition,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,في عيوني,both_literal
+Arabic_UAE,17,target_repetition,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,لوح,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,17,target_repetition,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,بين نارين,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,17,target_repetition,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,عض الأرض,both_correct
+Arabic_UAE,17,target_repetition,test,sentence,على راسي,both_correct
+Arabic_UAE,29,target_only,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,29,target_only,dev,sentence,هب ريح,both_correct
+Arabic_UAE,29,target_only,dev,sentence,حشاشة اليوف,both_literal
+Arabic_UAE,29,target_only,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,29,target_only,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,29,target_only,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,29,target_only,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,29,target_only,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,29,target_only,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,29,target_only,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,29,target_only,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,29,target_only,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,29,target_only,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,29,target_only,dev,sentence,سنافي,both_correct
+Arabic_UAE,29,target_only,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,29,target_only,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,29,target_only,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,29,target_only,dev,sentence,مب هين,both_figurative
+Arabic_UAE,29,target_only,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,29,target_only,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,29,target_only,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,29,target_only,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,29,target_only,test,dialogue,لوح,both_correct
+Arabic_UAE,29,target_only,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,29,target_only,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,29,target_only,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,29,target_only,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,29,target_only,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_only,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_only,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,29,target_only,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,29,target_only,test,dialogue,بين نارين,both_correct
+Arabic_UAE,29,target_only,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,29,target_only,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,29,target_only,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_only,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,29,target_only,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,29,target_only,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,29,target_only,test,dialogue,على راسي,both_correct
+Arabic_UAE,29,target_only,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,لوح,both_literal
+Arabic_UAE,29,target_only,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,29,target_only,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,29,target_only,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,29,target_only,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,29,target_only,test,sentence,في عيوني,both_correct
+Arabic_UAE,29,target_only,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,29,target_only,test,sentence,لوح,both_correct
+Arabic_UAE,29,target_only,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,29,target_only,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,29,target_only,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,29,target_only,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,29,target_only,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,29,target_only,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_only,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,29,target_only,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,29,target_only,test,sentence,بين نارين,both_correct
+Arabic_UAE,29,target_only,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,29,target_only,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,29,target_only,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_only,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,29,target_only,test,sentence,ياكل الأخضر واليابس,both_literal
+Arabic_UAE,29,target_only,test,sentence,عض الأرض,both_correct
+Arabic_UAE,29,target_only,test,sentence,على راسي,both_literal
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,هب ريح,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,سنافي,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,مب هين,both_figurative
+Arabic_UAE,29,target_plus_multilingual,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,لوح,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,بين نارين,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,بعد قلبي,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,dialogue,على راسي,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,لوح,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,عض الأرض,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,في عيوني,both_literal
+Arabic_UAE,29,target_plus_multilingual,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,لوح,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,29,target_plus_multilingual,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,بين نارين,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,29,target_plus_multilingual,test,sentence,عض الأرض,both_correct
+Arabic_UAE,29,target_plus_multilingual,test,sentence,على راسي,both_literal
+Arabic_UAE,29,target_plus_one,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,هب ريح,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,حشاشة اليوف,both_literal
+Arabic_UAE,29,target_plus_one,dev,sentence,جلب الدنيا فوق تحت,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,ما يعرف كوعه من بوعه,both_literal
+Arabic_UAE,29,target_plus_one,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,29,target_plus_one,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,29,target_plus_one,dev,sentence,سنافي,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,ضاق صدره,both_literal
+Arabic_UAE,29,target_plus_one,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,29,target_plus_one,dev,sentence,مب هين,both_figurative
+Arabic_UAE,29,target_plus_one,dev,sentence,ما عليه زود,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,في عيوني,both_literal
+Arabic_UAE,29,target_plus_one,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,لوح,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_plus_one,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,بين نارين,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,بعد قلبي,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,29,target_plus_one,test,dialogue,على راسي,both_correct
+Arabic_UAE,29,target_plus_one,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,لوح,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,عض الأرض,both_figurative
+Arabic_UAE,29,target_plus_one,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,29,target_plus_one,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,في عيوني,both_literal
+Arabic_UAE,29,target_plus_one,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,لوح,both_literal
+Arabic_UAE,29,target_plus_one,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,29,target_plus_one,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,صك الباب في ويهه,both_literal
+Arabic_UAE,29,target_plus_one,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,بين نارين,both_literal
+Arabic_UAE,29,target_plus_one,test,sentence,عمك أصمخ,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,ياكل الأخضر واليابس,both_literal
+Arabic_UAE,29,target_plus_one,test,sentence,عض الأرض,both_correct
+Arabic_UAE,29,target_plus_one,test,sentence,على راسي,both_literal
+Arabic_UAE,29,target_repetition,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,هب ريح,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,حشاشة اليوف,both_literal
+Arabic_UAE,29,target_repetition,dev,sentence,جلب الدنيا فوق تحت,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,ويهي احترق,both_literal
+Arabic_UAE,29,target_repetition,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,29,target_repetition,dev,sentence,ما ينبلع,both_literal
+Arabic_UAE,29,target_repetition,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,29,target_repetition,dev,sentence,ما عنده دم,both_literal
+Arabic_UAE,29,target_repetition,dev,sentence,سنافي,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,ضاق صدره,both_literal
+Arabic_UAE,29,target_repetition,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,29,target_repetition,dev,sentence,مب هين,both_wrong
+Arabic_UAE,29,target_repetition,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,29,target_repetition,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,في عيوني,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,لوح,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_repetition,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,بين نارين,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,بعد قلبي,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,29,target_repetition,test,dialogue,على راسي,both_correct
+Arabic_UAE,29,target_repetition,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,لوح,both_literal
+Arabic_UAE,29,target_repetition,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,29,target_repetition,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,29,target_repetition,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,29,target_repetition,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,في عيوني,both_literal
+Arabic_UAE,29,target_repetition,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,لوح,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,29,target_repetition,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,بين نارين,both_literal
+Arabic_UAE,29,target_repetition,test,sentence,عمك أصمخ,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,ياكل الأخضر واليابس,both_literal
+Arabic_UAE,29,target_repetition,test,sentence,عض الأرض,both_correct
+Arabic_UAE,29,target_repetition,test,sentence,على راسي,both_literal
+Arabic_UAE,43,target_only,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,43,target_only,dev,sentence,هب ريح,both_correct
+Arabic_UAE,43,target_only,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,43,target_only,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,43,target_only,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,43,target_only,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,43,target_only,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,43,target_only,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,43,target_only,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,43,target_only,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,43,target_only,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,43,target_only,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,43,target_only,dev,sentence,ما عنده دم,both_correct
+Arabic_UAE,43,target_only,dev,sentence,سنافي,both_correct
+Arabic_UAE,43,target_only,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,43,target_only,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,43,target_only,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,43,target_only,dev,sentence,مب هين,both_figurative
+Arabic_UAE,43,target_only,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,43,target_only,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,43,target_only,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,43,target_only,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,43,target_only,test,dialogue,لوح,both_correct
+Arabic_UAE,43,target_only,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,43,target_only,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,43,target_only,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,43,target_only,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,43,target_only,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_only,test,dialogue,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_only,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,43,target_only,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,43,target_only,test,dialogue,بين نارين,both_correct
+Arabic_UAE,43,target_only,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,43,target_only,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,43,target_only,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_only,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,43,target_only,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_only,test,dialogue,عض الأرض,both_figurative
+Arabic_UAE,43,target_only,test,dialogue,على راسي,both_correct
+Arabic_UAE,43,target_only,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,لوح,both_literal
+Arabic_UAE,43,target_only,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,43,target_only,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,43,target_only,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,43,target_only,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,43,target_only,test,sentence,في عيوني,both_correct
+Arabic_UAE,43,target_only,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,43,target_only,test,sentence,لوح,both_correct
+Arabic_UAE,43,target_only,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,43,target_only,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,43,target_only,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,43,target_only,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,43,target_only,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,43,target_only,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,43,target_only,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,43,target_only,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,43,target_only,test,sentence,بين نارين,both_correct
+Arabic_UAE,43,target_only,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_only,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,43,target_only,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_only,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,43,target_only,test,sentence,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_only,test,sentence,عض الأرض,both_correct
+Arabic_UAE,43,target_only,test,sentence,على راسي,both_literal
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,هب ريح,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,ما عنده دم,both_figurative
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,سنافي,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,مب هين,both_figurative
+Arabic_UAE,43,target_plus_multilingual,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,وسّع صدره,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,لوح,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,بين نارين,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,عض الأرض,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,dialogue,على راسي,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,لوح,both_literal
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,43,target_plus_multilingual,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,في عيوني,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,لوح,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,43,target_plus_multilingual,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,بين نارين,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_plus_multilingual,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,عض الأرض,both_correct
+Arabic_UAE,43,target_plus_multilingual,test,sentence,على راسي,both_literal
+Arabic_UAE,43,target_plus_one,dev,sentence,على هالخشم,both_figurative
+Arabic_UAE,43,target_plus_one,dev,sentence,هب ريح,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,43,target_plus_one,dev,sentence,كل من هب ودب,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,43,target_plus_one,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,43,target_plus_one,dev,sentence,ما عنده دم,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,سنافي,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,43,target_plus_one,dev,sentence,مب هين,both_figurative
+Arabic_UAE,43,target_plus_one,dev,sentence,ما عليه زود,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,في عيوني,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,لوح,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_plus_one,test,dialogue,صك الباب في ويهه,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,بين نارين,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,43,target_plus_one,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,43,target_plus_one,test,dialogue,على راسي,both_correct
+Arabic_UAE,43,target_plus_one,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,لوح,both_literal
+Arabic_UAE,43,target_plus_one,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,43,target_plus_one,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,43,target_plus_one,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,43,target_plus_one,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,في عيوني,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,لوح,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,43,target_plus_one,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,بين نارين,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_plus_one,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,عض الأرض,both_correct
+Arabic_UAE,43,target_plus_one,test,sentence,على راسي,both_literal
+Arabic_UAE,43,target_repetition,dev,sentence,على هالخشم,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,هب ريح,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,حشاشة اليوف,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,43,target_repetition,dev,sentence,كل من هب ودب,both_literal
+Arabic_UAE,43,target_repetition,dev,sentence,ويهي احترق,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,ما يعرف كوعه من بوعه,both_wrong
+Arabic_UAE,43,target_repetition,dev,sentence,ما ينبلع,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,رايتك بيضا,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,كبر في عيني,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,طاح الحطب,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,43,target_repetition,dev,sentence,ما عنده دم,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,سنافي,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,ضاق صدره,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,نشف ريجه,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,43,target_repetition,dev,sentence,مب هين,both_figurative
+Arabic_UAE,43,target_repetition,dev,sentence,ما عليه زود,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,43,target_repetition,test,dialogue,وسّع صدره,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,لوح,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,امسك العصا من النص,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,إيده طويلة,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,دمه خفيف,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,على طرف لساني,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_repetition,test,dialogue,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_repetition,test,dialogue,قلبه اسود,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,لسانه طويل,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,بين نارين,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,عمك أصمخ,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,بعد قلبي,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,عض الأرض,both_correct
+Arabic_UAE,43,target_repetition,test,dialogue,على راسي,both_correct
+Arabic_UAE,43,target_repetition,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,لوح,both_literal
+Arabic_UAE,43,target_repetition,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,43,target_repetition,test,idiom_only,عض الأرض,both_literal
+Arabic_UAE,43,target_repetition,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,43,target_repetition,test,sentence,عنده ظهر,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,في عيوني,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,وسّع صدره,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,لوح,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,امسك العصا من النص,both_literal
+Arabic_UAE,43,target_repetition,test,sentence,إيده طويلة,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,دمه خفيف,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,على طرف لساني,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,ريلي على ريلك,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,صك الباب في ويهه,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,لسانه طويل,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,بين نارين,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,43,target_repetition,test,sentence,غسل إيده منه,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,طلعها من خشمه,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,بعد قلبي,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,ياكل الأخضر واليابس,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,عض الأرض,both_correct
+Arabic_UAE,43,target_repetition,test,sentence,على راسي,both_literal
+Arabic_UAE,,untuned,dev,sentence,على هالخشم,both_figurative
+Arabic_UAE,,untuned,dev,sentence,هب ريح,both_figurative
+Arabic_UAE,,untuned,dev,sentence,حشاشة اليوف,both_figurative
+Arabic_UAE,,untuned,dev,sentence,جلب الدنيا فوق تحت,both_figurative
+Arabic_UAE,,untuned,dev,sentence,كل من هب ودب,both_figurative
+Arabic_UAE,,untuned,dev,sentence,ويهي احترق,both_figurative
+Arabic_UAE,,untuned,dev,sentence,ما يعرف كوعه من بوعه,both_figurative
+Arabic_UAE,,untuned,dev,sentence,ما ينبلع,both_figurative
+Arabic_UAE,,untuned,dev,sentence,رايتك بيضا,both_figurative
+Arabic_UAE,,untuned,dev,sentence,كبر في عيني,both_figurative
+Arabic_UAE,,untuned,dev,sentence,طاح الحطب,both_figurative
+Arabic_UAE,,untuned,dev,sentence,عطاك عمره,both_figurative
+Arabic_UAE,,untuned,dev,sentence,ما عنده دم,both_figurative
+Arabic_UAE,,untuned,dev,sentence,سنافي,both_correct
+Arabic_UAE,,untuned,dev,sentence,ضاق صدره,both_figurative
+Arabic_UAE,,untuned,dev,sentence,نشف ريجه,both_figurative
+Arabic_UAE,,untuned,dev,sentence,تفق برزة,both_correct
+Arabic_UAE,,untuned,dev,sentence,مب هين,both_figurative
+Arabic_UAE,,untuned,dev,sentence,ما عليه زود,both_figurative
+Arabic_UAE,,untuned,test,dialogue,عنده ظهر,both_correct
+Arabic_UAE,,untuned,test,dialogue,في عيوني,both_figurative
+Arabic_UAE,,untuned,test,dialogue,وسّع صدره,both_figurative
+Arabic_UAE,,untuned,test,dialogue,لوح,both_correct
+Arabic_UAE,,untuned,test,dialogue,امسك العصا من النص,both_figurative
+Arabic_UAE,,untuned,test,dialogue,إيده طويلة,both_figurative
+Arabic_UAE,,untuned,test,dialogue,دمه خفيف,both_figurative
+Arabic_UAE,,untuned,test,dialogue,على طرف لساني,both_figurative
+Arabic_UAE,,untuned,test,dialogue,ريلي على ريلك,both_figurative
+Arabic_UAE,,untuned,test,dialogue,صك الباب في ويهه,both_figurative
+Arabic_UAE,,untuned,test,dialogue,قلبه اسود,both_figurative
+Arabic_UAE,,untuned,test,dialogue,لسانه طويل,both_figurative
+Arabic_UAE,,untuned,test,dialogue,بين نارين,both_figurative
+Arabic_UAE,,untuned,test,dialogue,عمك أصمخ,both_figurative
+Arabic_UAE,,untuned,test,dialogue,غسل إيده منه,both_correct
+Arabic_UAE,,untuned,test,dialogue,طلعها من خشمه,both_figurative
+Arabic_UAE,,untuned,test,dialogue,بعد قلبي,both_figurative
+Arabic_UAE,,untuned,test,dialogue,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,,untuned,test,dialogue,عض الأرض,both_figurative
+Arabic_UAE,,untuned,test,dialogue,على راسي,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,عنده ظهر,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,في عيوني,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,وسّع صدره,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,لوح,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,امسك العصا من النص,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,إيده طويلة,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,دمه خفيف,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,على طرف لساني,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,ريلي على ريلك,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,صك الباب في ويهه,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,قلبه اسود,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,لسانه طويل,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,بين نارين,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,عمك أصمخ,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,غسل إيده منه,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,طلعها من خشمه,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,بعد قلبي,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,عض الأرض,both_figurative
+Arabic_UAE,,untuned,test,idiom_only,على راسي,both_figurative
+Arabic_UAE,,untuned,test,sentence,عنده ظهر,both_figurative
+Arabic_UAE,,untuned,test,sentence,في عيوني,both_figurative
+Arabic_UAE,,untuned,test,sentence,وسّع صدره,both_figurative
+Arabic_UAE,,untuned,test,sentence,لوح,both_correct
+Arabic_UAE,,untuned,test,sentence,امسك العصا من النص,both_figurative
+Arabic_UAE,,untuned,test,sentence,إيده طويلة,both_figurative
+Arabic_UAE,,untuned,test,sentence,دمه خفيف,both_figurative
+Arabic_UAE,,untuned,test,sentence,على طرف لساني,both_figurative
+Arabic_UAE,,untuned,test,sentence,ريلي على ريلك,both_figurative
+Arabic_UAE,,untuned,test,sentence,صك الباب في ويهه,both_figurative
+Arabic_UAE,,untuned,test,sentence,قلبه اسود,both_correct
+Arabic_UAE,,untuned,test,sentence,لسانه طويل,both_figurative
+Arabic_UAE,,untuned,test,sentence,بين نارين,both_figurative
+Arabic_UAE,,untuned,test,sentence,عمك أصمخ,both_figurative
+Arabic_UAE,,untuned,test,sentence,غسل إيده منه,both_figurative
+Arabic_UAE,,untuned,test,sentence,طلعها من خشمه,both_figurative
+Arabic_UAE,,untuned,test,sentence,بعد قلبي,both_figurative
+Arabic_UAE,,untuned,test,sentence,ياكل الأخضر واليابس,both_figurative
+Arabic_UAE,,untuned,test,sentence,عض الأرض,both_figurative
+Arabic_UAE,,untuned,test,sentence,على راسي,both_figurative
+Javanese,17,target_only,dev,sentence,setan katon,both_figurative
+Javanese,17,target_only,dev,sentence,gajah marani wantilan,both_correct
+Javanese,17,target_only,dev,sentence,gabah sinawur,both_correct
+Javanese,17,target_only,dev,sentence,kablowok,both_correct
+Javanese,17,target_only,dev,sentence,tamba kesel,both_literal
+Javanese,17,target_only,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,17,target_only,dev,sentence,nyolok mata,both_correct
+Javanese,17,target_only,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,17,target_only,dev,sentence,kakehan tenaga,both_correct
+Javanese,17,target_only,dev,sentence,macan guguh,both_correct
+Javanese,17,target_only,dev,sentence,mbalang uwohe,both_correct
+Javanese,17,target_only,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,17,target_only,dev,sentence,kembang sepasang,both_correct
+Javanese,17,target_only,dev,sentence,lonjong endhog,both_literal
+Javanese,17,target_only,dev,sentence,semut marani gula,both_correct
+Javanese,17,target_only,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_wrong
+Javanese,17,target_only,dev,sentence,perang batin,both_figurative
+Javanese,17,target_only,dev,sentence,nyokot kelut,both_correct
+Javanese,17,target_only,dev,sentence,ngabang bironi,both_correct
+Javanese,17,target_only,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,17,target_only,test,dialogue,sigar semangka,both_correct
+Javanese,17,target_only,test,dialogue,nyangga bokong,both_figurative
+Javanese,17,target_only,test,dialogue,balung gajah,both_correct
+Javanese,17,target_only,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,17,target_only,test,dialogue,jarit luwes ing sampiran,both_figurative
+Javanese,17,target_only,test,dialogue,nandur wiji keli,both_correct
+Javanese,17,target_only,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_only,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,17,target_only,test,dialogue,ngubak-ubak banyu bening,both_correct
+Javanese,17,target_only,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,17,target_only,test,dialogue,cangkem catel,both_figurative
+Javanese,17,target_only,test,dialogue,nemu gudel,both_figurative
+Javanese,17,target_only,test,dialogue,nggadho ati,both_figurative
+Javanese,17,target_only,test,dialogue,mambu kulit daging,both_correct
+Javanese,17,target_only,test,dialogue,beras setengah,both_correct
+Javanese,17,target_only,test,dialogue,ula marani gitik,both_correct
+Javanese,17,target_only,test,dialogue,mangan ati,both_correct
+Javanese,17,target_only,test,dialogue,nampel puluk,both_figurative
+Javanese,17,target_only,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,17,target_only,test,idiom_only,sigar semangka,both_literal
+Javanese,17,target_only,test,idiom_only,nyangga bokong,both_figurative
+Javanese,17,target_only,test,idiom_only,balung gajah,both_figurative
+Javanese,17,target_only,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,17,target_only,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,17,target_only,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,17,target_only,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_only,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,17,target_only,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,17,target_only,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,17,target_only,test,idiom_only,cangkem catel,both_figurative
+Javanese,17,target_only,test,idiom_only,nemu gudel,both_figurative
+Javanese,17,target_only,test,idiom_only,nggadho ati,both_figurative
+Javanese,17,target_only,test,idiom_only,mambu kulit daging,both_literal
+Javanese,17,target_only,test,idiom_only,beras setengah,both_literal
+Javanese,17,target_only,test,idiom_only,ula marani gitik,both_figurative
+Javanese,17,target_only,test,idiom_only,mangan ati,both_figurative
+Javanese,17,target_only,test,idiom_only,nampel puluk,both_figurative
+Javanese,17,target_only,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,17,target_only,test,sentence,sigar semangka,both_correct
+Javanese,17,target_only,test,sentence,nyangga bokong,both_correct
+Javanese,17,target_only,test,sentence,balung gajah,both_correct
+Javanese,17,target_only,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,17,target_only,test,sentence,jarit luwes ing sampiran,both_correct
+Javanese,17,target_only,test,sentence,nandur wiji keli,both_correct
+Javanese,17,target_only,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_only,test,sentence,kutuk marani sunduk,both_correct
+Javanese,17,target_only,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,17,target_only,test,sentence,nututi layangan pedhot,both_figurative
+Javanese,17,target_only,test,sentence,cangkem catel,both_correct
+Javanese,17,target_only,test,sentence,nemu gudel,both_correct
+Javanese,17,target_only,test,sentence,nggadho ati,both_correct
+Javanese,17,target_only,test,sentence,mambu kulit daging,both_figurative
+Javanese,17,target_only,test,sentence,beras setengah,both_correct
+Javanese,17,target_only,test,sentence,ula marani gitik,both_correct
+Javanese,17,target_only,test,sentence,mangan ati,both_literal
+Javanese,17,target_only,test,sentence,nampel puluk,both_figurative
+Javanese,17,target_plus_multilingual,dev,sentence,setan katon,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,gajah marani wantilan,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,gabah sinawur,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,kablowok,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,tamba kesel,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,kebo nyusu gudel,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,nyolok mata,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,kakehan tenaga,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,macan guguh,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,mbalang uwohe,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,nyangoni kawula minggat,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,kembang sepasang,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,lonjong endhog,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,semut marani gula,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_wrong
+Javanese,17,target_plus_multilingual,dev,sentence,perang batin,both_literal
+Javanese,17,target_plus_multilingual,dev,sentence,nyokot kelut,both_correct
+Javanese,17,target_plus_multilingual,dev,sentence,ngabang bironi,both_literal
+Javanese,17,target_plus_multilingual,test,dialogue,ngiket-iket dhengkul,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,sigar semangka,both_literal
+Javanese,17,target_plus_multilingual,test,dialogue,nyangga bokong,both_literal
+Javanese,17,target_plus_multilingual,test,dialogue,balung gajah,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,17,target_plus_multilingual,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,nandur wiji keli,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,kaya mimi lan mintuna,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,17,target_plus_multilingual,test,dialogue,ngubak-ubak banyu bening,both_literal
+Javanese,17,target_plus_multilingual,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,cangkem catel,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,nemu gudel,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,nggadho ati,both_wrong
+Javanese,17,target_plus_multilingual,test,dialogue,mambu kulit daging,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,beras setengah,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,ula marani gitik,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,mangan ati,both_correct
+Javanese,17,target_plus_multilingual,test,dialogue,nampel puluk,both_correct
+Javanese,17,target_plus_multilingual,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,sigar semangka,both_literal
+Javanese,17,target_plus_multilingual,test,idiom_only,nyangga bokong,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,balung gajah,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,kaya mimi lan mintuna,both_literal
+Javanese,17,target_plus_multilingual,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,cangkem catel,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,nemu gudel,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,nggadho ati,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,mambu kulit daging,both_literal
+Javanese,17,target_plus_multilingual,test,idiom_only,beras setengah,both_literal
+Javanese,17,target_plus_multilingual,test,idiom_only,ula marani gitik,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,mangan ati,both_figurative
+Javanese,17,target_plus_multilingual,test,idiom_only,nampel puluk,both_figurative
+Javanese,17,target_plus_multilingual,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,sigar semangka,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,nyangga bokong,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,balung gajah,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,jarit luwes ing sampiran,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,nandur wiji keli,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,kaya mimi lan mintuna,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,kutuk marani sunduk,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,nututi layangan pedhot,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,cangkem catel,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,nemu gudel,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,nggadho ati,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,mambu kulit daging,both_figurative
+Javanese,17,target_plus_multilingual,test,sentence,beras setengah,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,ula marani gitik,both_literal
+Javanese,17,target_plus_multilingual,test,sentence,mangan ati,both_correct
+Javanese,17,target_plus_multilingual,test,sentence,nampel puluk,both_correct
+Javanese,17,target_plus_one,dev,sentence,setan katon,both_figurative
+Javanese,17,target_plus_one,dev,sentence,gajah marani wantilan,both_figurative
+Javanese,17,target_plus_one,dev,sentence,gabah sinawur,both_correct
+Javanese,17,target_plus_one,dev,sentence,kablowok,both_figurative
+Javanese,17,target_plus_one,dev,sentence,tamba kesel,both_correct
+Javanese,17,target_plus_one,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,17,target_plus_one,dev,sentence,nyolok mata,both_figurative
+Javanese,17,target_plus_one,dev,sentence,pandengan karo srengenge,both_figurative
+Javanese,17,target_plus_one,dev,sentence,kakehan tenaga,both_correct
+Javanese,17,target_plus_one,dev,sentence,macan guguh,both_correct
+Javanese,17,target_plus_one,dev,sentence,mbalang uwohe,both_correct
+Javanese,17,target_plus_one,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,17,target_plus_one,dev,sentence,kembang sepasang,both_correct
+Javanese,17,target_plus_one,dev,sentence,lonjong endhog,both_literal
+Javanese,17,target_plus_one,dev,sentence,semut marani gula,both_correct
+Javanese,17,target_plus_one,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_figurative
+Javanese,17,target_plus_one,dev,sentence,perang batin,both_figurative
+Javanese,17,target_plus_one,dev,sentence,nyokot kelut,both_figurative
+Javanese,17,target_plus_one,dev,sentence,ngabang bironi,both_correct
+Javanese,17,target_plus_one,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,17,target_plus_one,test,dialogue,sigar semangka,both_literal
+Javanese,17,target_plus_one,test,dialogue,nyangga bokong,both_figurative
+Javanese,17,target_plus_one,test,dialogue,balung gajah,both_correct
+Javanese,17,target_plus_one,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,17,target_plus_one,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,17,target_plus_one,test,dialogue,nandur wiji keli,both_correct
+Javanese,17,target_plus_one,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_plus_one,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,17,target_plus_one,test,dialogue,ngubak-ubak banyu bening,both_correct
+Javanese,17,target_plus_one,test,dialogue,nututi layangan pedhot,both_figurative
+Javanese,17,target_plus_one,test,dialogue,cangkem catel,both_figurative
+Javanese,17,target_plus_one,test,dialogue,nemu gudel,both_figurative
+Javanese,17,target_plus_one,test,dialogue,nggadho ati,both_figurative
+Javanese,17,target_plus_one,test,dialogue,mambu kulit daging,both_correct
+Javanese,17,target_plus_one,test,dialogue,beras setengah,both_correct
+Javanese,17,target_plus_one,test,dialogue,ula marani gitik,both_correct
+Javanese,17,target_plus_one,test,dialogue,mangan ati,both_correct
+Javanese,17,target_plus_one,test,dialogue,nampel puluk,both_correct
+Javanese,17,target_plus_one,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,sigar semangka,both_literal
+Javanese,17,target_plus_one,test,idiom_only,nyangga bokong,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,balung gajah,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,cangkem catel,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,nemu gudel,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,nggadho ati,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,mambu kulit daging,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,beras setengah,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,ula marani gitik,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,mangan ati,both_figurative
+Javanese,17,target_plus_one,test,idiom_only,nampel puluk,both_figurative
+Javanese,17,target_plus_one,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,17,target_plus_one,test,sentence,sigar semangka,both_correct
+Javanese,17,target_plus_one,test,sentence,nyangga bokong,both_correct
+Javanese,17,target_plus_one,test,sentence,balung gajah,both_correct
+Javanese,17,target_plus_one,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,17,target_plus_one,test,sentence,jarit luwes ing sampiran,both_correct
+Javanese,17,target_plus_one,test,sentence,nandur wiji keli,both_correct
+Javanese,17,target_plus_one,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_plus_one,test,sentence,kutuk marani sunduk,both_correct
+Javanese,17,target_plus_one,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,17,target_plus_one,test,sentence,nututi layangan pedhot,both_figurative
+Javanese,17,target_plus_one,test,sentence,cangkem catel,both_correct
+Javanese,17,target_plus_one,test,sentence,nemu gudel,both_literal
+Javanese,17,target_plus_one,test,sentence,nggadho ati,both_correct
+Javanese,17,target_plus_one,test,sentence,mambu kulit daging,both_figurative
+Javanese,17,target_plus_one,test,sentence,beras setengah,both_figurative
+Javanese,17,target_plus_one,test,sentence,ula marani gitik,both_correct
+Javanese,17,target_plus_one,test,sentence,mangan ati,both_correct
+Javanese,17,target_plus_one,test,sentence,nampel puluk,both_correct
+Javanese,17,target_repetition,dev,sentence,setan katon,both_correct
+Javanese,17,target_repetition,dev,sentence,gajah marani wantilan,both_correct
+Javanese,17,target_repetition,dev,sentence,gabah sinawur,both_correct
+Javanese,17,target_repetition,dev,sentence,kablowok,both_correct
+Javanese,17,target_repetition,dev,sentence,tamba kesel,both_literal
+Javanese,17,target_repetition,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,17,target_repetition,dev,sentence,nyolok mata,both_correct
+Javanese,17,target_repetition,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,17,target_repetition,dev,sentence,kakehan tenaga,both_correct
+Javanese,17,target_repetition,dev,sentence,macan guguh,both_correct
+Javanese,17,target_repetition,dev,sentence,mbalang uwohe,both_correct
+Javanese,17,target_repetition,dev,sentence,nyangoni kawula minggat,both_literal
+Javanese,17,target_repetition,dev,sentence,kembang sepasang,both_correct
+Javanese,17,target_repetition,dev,sentence,lonjong endhog,both_literal
+Javanese,17,target_repetition,dev,sentence,semut marani gula,both_correct
+Javanese,17,target_repetition,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_literal
+Javanese,17,target_repetition,dev,sentence,perang batin,both_correct
+Javanese,17,target_repetition,dev,sentence,nyokot kelut,both_correct
+Javanese,17,target_repetition,dev,sentence,ngabang bironi,both_literal
+Javanese,17,target_repetition,test,dialogue,ngiket-iket dhengkul,both_correct
+Javanese,17,target_repetition,test,dialogue,sigar semangka,both_literal
+Javanese,17,target_repetition,test,dialogue,nyangga bokong,both_correct
+Javanese,17,target_repetition,test,dialogue,balung gajah,both_correct
+Javanese,17,target_repetition,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,17,target_repetition,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,17,target_repetition,test,dialogue,nandur wiji keli,both_correct
+Javanese,17,target_repetition,test,dialogue,kaya mimi lan mintuna,both_correct
+Javanese,17,target_repetition,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,17,target_repetition,test,dialogue,ngubak-ubak banyu bening,both_literal
+Javanese,17,target_repetition,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,17,target_repetition,test,dialogue,cangkem catel,both_figurative
+Javanese,17,target_repetition,test,dialogue,nemu gudel,both_correct
+Javanese,17,target_repetition,test,dialogue,nggadho ati,both_figurative
+Javanese,17,target_repetition,test,dialogue,mambu kulit daging,both_correct
+Javanese,17,target_repetition,test,dialogue,beras setengah,both_correct
+Javanese,17,target_repetition,test,dialogue,ula marani gitik,both_correct
+Javanese,17,target_repetition,test,dialogue,mangan ati,both_correct
+Javanese,17,target_repetition,test,dialogue,nampel puluk,both_correct
+Javanese,17,target_repetition,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,17,target_repetition,test,idiom_only,sigar semangka,both_literal
+Javanese,17,target_repetition,test,idiom_only,nyangga bokong,both_figurative
+Javanese,17,target_repetition,test,idiom_only,balung gajah,both_literal
+Javanese,17,target_repetition,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,17,target_repetition,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,17,target_repetition,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,17,target_repetition,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,17,target_repetition,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,17,target_repetition,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,17,target_repetition,test,idiom_only,nututi layangan pedhot,both_literal
+Javanese,17,target_repetition,test,idiom_only,cangkem catel,both_figurative
+Javanese,17,target_repetition,test,idiom_only,nemu gudel,both_figurative
+Javanese,17,target_repetition,test,idiom_only,nggadho ati,both_figurative
+Javanese,17,target_repetition,test,idiom_only,mambu kulit daging,both_literal
+Javanese,17,target_repetition,test,idiom_only,beras setengah,both_literal
+Javanese,17,target_repetition,test,idiom_only,ula marani gitik,both_literal
+Javanese,17,target_repetition,test,idiom_only,mangan ati,both_figurative
+Javanese,17,target_repetition,test,idiom_only,nampel puluk,both_figurative
+Javanese,17,target_repetition,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,17,target_repetition,test,sentence,sigar semangka,both_correct
+Javanese,17,target_repetition,test,sentence,nyangga bokong,both_correct
+Javanese,17,target_repetition,test,sentence,balung gajah,both_correct
+Javanese,17,target_repetition,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,17,target_repetition,test,sentence,jarit luwes ing sampiran,both_literal
+Javanese,17,target_repetition,test,sentence,nandur wiji keli,both_correct
+Javanese,17,target_repetition,test,sentence,kaya mimi lan mintuna,both_correct
+Javanese,17,target_repetition,test,sentence,kutuk marani sunduk,both_correct
+Javanese,17,target_repetition,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,17,target_repetition,test,sentence,nututi layangan pedhot,both_literal
+Javanese,17,target_repetition,test,sentence,cangkem catel,both_correct
+Javanese,17,target_repetition,test,sentence,nemu gudel,both_literal
+Javanese,17,target_repetition,test,sentence,nggadho ati,both_correct
+Javanese,17,target_repetition,test,sentence,mambu kulit daging,both_figurative
+Javanese,17,target_repetition,test,sentence,beras setengah,both_correct
+Javanese,17,target_repetition,test,sentence,ula marani gitik,both_correct
+Javanese,17,target_repetition,test,sentence,mangan ati,both_literal
+Javanese,17,target_repetition,test,sentence,nampel puluk,both_correct
+Javanese,29,target_only,dev,sentence,setan katon,both_figurative
+Javanese,29,target_only,dev,sentence,gajah marani wantilan,both_figurative
+Javanese,29,target_only,dev,sentence,gabah sinawur,both_correct
+Javanese,29,target_only,dev,sentence,kablowok,both_figurative
+Javanese,29,target_only,dev,sentence,tamba kesel,both_literal
+Javanese,29,target_only,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,29,target_only,dev,sentence,nyolok mata,both_correct
+Javanese,29,target_only,dev,sentence,pandengan karo srengenge,both_wrong
+Javanese,29,target_only,dev,sentence,kakehan tenaga,both_figurative
+Javanese,29,target_only,dev,sentence,macan guguh,both_correct
+Javanese,29,target_only,dev,sentence,mbalang uwohe,both_figurative
+Javanese,29,target_only,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,29,target_only,dev,sentence,kembang sepasang,both_correct
+Javanese,29,target_only,dev,sentence,lonjong endhog,both_literal
+Javanese,29,target_only,dev,sentence,semut marani gula,both_correct
+Javanese,29,target_only,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_figurative
+Javanese,29,target_only,dev,sentence,perang batin,both_figurative
+Javanese,29,target_only,dev,sentence,nyokot kelut,both_correct
+Javanese,29,target_only,dev,sentence,ngabang bironi,both_figurative
+Javanese,29,target_only,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,29,target_only,test,dialogue,sigar semangka,both_correct
+Javanese,29,target_only,test,dialogue,nyangga bokong,both_figurative
+Javanese,29,target_only,test,dialogue,balung gajah,both_correct
+Javanese,29,target_only,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,29,target_only,test,dialogue,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_only,test,dialogue,nandur wiji keli,both_correct
+Javanese,29,target_only,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_only,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,29,target_only,test,dialogue,ngubak-ubak banyu bening,both_figurative
+Javanese,29,target_only,test,dialogue,nututi layangan pedhot,both_figurative
+Javanese,29,target_only,test,dialogue,cangkem catel,both_figurative
+Javanese,29,target_only,test,dialogue,nemu gudel,both_figurative
+Javanese,29,target_only,test,dialogue,nggadho ati,both_figurative
+Javanese,29,target_only,test,dialogue,mambu kulit daging,both_correct
+Javanese,29,target_only,test,dialogue,beras setengah,both_correct
+Javanese,29,target_only,test,dialogue,ula marani gitik,both_figurative
+Javanese,29,target_only,test,dialogue,mangan ati,both_correct
+Javanese,29,target_only,test,dialogue,nampel puluk,both_figurative
+Javanese,29,target_only,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,29,target_only,test,idiom_only,sigar semangka,both_literal
+Javanese,29,target_only,test,idiom_only,nyangga bokong,both_figurative
+Javanese,29,target_only,test,idiom_only,balung gajah,both_figurative
+Javanese,29,target_only,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,29,target_only,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_only,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,29,target_only,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_only,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,29,target_only,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,29,target_only,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,29,target_only,test,idiom_only,cangkem catel,both_figurative
+Javanese,29,target_only,test,idiom_only,nemu gudel,both_figurative
+Javanese,29,target_only,test,idiom_only,nggadho ati,both_figurative
+Javanese,29,target_only,test,idiom_only,mambu kulit daging,both_literal
+Javanese,29,target_only,test,idiom_only,beras setengah,both_figurative
+Javanese,29,target_only,test,idiom_only,ula marani gitik,both_figurative
+Javanese,29,target_only,test,idiom_only,mangan ati,both_figurative
+Javanese,29,target_only,test,idiom_only,nampel puluk,both_figurative
+Javanese,29,target_only,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,29,target_only,test,sentence,sigar semangka,both_correct
+Javanese,29,target_only,test,sentence,nyangga bokong,both_correct
+Javanese,29,target_only,test,sentence,balung gajah,both_correct
+Javanese,29,target_only,test,sentence,alon-alon waton kelakon,both_figurative
+Javanese,29,target_only,test,sentence,jarit luwes ing sampiran,both_correct
+Javanese,29,target_only,test,sentence,nandur wiji keli,both_correct
+Javanese,29,target_only,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_only,test,sentence,kutuk marani sunduk,both_correct
+Javanese,29,target_only,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,29,target_only,test,sentence,nututi layangan pedhot,both_figurative
+Javanese,29,target_only,test,sentence,cangkem catel,both_correct
+Javanese,29,target_only,test,sentence,nemu gudel,both_correct
+Javanese,29,target_only,test,sentence,nggadho ati,both_correct
+Javanese,29,target_only,test,sentence,mambu kulit daging,both_figurative
+Javanese,29,target_only,test,sentence,beras setengah,both_figurative
+Javanese,29,target_only,test,sentence,ula marani gitik,both_correct
+Javanese,29,target_only,test,sentence,mangan ati,both_correct
+Javanese,29,target_only,test,sentence,nampel puluk,both_figurative
+Javanese,29,target_plus_multilingual,dev,sentence,setan katon,both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,gajah marani wantilan,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,gabah sinawur,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,kablowok,both_figurative
+Javanese,29,target_plus_multilingual,dev,sentence,tamba kesel,both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,kebo nyusu gudel,both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,nyolok mata,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,kakehan tenaga,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,macan guguh,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,mbalang uwohe,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,nyangoni kawula minggat,both_wrong
+Javanese,29,target_plus_multilingual,dev,sentence,kembang sepasang,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,lonjong endhog,both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,semut marani gula,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,perang batin,both_correct
+Javanese,29,target_plus_multilingual,dev,sentence,nyokot kelut,both_literal
+Javanese,29,target_plus_multilingual,dev,sentence,ngabang bironi,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,ngiket-iket dhengkul,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,sigar semangka,both_literal
+Javanese,29,target_plus_multilingual,test,dialogue,nyangga bokong,both_literal
+Javanese,29,target_plus_multilingual,test,dialogue,balung gajah,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,29,target_plus_multilingual,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,nandur wiji keli,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,kaya mimi lan mintuna,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,29,target_plus_multilingual,test,dialogue,ngubak-ubak banyu bening,both_literal
+Javanese,29,target_plus_multilingual,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,cangkem catel,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,nemu gudel,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,nggadho ati,both_wrong
+Javanese,29,target_plus_multilingual,test,dialogue,mambu kulit daging,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,beras setengah,both_literal
+Javanese,29,target_plus_multilingual,test,dialogue,ula marani gitik,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,mangan ati,both_correct
+Javanese,29,target_plus_multilingual,test,dialogue,nampel puluk,both_correct
+Javanese,29,target_plus_multilingual,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,sigar semangka,both_literal
+Javanese,29,target_plus_multilingual,test,idiom_only,nyangga bokong,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,balung gajah,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,kaya mimi lan mintuna,both_literal
+Javanese,29,target_plus_multilingual,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,cangkem catel,both_literal
+Javanese,29,target_plus_multilingual,test,idiom_only,nemu gudel,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,nggadho ati,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,mambu kulit daging,both_literal
+Javanese,29,target_plus_multilingual,test,idiom_only,beras setengah,both_literal
+Javanese,29,target_plus_multilingual,test,idiom_only,ula marani gitik,both_literal
+Javanese,29,target_plus_multilingual,test,idiom_only,mangan ati,both_figurative
+Javanese,29,target_plus_multilingual,test,idiom_only,nampel puluk,both_figurative
+Javanese,29,target_plus_multilingual,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,sigar semangka,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,nyangga bokong,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,balung gajah,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,alon-alon waton kelakon,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,jarit luwes ing sampiran,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,nandur wiji keli,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,kaya mimi lan mintuna,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,kutuk marani sunduk,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,ngubak-ubak banyu bening,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,nututi layangan pedhot,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,cangkem catel,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,nemu gudel,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,nggadho ati,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,mambu kulit daging,both_figurative
+Javanese,29,target_plus_multilingual,test,sentence,beras setengah,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,ula marani gitik,both_correct
+Javanese,29,target_plus_multilingual,test,sentence,mangan ati,both_literal
+Javanese,29,target_plus_multilingual,test,sentence,nampel puluk,both_correct
+Javanese,29,target_plus_one,dev,sentence,setan katon,both_figurative
+Javanese,29,target_plus_one,dev,sentence,gajah marani wantilan,both_figurative
+Javanese,29,target_plus_one,dev,sentence,gabah sinawur,both_correct
+Javanese,29,target_plus_one,dev,sentence,kablowok,both_figurative
+Javanese,29,target_plus_one,dev,sentence,tamba kesel,both_literal
+Javanese,29,target_plus_one,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,29,target_plus_one,dev,sentence,nyolok mata,both_figurative
+Javanese,29,target_plus_one,dev,sentence,pandengan karo srengenge,both_figurative
+Javanese,29,target_plus_one,dev,sentence,kakehan tenaga,both_figurative
+Javanese,29,target_plus_one,dev,sentence,macan guguh,both_correct
+Javanese,29,target_plus_one,dev,sentence,mbalang uwohe,both_figurative
+Javanese,29,target_plus_one,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,29,target_plus_one,dev,sentence,kembang sepasang,both_correct
+Javanese,29,target_plus_one,dev,sentence,lonjong endhog,both_correct
+Javanese,29,target_plus_one,dev,sentence,semut marani gula,both_correct
+Javanese,29,target_plus_one,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_figurative
+Javanese,29,target_plus_one,dev,sentence,perang batin,both_figurative
+Javanese,29,target_plus_one,dev,sentence,nyokot kelut,both_figurative
+Javanese,29,target_plus_one,dev,sentence,ngabang bironi,both_figurative
+Javanese,29,target_plus_one,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,29,target_plus_one,test,dialogue,sigar semangka,both_figurative
+Javanese,29,target_plus_one,test,dialogue,nyangga bokong,both_figurative
+Javanese,29,target_plus_one,test,dialogue,balung gajah,both_figurative
+Javanese,29,target_plus_one,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,29,target_plus_one,test,dialogue,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_plus_one,test,dialogue,nandur wiji keli,both_correct
+Javanese,29,target_plus_one,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_plus_one,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,29,target_plus_one,test,dialogue,ngubak-ubak banyu bening,both_figurative
+Javanese,29,target_plus_one,test,dialogue,nututi layangan pedhot,both_figurative
+Javanese,29,target_plus_one,test,dialogue,cangkem catel,both_figurative
+Javanese,29,target_plus_one,test,dialogue,nemu gudel,both_figurative
+Javanese,29,target_plus_one,test,dialogue,nggadho ati,both_figurative
+Javanese,29,target_plus_one,test,dialogue,mambu kulit daging,both_correct
+Javanese,29,target_plus_one,test,dialogue,beras setengah,both_correct
+Javanese,29,target_plus_one,test,dialogue,ula marani gitik,both_figurative
+Javanese,29,target_plus_one,test,dialogue,mangan ati,both_correct
+Javanese,29,target_plus_one,test,dialogue,nampel puluk,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,sigar semangka,both_literal
+Javanese,29,target_plus_one,test,idiom_only,nyangga bokong,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,balung gajah,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,cangkem catel,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,nemu gudel,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,nggadho ati,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,mambu kulit daging,both_literal
+Javanese,29,target_plus_one,test,idiom_only,beras setengah,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,ula marani gitik,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,mangan ati,both_figurative
+Javanese,29,target_plus_one,test,idiom_only,nampel puluk,both_figurative
+Javanese,29,target_plus_one,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,29,target_plus_one,test,sentence,sigar semangka,both_correct
+Javanese,29,target_plus_one,test,sentence,nyangga bokong,both_correct
+Javanese,29,target_plus_one,test,sentence,balung gajah,both_correct
+Javanese,29,target_plus_one,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,29,target_plus_one,test,sentence,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_plus_one,test,sentence,nandur wiji keli,both_correct
+Javanese,29,target_plus_one,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_plus_one,test,sentence,kutuk marani sunduk,both_correct
+Javanese,29,target_plus_one,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,29,target_plus_one,test,sentence,nututi layangan pedhot,both_figurative
+Javanese,29,target_plus_one,test,sentence,cangkem catel,both_figurative
+Javanese,29,target_plus_one,test,sentence,nemu gudel,both_literal
+Javanese,29,target_plus_one,test,sentence,nggadho ati,both_correct
+Javanese,29,target_plus_one,test,sentence,mambu kulit daging,both_figurative
+Javanese,29,target_plus_one,test,sentence,beras setengah,both_figurative
+Javanese,29,target_plus_one,test,sentence,ula marani gitik,both_correct
+Javanese,29,target_plus_one,test,sentence,mangan ati,both_correct
+Javanese,29,target_plus_one,test,sentence,nampel puluk,both_figurative
+Javanese,29,target_repetition,dev,sentence,setan katon,both_correct
+Javanese,29,target_repetition,dev,sentence,gajah marani wantilan,both_correct
+Javanese,29,target_repetition,dev,sentence,gabah sinawur,both_correct
+Javanese,29,target_repetition,dev,sentence,kablowok,both_correct
+Javanese,29,target_repetition,dev,sentence,tamba kesel,both_literal
+Javanese,29,target_repetition,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,29,target_repetition,dev,sentence,nyolok mata,both_correct
+Javanese,29,target_repetition,dev,sentence,pandengan karo srengenge,both_wrong
+Javanese,29,target_repetition,dev,sentence,kakehan tenaga,both_correct
+Javanese,29,target_repetition,dev,sentence,macan guguh,both_figurative
+Javanese,29,target_repetition,dev,sentence,mbalang uwohe,both_figurative
+Javanese,29,target_repetition,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,29,target_repetition,dev,sentence,kembang sepasang,both_correct
+Javanese,29,target_repetition,dev,sentence,lonjong endhog,both_correct
+Javanese,29,target_repetition,dev,sentence,semut marani gula,both_figurative
+Javanese,29,target_repetition,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_wrong
+Javanese,29,target_repetition,dev,sentence,perang batin,both_correct
+Javanese,29,target_repetition,dev,sentence,nyokot kelut,both_correct
+Javanese,29,target_repetition,dev,sentence,ngabang bironi,both_correct
+Javanese,29,target_repetition,test,dialogue,ngiket-iket dhengkul,both_correct
+Javanese,29,target_repetition,test,dialogue,sigar semangka,both_literal
+Javanese,29,target_repetition,test,dialogue,nyangga bokong,both_figurative
+Javanese,29,target_repetition,test,dialogue,balung gajah,both_correct
+Javanese,29,target_repetition,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,29,target_repetition,test,dialogue,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_repetition,test,dialogue,nandur wiji keli,both_correct
+Javanese,29,target_repetition,test,dialogue,kaya mimi lan mintuna,both_correct
+Javanese,29,target_repetition,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,29,target_repetition,test,dialogue,ngubak-ubak banyu bening,both_correct
+Javanese,29,target_repetition,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,29,target_repetition,test,dialogue,cangkem catel,both_figurative
+Javanese,29,target_repetition,test,dialogue,nemu gudel,both_correct
+Javanese,29,target_repetition,test,dialogue,nggadho ati,both_figurative
+Javanese,29,target_repetition,test,dialogue,mambu kulit daging,both_correct
+Javanese,29,target_repetition,test,dialogue,beras setengah,both_correct
+Javanese,29,target_repetition,test,dialogue,ula marani gitik,both_correct
+Javanese,29,target_repetition,test,dialogue,mangan ati,both_correct
+Javanese,29,target_repetition,test,dialogue,nampel puluk,both_figurative
+Javanese,29,target_repetition,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,29,target_repetition,test,idiom_only,sigar semangka,both_literal
+Javanese,29,target_repetition,test,idiom_only,nyangga bokong,both_figurative
+Javanese,29,target_repetition,test,idiom_only,balung gajah,both_literal
+Javanese,29,target_repetition,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,29,target_repetition,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_repetition,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,29,target_repetition,test,idiom_only,kaya mimi lan mintuna,both_literal
+Javanese,29,target_repetition,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,29,target_repetition,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,29,target_repetition,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,29,target_repetition,test,idiom_only,cangkem catel,both_figurative
+Javanese,29,target_repetition,test,idiom_only,nemu gudel,both_figurative
+Javanese,29,target_repetition,test,idiom_only,nggadho ati,both_figurative
+Javanese,29,target_repetition,test,idiom_only,mambu kulit daging,both_literal
+Javanese,29,target_repetition,test,idiom_only,beras setengah,both_literal
+Javanese,29,target_repetition,test,idiom_only,ula marani gitik,both_figurative
+Javanese,29,target_repetition,test,idiom_only,mangan ati,both_figurative
+Javanese,29,target_repetition,test,idiom_only,nampel puluk,both_figurative
+Javanese,29,target_repetition,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,29,target_repetition,test,sentence,sigar semangka,both_correct
+Javanese,29,target_repetition,test,sentence,nyangga bokong,both_correct
+Javanese,29,target_repetition,test,sentence,balung gajah,both_correct
+Javanese,29,target_repetition,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,29,target_repetition,test,sentence,jarit luwes ing sampiran,both_figurative
+Javanese,29,target_repetition,test,sentence,nandur wiji keli,both_correct
+Javanese,29,target_repetition,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,29,target_repetition,test,sentence,kutuk marani sunduk,both_correct
+Javanese,29,target_repetition,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,29,target_repetition,test,sentence,nututi layangan pedhot,both_figurative
+Javanese,29,target_repetition,test,sentence,cangkem catel,both_correct
+Javanese,29,target_repetition,test,sentence,nemu gudel,both_literal
+Javanese,29,target_repetition,test,sentence,nggadho ati,both_correct
+Javanese,29,target_repetition,test,sentence,mambu kulit daging,both_figurative
+Javanese,29,target_repetition,test,sentence,beras setengah,both_literal
+Javanese,29,target_repetition,test,sentence,ula marani gitik,both_correct
+Javanese,29,target_repetition,test,sentence,mangan ati,both_correct
+Javanese,29,target_repetition,test,sentence,nampel puluk,both_correct
+Javanese,43,target_only,dev,sentence,setan katon,both_correct
+Javanese,43,target_only,dev,sentence,gajah marani wantilan,both_correct
+Javanese,43,target_only,dev,sentence,gabah sinawur,both_correct
+Javanese,43,target_only,dev,sentence,kablowok,both_correct
+Javanese,43,target_only,dev,sentence,tamba kesel,both_literal
+Javanese,43,target_only,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,43,target_only,dev,sentence,nyolok mata,both_correct
+Javanese,43,target_only,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,43,target_only,dev,sentence,kakehan tenaga,both_correct
+Javanese,43,target_only,dev,sentence,macan guguh,both_literal
+Javanese,43,target_only,dev,sentence,mbalang uwohe,both_correct
+Javanese,43,target_only,dev,sentence,nyangoni kawula minggat,both_correct
+Javanese,43,target_only,dev,sentence,kembang sepasang,both_correct
+Javanese,43,target_only,dev,sentence,lonjong endhog,both_literal
+Javanese,43,target_only,dev,sentence,semut marani gula,both_correct
+Javanese,43,target_only,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_wrong
+Javanese,43,target_only,dev,sentence,perang batin,both_figurative
+Javanese,43,target_only,dev,sentence,nyokot kelut,both_literal
+Javanese,43,target_only,dev,sentence,ngabang bironi,both_literal
+Javanese,43,target_only,test,dialogue,ngiket-iket dhengkul,both_correct
+Javanese,43,target_only,test,dialogue,sigar semangka,both_literal
+Javanese,43,target_only,test,dialogue,nyangga bokong,both_correct
+Javanese,43,target_only,test,dialogue,balung gajah,both_correct
+Javanese,43,target_only,test,dialogue,alon-alon waton kelakon,both_correct
+Javanese,43,target_only,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,43,target_only,test,dialogue,nandur wiji keli,both_correct
+Javanese,43,target_only,test,dialogue,kaya mimi lan mintuna,both_correct
+Javanese,43,target_only,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,43,target_only,test,dialogue,ngubak-ubak banyu bening,both_literal
+Javanese,43,target_only,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,43,target_only,test,dialogue,cangkem catel,both_figurative
+Javanese,43,target_only,test,dialogue,nemu gudel,both_correct
+Javanese,43,target_only,test,dialogue,nggadho ati,both_figurative
+Javanese,43,target_only,test,dialogue,mambu kulit daging,both_correct
+Javanese,43,target_only,test,dialogue,beras setengah,both_correct
+Javanese,43,target_only,test,dialogue,ula marani gitik,both_correct
+Javanese,43,target_only,test,dialogue,mangan ati,both_correct
+Javanese,43,target_only,test,dialogue,nampel puluk,both_literal
+Javanese,43,target_only,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,43,target_only,test,idiom_only,sigar semangka,both_literal
+Javanese,43,target_only,test,idiom_only,nyangga bokong,both_figurative
+Javanese,43,target_only,test,idiom_only,balung gajah,both_literal
+Javanese,43,target_only,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,43,target_only,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,43,target_only,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,43,target_only,test,idiom_only,kaya mimi lan mintuna,both_literal
+Javanese,43,target_only,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,43,target_only,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,43,target_only,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,43,target_only,test,idiom_only,cangkem catel,both_figurative
+Javanese,43,target_only,test,idiom_only,nemu gudel,both_figurative
+Javanese,43,target_only,test,idiom_only,nggadho ati,both_figurative
+Javanese,43,target_only,test,idiom_only,mambu kulit daging,both_literal
+Javanese,43,target_only,test,idiom_only,beras setengah,both_literal
+Javanese,43,target_only,test,idiom_only,ula marani gitik,both_literal
+Javanese,43,target_only,test,idiom_only,mangan ati,both_figurative
+Javanese,43,target_only,test,idiom_only,nampel puluk,both_figurative
+Javanese,43,target_only,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,43,target_only,test,sentence,sigar semangka,both_correct
+Javanese,43,target_only,test,sentence,nyangga bokong,both_correct
+Javanese,43,target_only,test,sentence,balung gajah,both_correct
+Javanese,43,target_only,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,43,target_only,test,sentence,jarit luwes ing sampiran,both_correct
+Javanese,43,target_only,test,sentence,nandur wiji keli,both_correct
+Javanese,43,target_only,test,sentence,kaya mimi lan mintuna,both_correct
+Javanese,43,target_only,test,sentence,kutuk marani sunduk,both_correct
+Javanese,43,target_only,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,43,target_only,test,sentence,nututi layangan pedhot,both_correct
+Javanese,43,target_only,test,sentence,cangkem catel,both_literal
+Javanese,43,target_only,test,sentence,nemu gudel,both_literal
+Javanese,43,target_only,test,sentence,nggadho ati,both_correct
+Javanese,43,target_only,test,sentence,mambu kulit daging,both_correct
+Javanese,43,target_only,test,sentence,beras setengah,both_literal
+Javanese,43,target_only,test,sentence,ula marani gitik,both_correct
+Javanese,43,target_only,test,sentence,mangan ati,both_correct
+Javanese,43,target_only,test,sentence,nampel puluk,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,setan katon,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,gajah marani wantilan,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,gabah sinawur,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,kablowok,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,tamba kesel,both_literal
+Javanese,43,target_plus_multilingual,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,nyolok mata,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,43,target_plus_multilingual,dev,sentence,kakehan tenaga,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,macan guguh,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,mbalang uwohe,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,43,target_plus_multilingual,dev,sentence,kembang sepasang,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,lonjong endhog,both_literal
+Javanese,43,target_plus_multilingual,dev,sentence,semut marani gula,both_correct
+Javanese,43,target_plus_multilingual,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_literal
+Javanese,43,target_plus_multilingual,dev,sentence,perang batin,both_figurative
+Javanese,43,target_plus_multilingual,dev,sentence,nyokot kelut,both_literal
+Javanese,43,target_plus_multilingual,dev,sentence,ngabang bironi,both_literal
+Javanese,43,target_plus_multilingual,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,43,target_plus_multilingual,test,dialogue,sigar semangka,both_literal
+Javanese,43,target_plus_multilingual,test,dialogue,nyangga bokong,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,balung gajah,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,43,target_plus_multilingual,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,nandur wiji keli,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,kaya mimi lan mintuna,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,43,target_plus_multilingual,test,dialogue,ngubak-ubak banyu bening,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,cangkem catel,both_figurative
+Javanese,43,target_plus_multilingual,test,dialogue,nemu gudel,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,nggadho ati,both_figurative
+Javanese,43,target_plus_multilingual,test,dialogue,mambu kulit daging,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,beras setengah,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,ula marani gitik,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,mangan ati,both_correct
+Javanese,43,target_plus_multilingual,test,dialogue,nampel puluk,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,sigar semangka,both_literal
+Javanese,43,target_plus_multilingual,test,idiom_only,nyangga bokong,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,balung gajah,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,cangkem catel,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,nemu gudel,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,nggadho ati,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,mambu kulit daging,both_literal
+Javanese,43,target_plus_multilingual,test,idiom_only,beras setengah,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,ula marani gitik,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,mangan ati,both_figurative
+Javanese,43,target_plus_multilingual,test,idiom_only,nampel puluk,both_figurative
+Javanese,43,target_plus_multilingual,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,sigar semangka,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,nyangga bokong,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,balung gajah,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,alon-alon waton kelakon,both_figurative
+Javanese,43,target_plus_multilingual,test,sentence,jarit luwes ing sampiran,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,nandur wiji keli,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,43,target_plus_multilingual,test,sentence,kutuk marani sunduk,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,nututi layangan pedhot,both_wrong
+Javanese,43,target_plus_multilingual,test,sentence,cangkem catel,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,nemu gudel,both_literal
+Javanese,43,target_plus_multilingual,test,sentence,nggadho ati,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,mambu kulit daging,both_figurative
+Javanese,43,target_plus_multilingual,test,sentence,beras setengah,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,ula marani gitik,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,mangan ati,both_correct
+Javanese,43,target_plus_multilingual,test,sentence,nampel puluk,both_correct
+Javanese,43,target_plus_one,dev,sentence,setan katon,both_correct
+Javanese,43,target_plus_one,dev,sentence,gajah marani wantilan,both_correct
+Javanese,43,target_plus_one,dev,sentence,gabah sinawur,both_correct
+Javanese,43,target_plus_one,dev,sentence,kablowok,both_figurative
+Javanese,43,target_plus_one,dev,sentence,tamba kesel,both_literal
+Javanese,43,target_plus_one,dev,sentence,kebo nyusu gudel,both_literal
+Javanese,43,target_plus_one,dev,sentence,nyolok mata,both_correct
+Javanese,43,target_plus_one,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,43,target_plus_one,dev,sentence,kakehan tenaga,both_correct
+Javanese,43,target_plus_one,dev,sentence,macan guguh,both_correct
+Javanese,43,target_plus_one,dev,sentence,mbalang uwohe,both_correct
+Javanese,43,target_plus_one,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,43,target_plus_one,dev,sentence,kembang sepasang,both_correct
+Javanese,43,target_plus_one,dev,sentence,lonjong endhog,both_literal
+Javanese,43,target_plus_one,dev,sentence,semut marani gula,both_literal
+Javanese,43,target_plus_one,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_wrong
+Javanese,43,target_plus_one,dev,sentence,perang batin,both_correct
+Javanese,43,target_plus_one,dev,sentence,nyokot kelut,both_correct
+Javanese,43,target_plus_one,dev,sentence,ngabang bironi,both_correct
+Javanese,43,target_plus_one,test,dialogue,ngiket-iket dhengkul,both_correct
+Javanese,43,target_plus_one,test,dialogue,sigar semangka,both_literal
+Javanese,43,target_plus_one,test,dialogue,nyangga bokong,both_correct
+Javanese,43,target_plus_one,test,dialogue,balung gajah,both_correct
+Javanese,43,target_plus_one,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,43,target_plus_one,test,dialogue,jarit luwes ing sampiran,both_correct
+Javanese,43,target_plus_one,test,dialogue,nandur wiji keli,both_correct
+Javanese,43,target_plus_one,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,43,target_plus_one,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,43,target_plus_one,test,dialogue,ngubak-ubak banyu bening,both_literal
+Javanese,43,target_plus_one,test,dialogue,nututi layangan pedhot,both_correct
+Javanese,43,target_plus_one,test,dialogue,cangkem catel,both_figurative
+Javanese,43,target_plus_one,test,dialogue,nemu gudel,both_correct
+Javanese,43,target_plus_one,test,dialogue,nggadho ati,both_figurative
+Javanese,43,target_plus_one,test,dialogue,mambu kulit daging,both_correct
+Javanese,43,target_plus_one,test,dialogue,beras setengah,both_correct
+Javanese,43,target_plus_one,test,dialogue,ula marani gitik,both_correct
+Javanese,43,target_plus_one,test,dialogue,mangan ati,both_correct
+Javanese,43,target_plus_one,test,dialogue,nampel puluk,both_correct
+Javanese,43,target_plus_one,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,sigar semangka,both_literal
+Javanese,43,target_plus_one,test,idiom_only,nyangga bokong,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,balung gajah,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,kaya mimi lan mintuna,both_literal
+Javanese,43,target_plus_one,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,cangkem catel,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,nemu gudel,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,nggadho ati,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,mambu kulit daging,both_literal
+Javanese,43,target_plus_one,test,idiom_only,beras setengah,both_literal
+Javanese,43,target_plus_one,test,idiom_only,ula marani gitik,both_literal
+Javanese,43,target_plus_one,test,idiom_only,mangan ati,both_figurative
+Javanese,43,target_plus_one,test,idiom_only,nampel puluk,both_figurative
+Javanese,43,target_plus_one,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,43,target_plus_one,test,sentence,sigar semangka,both_correct
+Javanese,43,target_plus_one,test,sentence,nyangga bokong,both_correct
+Javanese,43,target_plus_one,test,sentence,balung gajah,both_correct
+Javanese,43,target_plus_one,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,43,target_plus_one,test,sentence,jarit luwes ing sampiran,both_literal
+Javanese,43,target_plus_one,test,sentence,nandur wiji keli,both_correct
+Javanese,43,target_plus_one,test,sentence,kaya mimi lan mintuna,both_correct
+Javanese,43,target_plus_one,test,sentence,kutuk marani sunduk,both_correct
+Javanese,43,target_plus_one,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,43,target_plus_one,test,sentence,nututi layangan pedhot,both_correct
+Javanese,43,target_plus_one,test,sentence,cangkem catel,both_correct
+Javanese,43,target_plus_one,test,sentence,nemu gudel,both_literal
+Javanese,43,target_plus_one,test,sentence,nggadho ati,both_correct
+Javanese,43,target_plus_one,test,sentence,mambu kulit daging,both_figurative
+Javanese,43,target_plus_one,test,sentence,beras setengah,both_correct
+Javanese,43,target_plus_one,test,sentence,ula marani gitik,both_correct
+Javanese,43,target_plus_one,test,sentence,mangan ati,both_correct
+Javanese,43,target_plus_one,test,sentence,nampel puluk,both_correct
+Javanese,43,target_repetition,dev,sentence,setan katon,both_figurative
+Javanese,43,target_repetition,dev,sentence,gajah marani wantilan,both_correct
+Javanese,43,target_repetition,dev,sentence,gabah sinawur,both_correct
+Javanese,43,target_repetition,dev,sentence,kablowok,both_figurative
+Javanese,43,target_repetition,dev,sentence,tamba kesel,both_literal
+Javanese,43,target_repetition,dev,sentence,kebo nyusu gudel,both_correct
+Javanese,43,target_repetition,dev,sentence,nyolok mata,both_correct
+Javanese,43,target_repetition,dev,sentence,pandengan karo srengenge,both_literal
+Javanese,43,target_repetition,dev,sentence,kakehan tenaga,both_figurative
+Javanese,43,target_repetition,dev,sentence,macan guguh,both_correct
+Javanese,43,target_repetition,dev,sentence,mbalang uwohe,both_correct
+Javanese,43,target_repetition,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,43,target_repetition,dev,sentence,kembang sepasang,both_correct
+Javanese,43,target_repetition,dev,sentence,lonjong endhog,both_correct
+Javanese,43,target_repetition,dev,sentence,semut marani gula,both_correct
+Javanese,43,target_repetition,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_wrong
+Javanese,43,target_repetition,dev,sentence,perang batin,both_correct
+Javanese,43,target_repetition,dev,sentence,nyokot kelut,both_correct
+Javanese,43,target_repetition,dev,sentence,ngabang bironi,both_literal
+Javanese,43,target_repetition,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,43,target_repetition,test,dialogue,sigar semangka,both_literal
+Javanese,43,target_repetition,test,dialogue,nyangga bokong,both_figurative
+Javanese,43,target_repetition,test,dialogue,balung gajah,both_correct
+Javanese,43,target_repetition,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,43,target_repetition,test,dialogue,jarit luwes ing sampiran,both_figurative
+Javanese,43,target_repetition,test,dialogue,nandur wiji keli,both_correct
+Javanese,43,target_repetition,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,43,target_repetition,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,43,target_repetition,test,dialogue,ngubak-ubak banyu bening,both_correct
+Javanese,43,target_repetition,test,dialogue,nututi layangan pedhot,both_figurative
+Javanese,43,target_repetition,test,dialogue,cangkem catel,both_figurative
+Javanese,43,target_repetition,test,dialogue,nemu gudel,both_correct
+Javanese,43,target_repetition,test,dialogue,nggadho ati,both_figurative
+Javanese,43,target_repetition,test,dialogue,mambu kulit daging,both_correct
+Javanese,43,target_repetition,test,dialogue,beras setengah,both_correct
+Javanese,43,target_repetition,test,dialogue,ula marani gitik,both_figurative
+Javanese,43,target_repetition,test,dialogue,mangan ati,both_correct
+Javanese,43,target_repetition,test,dialogue,nampel puluk,both_figurative
+Javanese,43,target_repetition,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,43,target_repetition,test,idiom_only,sigar semangka,both_literal
+Javanese,43,target_repetition,test,idiom_only,nyangga bokong,both_figurative
+Javanese,43,target_repetition,test,idiom_only,balung gajah,both_literal
+Javanese,43,target_repetition,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,43,target_repetition,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,43,target_repetition,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,43,target_repetition,test,idiom_only,kaya mimi lan mintuna,both_literal
+Javanese,43,target_repetition,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,43,target_repetition,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,43,target_repetition,test,idiom_only,nututi layangan pedhot,both_literal
+Javanese,43,target_repetition,test,idiom_only,cangkem catel,both_literal
+Javanese,43,target_repetition,test,idiom_only,nemu gudel,both_figurative
+Javanese,43,target_repetition,test,idiom_only,nggadho ati,both_figurative
+Javanese,43,target_repetition,test,idiom_only,mambu kulit daging,both_literal
+Javanese,43,target_repetition,test,idiom_only,beras setengah,both_literal
+Javanese,43,target_repetition,test,idiom_only,ula marani gitik,both_literal
+Javanese,43,target_repetition,test,idiom_only,mangan ati,both_figurative
+Javanese,43,target_repetition,test,idiom_only,nampel puluk,both_literal
+Javanese,43,target_repetition,test,sentence,ngiket-iket dhengkul,both_correct
+Javanese,43,target_repetition,test,sentence,sigar semangka,both_correct
+Javanese,43,target_repetition,test,sentence,nyangga bokong,both_correct
+Javanese,43,target_repetition,test,sentence,balung gajah,both_correct
+Javanese,43,target_repetition,test,sentence,alon-alon waton kelakon,both_correct
+Javanese,43,target_repetition,test,sentence,jarit luwes ing sampiran,both_literal
+Javanese,43,target_repetition,test,sentence,nandur wiji keli,both_correct
+Javanese,43,target_repetition,test,sentence,kaya mimi lan mintuna,both_correct
+Javanese,43,target_repetition,test,sentence,kutuk marani sunduk,both_correct
+Javanese,43,target_repetition,test,sentence,ngubak-ubak banyu bening,both_correct
+Javanese,43,target_repetition,test,sentence,nututi layangan pedhot,both_correct
+Javanese,43,target_repetition,test,sentence,cangkem catel,both_figurative
+Javanese,43,target_repetition,test,sentence,nemu gudel,both_literal
+Javanese,43,target_repetition,test,sentence,nggadho ati,both_correct
+Javanese,43,target_repetition,test,sentence,mambu kulit daging,both_figurative
+Javanese,43,target_repetition,test,sentence,beras setengah,both_correct
+Javanese,43,target_repetition,test,sentence,ula marani gitik,both_figurative
+Javanese,43,target_repetition,test,sentence,mangan ati,both_correct
+Javanese,43,target_repetition,test,sentence,nampel puluk,both_correct
+Javanese,,untuned,dev,sentence,setan katon,both_figurative
+Javanese,,untuned,dev,sentence,gajah marani wantilan,both_figurative
+Javanese,,untuned,dev,sentence,gabah sinawur,both_figurative
+Javanese,,untuned,dev,sentence,kablowok,both_figurative
+Javanese,,untuned,dev,sentence,tamba kesel,both_figurative
+Javanese,,untuned,dev,sentence,kebo nyusu gudel,both_figurative
+Javanese,,untuned,dev,sentence,nyolok mata,both_figurative
+Javanese,,untuned,dev,sentence,pandengan karo srengenge,both_figurative
+Javanese,,untuned,dev,sentence,kakehan tenaga,both_figurative
+Javanese,,untuned,dev,sentence,macan guguh,both_figurative
+Javanese,,untuned,dev,sentence,mbalang uwohe,both_figurative
+Javanese,,untuned,dev,sentence,nyangoni kawula minggat,both_figurative
+Javanese,,untuned,dev,sentence,kembang sepasang,both_figurative
+Javanese,,untuned,dev,sentence,lonjong endhog,both_figurative
+Javanese,,untuned,dev,sentence,semut marani gula,both_figurative
+Javanese,,untuned,dev,sentence,"dhemit ora ndulit, setan ora doyan",both_figurative
+Javanese,,untuned,dev,sentence,perang batin,both_figurative
+Javanese,,untuned,dev,sentence,nyokot kelut,both_figurative
+Javanese,,untuned,dev,sentence,ngabang bironi,both_figurative
+Javanese,,untuned,test,dialogue,ngiket-iket dhengkul,both_figurative
+Javanese,,untuned,test,dialogue,sigar semangka,both_figurative
+Javanese,,untuned,test,dialogue,nyangga bokong,both_figurative
+Javanese,,untuned,test,dialogue,balung gajah,both_figurative
+Javanese,,untuned,test,dialogue,alon-alon waton kelakon,both_figurative
+Javanese,,untuned,test,dialogue,jarit luwes ing sampiran,both_figurative
+Javanese,,untuned,test,dialogue,nandur wiji keli,both_figurative
+Javanese,,untuned,test,dialogue,kaya mimi lan mintuna,both_figurative
+Javanese,,untuned,test,dialogue,kutuk marani sunduk,both_figurative
+Javanese,,untuned,test,dialogue,ngubak-ubak banyu bening,both_figurative
+Javanese,,untuned,test,dialogue,nututi layangan pedhot,both_figurative
+Javanese,,untuned,test,dialogue,cangkem catel,both_figurative
+Javanese,,untuned,test,dialogue,nemu gudel,both_figurative
+Javanese,,untuned,test,dialogue,nggadho ati,both_figurative
+Javanese,,untuned,test,dialogue,mambu kulit daging,both_figurative
+Javanese,,untuned,test,dialogue,beras setengah,both_figurative
+Javanese,,untuned,test,dialogue,ula marani gitik,both_figurative
+Javanese,,untuned,test,dialogue,mangan ati,both_figurative
+Javanese,,untuned,test,dialogue,nampel puluk,both_figurative
+Javanese,,untuned,test,idiom_only,ngiket-iket dhengkul,both_figurative
+Javanese,,untuned,test,idiom_only,sigar semangka,both_figurative
+Javanese,,untuned,test,idiom_only,nyangga bokong,both_figurative
+Javanese,,untuned,test,idiom_only,balung gajah,both_figurative
+Javanese,,untuned,test,idiom_only,alon-alon waton kelakon,both_figurative
+Javanese,,untuned,test,idiom_only,jarit luwes ing sampiran,both_figurative
+Javanese,,untuned,test,idiom_only,nandur wiji keli,both_figurative
+Javanese,,untuned,test,idiom_only,kaya mimi lan mintuna,both_figurative
+Javanese,,untuned,test,idiom_only,kutuk marani sunduk,both_figurative
+Javanese,,untuned,test,idiom_only,ngubak-ubak banyu bening,both_figurative
+Javanese,,untuned,test,idiom_only,nututi layangan pedhot,both_figurative
+Javanese,,untuned,test,idiom_only,cangkem catel,both_figurative
+Javanese,,untuned,test,idiom_only,nemu gudel,both_figurative
+Javanese,,untuned,test,idiom_only,nggadho ati,both_figurative
+Javanese,,untuned,test,idiom_only,mambu kulit daging,both_figurative
+Javanese,,untuned,test,idiom_only,beras setengah,both_figurative
+Javanese,,untuned,test,idiom_only,ula marani gitik,both_figurative
+Javanese,,untuned,test,idiom_only,mangan ati,both_figurative
+Javanese,,untuned,test,idiom_only,nampel puluk,both_figurative
+Javanese,,untuned,test,sentence,ngiket-iket dhengkul,both_figurative
+Javanese,,untuned,test,sentence,sigar semangka,both_figurative
+Javanese,,untuned,test,sentence,nyangga bokong,both_figurative
+Javanese,,untuned,test,sentence,balung gajah,both_figurative
+Javanese,,untuned,test,sentence,alon-alon waton kelakon,both_figurative
+Javanese,,untuned,test,sentence,jarit luwes ing sampiran,both_figurative
+Javanese,,untuned,test,sentence,nandur wiji keli,both_figurative
+Javanese,,untuned,test,sentence,kaya mimi lan mintuna,both_figurative
+Javanese,,untuned,test,sentence,kutuk marani sunduk,both_figurative
+Javanese,,untuned,test,sentence,ngubak-ubak banyu bening,both_figurative
+Javanese,,untuned,test,sentence,nututi layangan pedhot,both_figurative
+Javanese,,untuned,test,sentence,cangkem catel,both_figurative
+Javanese,,untuned,test,sentence,nemu gudel,both_figurative
+Javanese,,untuned,test,sentence,nggadho ati,both_figurative
+Javanese,,untuned,test,sentence,mambu kulit daging,both_figurative
+Javanese,,untuned,test,sentence,beras setengah,both_figurative
+Javanese,,untuned,test,sentence,ula marani gitik,both_figurative
+Javanese,,untuned,test,sentence,mangan ati,both_figurative
+Javanese,,untuned,test,sentence,nampel puluk,both_figurative

@@ -1,0 +1,23 @@
+{
+  "protocol": "Mean dev paired accuracy across both matched conditions; then balanced accuracy, fewer epochs, lower LR.",
+  "seed": 17,
+  "target": "Javanese",
+  "exploratory": true,
+  "test_evaluated": false,
+  "selected": {
+    "lr": 0.0002,
+    "epoch": 3,
+    "mean_dev_paired": 0.631578947368421,
+    "mean_dev_balanced": 0.7894736842105263,
+    "target_only": 0.7368421052631579,
+    "target_plus_multilingual": 0.5263157894736842
+  },
+  "fresh_control": {
+    "lr": 0.0002,
+    "epoch": 3,
+    "mean_dev_paired": 0.631578947368421,
+    "mean_dev_balanced": 0.7894736842105263,
+    "target_only": 0.7368421052631579,
+    "target_plus_multilingual": 0.5263157894736842
+  }
+}

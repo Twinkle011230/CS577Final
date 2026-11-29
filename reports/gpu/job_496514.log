@@ -1,0 +1,10 @@
+logit_position_check {'label_tokens': 1, 'max_abs_difference': 0.0625}
+logit_position_check {'label_tokens': 2, 'max_abs_difference': 0.0625}
+logit_position_check {'label_tokens': 1, 'max_abs_difference': 4.38690185546875e-05}
+logit_position_check {'label_tokens': 2, 'max_abs_difference': 5.53131103515625e-05}
+target_only {'flips': 0, 'max_score_difference': 0.4280118942260742, 'matched_loading_flips_vs_archived_dev': 1, 'archived_dev_metrics': {'literal_accuracy': 0.7894736842105263, 'figurative_accuracy': 0.7894736842105263, 'balanced_accuracy': 0.7894736842105263, 'macro_f1': 0.7894736842105263, 'paired_accuracy': 0.631578947368421, 'invalid_predictions': 0, 'idioms': 19}}
+logit_position_check {'label_tokens': 1, 'max_abs_difference': 0.0625}
+logit_position_check {'label_tokens': 2, 'max_abs_difference': 0.125}
+logit_position_check {'label_tokens': 1, 'max_abs_difference': 5.340576171875e-05}
+logit_position_check {'label_tokens': 2, 'max_abs_difference': 9.5367431640625e-05}
+target_plus_multilingual {'flips': 0, 'max_score_difference': 0.2512105703353882, 'matched_loading_flips_vs_archived_dev': 0, 'archived_dev_metrics': {'literal_accuracy': 0.9473684210526315, 'figurative_accuracy': 0.5263157894736842, 'balanced_accuracy': 0.7368421052631579, 'macro_f1': 0.7246376811594203, 'paired_accuracy': 0.5263157894736842, 'invalid_predictions': 0, 'idioms': 19}}

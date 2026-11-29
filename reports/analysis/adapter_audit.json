@@ -1,0 +1,170 @@
+[
+  {
+    "adapter": "Arabic_UAE/17/target_only/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.781960623492068,
+    "sha256": "ac36cbe4c27d497ffa3c0a6be58dc054d6293a6e4398e1eb3ca41a95dcd7e9e1"
+  },
+  {
+    "adapter": "Arabic_UAE/17/target_plus_multilingual/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7943105795542793,
+    "sha256": "df4fecdfc864e01e49190c063e8295054cb158008eae2fcf03e684cde3b971b1"
+  },
+  {
+    "adapter": "Arabic_UAE/17/target_plus_one/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.9010761239724812,
+    "sha256": "5ecf8c4a4067facd5d22ad4c7618bc99ead692a27307cbf7a04d52b20e3ea661"
+  },
+  {
+    "adapter": "Arabic_UAE/17/target_repetition/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7321839211413954,
+    "sha256": "b0cfd48d3a4b5bfce83613ac09ef688d7d914bf4c322f09e8954df71be6a856b"
+  },
+  {
+    "adapter": "Arabic_UAE/29/target_only/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7371839729036616,
+    "sha256": "e35c28f1d608ed1c44314ada6a6673bd5847ebe1e1d2524ec493655876d3f3e9"
+  },
+  {
+    "adapter": "Arabic_UAE/29/target_plus_multilingual/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7802454298563777,
+    "sha256": "97d753e6ca42f6a7ca89d535097ac7b2134a037f17689681090369c171a4d2f6"
+  },
+  {
+    "adapter": "Arabic_UAE/29/target_plus_one/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.6662315211058798,
+    "sha256": "bdfed3c2e6b28a541e1bd791dc2cf868590209bec2d0210df7e7b7d310d64b69"
+  },
+  {
+    "adapter": "Arabic_UAE/29/target_repetition/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.5316370867553901,
+    "sha256": "80c9ffdf712b944920f72a872efc5b9fb8fb337e7d6b1aabf27dfc80bfdc0ed2"
+  },
+  {
+    "adapter": "Arabic_UAE/43/target_only/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7383972195949604,
+    "sha256": "125c8d77a367eac02abf1e5fe06c4e11c711b7d374a02bdefc00ce6aa9995144"
+  },
+  {
+    "adapter": "Arabic_UAE/43/target_plus_multilingual/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.6579960761740486,
+    "sha256": "0bfe02bce7bbbd5c0180f22cc6e1e160cfc8a732dc44888afc0d3a4b9508ec53"
+  },
+  {
+    "adapter": "Arabic_UAE/43/target_plus_one/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.6631066221254465,
+    "sha256": "afe88131f7236b63067ebfbe605b639ecd736a147e8acec971b14f2c75381e54"
+  },
+  {
+    "adapter": "Arabic_UAE/43/target_repetition/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.5978191047013521,
+    "sha256": "6a41a26d2902f25e170cb6d240c39f46badbb7911a631da914c6ac77a61441e7"
+  },
+  {
+    "adapter": "Javanese/17/target_only/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7359601733467138,
+    "sha256": "c05f8d45c3dc658a7308ecf74d82b767716548a6c45cf8bc75ee2b8d1fd2e0d4"
+  },
+  {
+    "adapter": "Javanese/17/target_plus_multilingual/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.8912427476260898,
+    "sha256": "288b460c8bb6f7fbae63f3bf5177b86826367cc685276b4643fdfb93f4f03889"
+  },
+  {
+    "adapter": "Javanese/17/target_plus_one/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.8805439880080443,
+    "sha256": "6f7aecddcec1cb2702bef75750c6e94c7e08dea6b35027383207cf3fe03c2406"
+  },
+  {
+    "adapter": "Javanese/17/target_repetition/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 2.0278379269498616,
+    "sha256": "cd0622b7d6c5cbae4233003da00a73cbbe87e82e4520205c1bf6a99bae1c856c"
+  },
+  {
+    "adapter": "Javanese/29/target_only/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.813739692253885,
+    "sha256": "84fa60b184e40256c00132a249d016a91e9aad0f350d63c751f16c3e9a0a475d"
+  },
+  {
+    "adapter": "Javanese/29/target_plus_multilingual/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.920758386295747,
+    "sha256": "0844c5bed1e217b181325da657ba24ae58b1190733dd27984174ea881da5ff63"
+  },
+  {
+    "adapter": "Javanese/29/target_plus_one/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.8505787326139727,
+    "sha256": "3f62a312d204e36771bb3e6f3a4b046ac01a83a3e6c0cfa4a2669ddb9a175617"
+  },
+  {
+    "adapter": "Javanese/29/target_repetition/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.8986926882516137,
+    "sha256": "c902d2513b87730f1e0845419de5a0cc87f526ed821135a238315cbeb7047ea3"
+  },
+  {
+    "adapter": "Javanese/43/target_only/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.771692007171367,
+    "sha256": "8fbc13733111236ba510308835bde4664a06e11fe972c792a82e648e15e6df85"
+  },
+  {
+    "adapter": "Javanese/43/target_plus_multilingual/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.7877382828384196,
+    "sha256": "55c3a517c5ab65555d40d85b00a9980f4b014d117db9ef5d5080a57e558c6504"
+  },
+  {
+    "adapter": "Javanese/43/target_plus_one/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.9137614604672752,
+    "sha256": "71c2d2e81a21628315e6b0e63d7bf791541ecc4eb50b37abb0d3ad6871e1a6ce"
+  },
+  {
+    "adapter": "Javanese/43/target_repetition/adapter/adapter_model.safetensors",
+    "tensors": 272,
+    "parameters": 4456448,
+    "lora_b_l2": 1.913167955811127,
+    "sha256": "ab731477f2baff99ab59abd65e471a09182a129297de77737528451902297213"
+  }
+]

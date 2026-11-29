@@ -1,0 +1,465 @@
+target,split,mode,transfer,control,idiom_key,mean_pair_delta,seed17,seed29,seed43
+Arabic_UAE,dev,sentence,target_plus_one,target_only,تفق برزة,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,جلب الدنيا فوق تحت,0.3333333333333333,0,1,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,حشاشة اليوف,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,رايتك بيضا,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,سنافي,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,ضاق صدره,0,1,-1,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,طاح الحطب,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,عطاك عمره,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,على هالخشم,-0.6666666666666666,-1,0,-1
+Arabic_UAE,dev,sentence,target_plus_one,target_only,كبر في عيني,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,كل من هب ودب,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,ما عليه زود,0.6666666666666666,0,1,1
+Arabic_UAE,dev,sentence,target_plus_one,target_only,ما عنده دم,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,ما يعرف كوعه من بوعه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,ما ينبلع,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,مب هين,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,نشف ريجه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,هب ريح,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_only,ويهي احترق,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,تفق برزة,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,جلب الدنيا فوق تحت,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,حشاشة اليوف,-0.3333333333333333,-1,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,رايتك بيضا,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,سنافي,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,ضاق صدره,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,طاح الحطب,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,عطاك عمره,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,على هالخشم,-0.6666666666666666,-1,0,-1
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,كبر في عيني,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,كل من هب ودب,0.3333333333333333,0,0,1
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,ما عليه زود,0.6666666666666666,1,1,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,ما عنده دم,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,ما يعرف كوعه من بوعه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,ما ينبلع,0.3333333333333333,0,1,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,مب هين,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,نشف ريجه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,هب ريح,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_one,target_repetition,ويهي احترق,0.3333333333333333,0,1,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,تفق برزة,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,جلب الدنيا فوق تحت,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,حشاشة اليوف,0.6666666666666666,1,1,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,رايتك بيضا,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,سنافي,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,ضاق صدره,0.3333333333333333,1,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,طاح الحطب,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,عطاك عمره,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,على هالخشم,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,كبر في عيني,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,كل من هب ودب,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,ما عليه زود,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,ما عنده دم,-0.3333333333333333,0,0,-1
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,ما يعرف كوعه من بوعه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,ما ينبلع,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,مب هين,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,نشف ريجه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,هب ريح,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_only,ويهي احترق,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,تفق برزة,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,جلب الدنيا فوق تحت,-0.3333333333333333,0,-1,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,حشاشة اليوف,0.3333333333333333,0,1,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,رايتك بيضا,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,سنافي,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,ضاق صدره,0.3333333333333333,0,1,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,طاح الحطب,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,عطاك عمره,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,على هالخشم,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,كبر في عيني,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,كل من هب ودب,0.3333333333333333,0,0,1
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,ما عليه زود,0,1,0,-1
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,ما عنده دم,-0.3333333333333333,0,0,-1
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,ما يعرف كوعه من بوعه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,ما ينبلع,0.3333333333333333,0,1,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,مب هين,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,نشف ريجه,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,هب ريح,0,0,0,0
+Arabic_UAE,dev,sentence,target_plus_multilingual,target_repetition,ويهي احترق,0.3333333333333333,0,1,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,إيده طويلة,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,بعد قلبي,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,بين نارين,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,دمه خفيف,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,صك الباب في ويهه,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,عض الأرض,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,على راسي,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,على طرف لساني,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,عمك أصمخ,0.6666666666666666,1,1,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,عنده ظهر,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,في عيوني,-0.6666666666666666,-1,-1,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,قلبه اسود,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,لسانه طويل,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,لوح,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,وسّع صدره,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_only,ياكل الأخضر واليابس,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,إيده طويلة,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,بعد قلبي,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,بين نارين,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,دمه خفيف,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,صك الباب في ويهه,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,عض الأرض,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,على راسي,-0.3333333333333333,-1,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,على طرف لساني,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,عمك أصمخ,0.3333333333333333,1,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,عنده ظهر,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,في عيوني,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,قلبه اسود,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,لسانه طويل,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,لوح,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,وسّع صدره,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_one,target_repetition,ياكل الأخضر واليابس,-0.3333333333333333,-1,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,إيده طويلة,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,بعد قلبي,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,بين نارين,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,دمه خفيف,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,صك الباب في ويهه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,عض الأرض,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,على راسي,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,على طرف لساني,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,عمك أصمخ,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,عنده ظهر,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,في عيوني,-0.6666666666666666,-1,-1,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,قلبه اسود,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,لسانه طويل,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,لوح,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,وسّع صدره,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_only,ياكل الأخضر واليابس,0.3333333333333333,1,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,إيده طويلة,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,بعد قلبي,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,بين نارين,0.3333333333333333,0,1,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,دمه خفيف,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,صك الباب في ويهه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,عض الأرض,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,على راسي,-0.3333333333333333,-1,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,على طرف لساني,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,عمك أصمخ,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,عنده ظهر,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,في عيوني,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,قلبه اسود,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,لسانه طويل,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,لوح,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,وسّع صدره,0,0,0,0
+Arabic_UAE,test,sentence,target_plus_multilingual,target_repetition,ياكل الأخضر واليابس,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,إيده طويلة,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,بعد قلبي,0.3333333333333333,0,1,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,بين نارين,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,دمه خفيف,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,صك الباب في ويهه,0.3333333333333333,0,0,1
+Arabic_UAE,test,dialogue,target_plus_one,target_only,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,عض الأرض,0.3333333333333333,0,0,1
+Arabic_UAE,test,dialogue,target_plus_one,target_only,على راسي,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,على طرف لساني,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,عمك أصمخ,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,عنده ظهر,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,في عيوني,0.6666666666666666,1,0,1
+Arabic_UAE,test,dialogue,target_plus_one,target_only,قلبه اسود,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,لسانه طويل,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,لوح,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,وسّع صدره,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_only,ياكل الأخضر واليابس,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,إيده طويلة,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,بعد قلبي,0,1,0,-1
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,بين نارين,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,دمه خفيف,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,صك الباب في ويهه,0.3333333333333333,0,0,1
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,عض الأرض,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,على راسي,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,على طرف لساني,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,عمك أصمخ,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,عنده ظهر,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,في عيوني,0.3333333333333333,1,-1,1
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,قلبه اسود,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,لسانه طويل,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,لوح,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,وسّع صدره,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_one,target_repetition,ياكل الأخضر واليابس,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,إيده طويلة,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,بعد قلبي,0,-1,1,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,بين نارين,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,دمه خفيف,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,صك الباب في ويهه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,عض الأرض,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,على راسي,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,على طرف لساني,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,عمك أصمخ,-0.3333333333333333,0,0,-1
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,عنده ظهر,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,في عيوني,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,قلبه اسود,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,لسانه طويل,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,لوح,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,وسّع صدره,-0.6666666666666666,-1,0,-1
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_only,ياكل الأخضر واليابس,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,إيده طويلة,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,امسك العصا من النص,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,بعد قلبي,-0.3333333333333333,0,0,-1
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,بين نارين,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,دمه خفيف,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,ريلي على ريلك,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,صك الباب في ويهه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,طلعها من خشمه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,عض الأرض,-0.3333333333333333,0,0,-1
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,على راسي,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,على طرف لساني,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,عمك أصمخ,-0.3333333333333333,0,0,-1
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,عنده ظهر,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,غسل إيده منه,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,في عيوني,-0.3333333333333333,0,-1,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,قلبه اسود,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,لسانه طويل,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,لوح,0,0,0,0
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,وسّع صدره,-0.6666666666666666,-1,0,-1
+Arabic_UAE,test,dialogue,target_plus_multilingual,target_repetition,ياكل الأخضر واليابس,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,"dhemit ora ndulit, setan ora doyan",0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,gabah sinawur,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,gajah marani wantilan,-0.3333333333333333,-1,0,0
+Javanese,dev,sentence,target_plus_one,target_only,kablowok,-0.6666666666666666,-1,0,-1
+Javanese,dev,sentence,target_plus_one,target_only,kakehan tenaga,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,kebo nyusu gudel,-0.3333333333333333,0,0,-1
+Javanese,dev,sentence,target_plus_one,target_only,kembang sepasang,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,lonjong endhog,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_one,target_only,macan guguh,0.3333333333333333,0,0,1
+Javanese,dev,sentence,target_plus_one,target_only,mbalang uwohe,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,ngabang bironi,0.3333333333333333,0,0,1
+Javanese,dev,sentence,target_plus_one,target_only,nyangoni kawula minggat,-0.3333333333333333,0,0,-1
+Javanese,dev,sentence,target_plus_one,target_only,nyokot kelut,-0.3333333333333333,-1,-1,1
+Javanese,dev,sentence,target_plus_one,target_only,nyolok mata,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_one,target_only,pandengan karo srengenge,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,perang batin,0.3333333333333333,0,0,1
+Javanese,dev,sentence,target_plus_one,target_only,semut marani gula,-0.3333333333333333,0,0,-1
+Javanese,dev,sentence,target_plus_one,target_only,setan katon,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_only,tamba kesel,0.3333333333333333,1,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,"dhemit ora ndulit, setan ora doyan",0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,gabah sinawur,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,gajah marani wantilan,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_one,target_repetition,kablowok,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_one,target_repetition,kakehan tenaga,0,0,-1,1
+Javanese,dev,sentence,target_plus_one,target_repetition,kebo nyusu gudel,-0.3333333333333333,0,0,-1
+Javanese,dev,sentence,target_plus_one,target_repetition,kembang sepasang,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,lonjong endhog,-0.3333333333333333,0,0,-1
+Javanese,dev,sentence,target_plus_one,target_repetition,macan guguh,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_one,target_repetition,mbalang uwohe,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,ngabang bironi,0.3333333333333333,1,-1,1
+Javanese,dev,sentence,target_plus_one,target_repetition,nyangoni kawula minggat,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,nyokot kelut,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_one,target_repetition,nyolok mata,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_one,target_repetition,pandengan karo srengenge,0,0,0,0
+Javanese,dev,sentence,target_plus_one,target_repetition,perang batin,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_one,target_repetition,semut marani gula,0,0,1,-1
+Javanese,dev,sentence,target_plus_one,target_repetition,setan katon,-0.3333333333333333,-1,-1,1
+Javanese,dev,sentence,target_plus_one,target_repetition,tamba kesel,0.3333333333333333,1,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,"dhemit ora ndulit, setan ora doyan",0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,gabah sinawur,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,gajah marani wantilan,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,kablowok,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,kakehan tenaga,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,kebo nyusu gudel,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,kembang sepasang,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,lonjong endhog,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,macan guguh,0.3333333333333333,0,0,1
+Javanese,dev,sentence,target_plus_multilingual,target_only,mbalang uwohe,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,ngabang bironi,0,-1,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,nyangoni kawula minggat,-0.3333333333333333,0,0,-1
+Javanese,dev,sentence,target_plus_multilingual,target_only,nyokot kelut,-0.3333333333333333,0,-1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,nyolok mata,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,pandengan karo srengenge,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,perang batin,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,semut marani gula,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,setan katon,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_only,tamba kesel,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,"dhemit ora ndulit, setan ora doyan",0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,gabah sinawur,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,gajah marani wantilan,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,kablowok,0,0,-1,1
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,kakehan tenaga,0.3333333333333333,0,0,1
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,kebo nyusu gudel,-0.6666666666666666,-1,-1,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,kembang sepasang,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,lonjong endhog,-0.6666666666666666,0,-1,-1
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,macan guguh,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,mbalang uwohe,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,ngabang bironi,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,nyangoni kawula minggat,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,nyokot kelut,-0.6666666666666666,0,-1,-1
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,nyolok mata,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,pandengan karo srengenge,0,0,0,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,perang batin,-0.6666666666666666,-1,0,-1
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,semut marani gula,0.3333333333333333,0,1,0
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,setan katon,-0.3333333333333333,-1,-1,1
+Javanese,dev,sentence,target_plus_multilingual,target_repetition,tamba kesel,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,alon-alon waton kelakon,0.3333333333333333,0,1,0
+Javanese,test,sentence,target_plus_one,target_only,balung gajah,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,beras setengah,0,-1,0,1
+Javanese,test,sentence,target_plus_one,target_only,cangkem catel,0,0,-1,1
+Javanese,test,sentence,target_plus_one,target_only,jarit luwes ing sampiran,-0.6666666666666666,0,-1,-1
+Javanese,test,sentence,target_plus_one,target_only,kaya mimi lan mintuna,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,kutuk marani sunduk,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,mambu kulit daging,-0.3333333333333333,0,0,-1
+Javanese,test,sentence,target_plus_one,target_only,mangan ati,0.3333333333333333,1,0,0
+Javanese,test,sentence,target_plus_one,target_only,nampel puluk,0.3333333333333333,1,0,0
+Javanese,test,sentence,target_plus_one,target_only,nandur wiji keli,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,nemu gudel,-0.6666666666666666,-1,-1,0
+Javanese,test,sentence,target_plus_one,target_only,nggadho ati,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,ngiket-iket dhengkul,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,ngubak-ubak banyu bening,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,nututi layangan pedhot,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,nyangga bokong,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,sigar semangka,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_only,ula marani gitik,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,alon-alon waton kelakon,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,balung gajah,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,beras setengah,-0.3333333333333333,-1,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,cangkem catel,0,0,-1,1
+Javanese,test,sentence,target_plus_one,target_repetition,jarit luwes ing sampiran,0.3333333333333333,1,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,kaya mimi lan mintuna,-0.3333333333333333,-1,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,kutuk marani sunduk,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,mambu kulit daging,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,mangan ati,0.3333333333333333,1,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,nampel puluk,-0.3333333333333333,0,-1,0
+Javanese,test,sentence,target_plus_one,target_repetition,nandur wiji keli,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,nemu gudel,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,nggadho ati,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,ngiket-iket dhengkul,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,ngubak-ubak banyu bening,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,nututi layangan pedhot,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,nyangga bokong,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,sigar semangka,0,0,0,0
+Javanese,test,sentence,target_plus_one,target_repetition,ula marani gitik,0.3333333333333333,0,0,1
+Javanese,test,sentence,target_plus_multilingual,target_only,alon-alon waton kelakon,-0.3333333333333333,0,0,-1
+Javanese,test,sentence,target_plus_multilingual,target_only,balung gajah,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_only,beras setengah,0,-1,0,1
+Javanese,test,sentence,target_plus_multilingual,target_only,cangkem catel,0,-1,0,1
+Javanese,test,sentence,target_plus_multilingual,target_only,jarit luwes ing sampiran,-0.6666666666666666,-1,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_only,kaya mimi lan mintuna,0.3333333333333333,1,1,-1
+Javanese,test,sentence,target_plus_multilingual,target_only,kutuk marani sunduk,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_only,mambu kulit daging,-0.3333333333333333,0,0,-1
+Javanese,test,sentence,target_plus_multilingual,target_only,mangan ati,0,1,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_only,nampel puluk,0.6666666666666666,1,1,0
+Javanese,test,sentence,target_plus_multilingual,target_only,nandur wiji keli,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_only,nemu gudel,-0.6666666666666666,-1,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_only,nggadho ati,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_only,ngiket-iket dhengkul,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_only,ngubak-ubak banyu bening,-0.3333333333333333,0,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_only,nututi layangan pedhot,-0.3333333333333333,0,0,-1
+Javanese,test,sentence,target_plus_multilingual,target_only,nyangga bokong,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_only,sigar semangka,-0.6666666666666666,-1,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_only,ula marani gitik,-0.3333333333333333,-1,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,alon-alon waton kelakon,-0.6666666666666666,0,-1,-1
+Javanese,test,sentence,target_plus_multilingual,target_repetition,balung gajah,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,beras setengah,-0.3333333333333333,-1,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,cangkem catel,0,-1,0,1
+Javanese,test,sentence,target_plus_multilingual,target_repetition,jarit luwes ing sampiran,0.3333333333333333,0,0,1
+Javanese,test,sentence,target_plus_multilingual,target_repetition,kaya mimi lan mintuna,0,0,1,-1
+Javanese,test,sentence,target_plus_multilingual,target_repetition,kutuk marani sunduk,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,mambu kulit daging,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,mangan ati,0,1,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,nampel puluk,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,nandur wiji keli,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,nemu gudel,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,nggadho ati,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,ngiket-iket dhengkul,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,ngubak-ubak banyu bening,-0.3333333333333333,0,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,nututi layangan pedhot,-0.3333333333333333,0,0,-1
+Javanese,test,sentence,target_plus_multilingual,target_repetition,nyangga bokong,0,0,0,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,sigar semangka,-0.6666666666666666,-1,-1,0
+Javanese,test,sentence,target_plus_multilingual,target_repetition,ula marani gitik,0,-1,0,1
+Javanese,test,dialogue,target_plus_one,target_only,alon-alon waton kelakon,-0.3333333333333333,0,0,-1
+Javanese,test,dialogue,target_plus_one,target_only,balung gajah,-0.3333333333333333,0,-1,0
+Javanese,test,dialogue,target_plus_one,target_only,beras setengah,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,cangkem catel,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,jarit luwes ing sampiran,0.3333333333333333,1,0,0
+Javanese,test,dialogue,target_plus_one,target_only,kaya mimi lan mintuna,-0.3333333333333333,0,0,-1
+Javanese,test,dialogue,target_plus_one,target_only,kutuk marani sunduk,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,mambu kulit daging,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,mangan ati,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,nampel puluk,0.6666666666666666,1,0,1
+Javanese,test,dialogue,target_plus_one,target_only,nandur wiji keli,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,nemu gudel,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,nggadho ati,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,ngiket-iket dhengkul,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,ngubak-ubak banyu bening,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,nututi layangan pedhot,-0.3333333333333333,-1,0,0
+Javanese,test,dialogue,target_plus_one,target_only,nyangga bokong,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_only,sigar semangka,-0.6666666666666666,-1,-1,0
+Javanese,test,dialogue,target_plus_one,target_only,ula marani gitik,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,alon-alon waton kelakon,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,balung gajah,-0.3333333333333333,0,-1,0
+Javanese,test,dialogue,target_plus_one,target_repetition,beras setengah,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,cangkem catel,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,jarit luwes ing sampiran,0.3333333333333333,0,0,1
+Javanese,test,dialogue,target_plus_one,target_repetition,kaya mimi lan mintuna,-0.6666666666666666,-1,-1,0
+Javanese,test,dialogue,target_plus_one,target_repetition,kutuk marani sunduk,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,mambu kulit daging,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,mangan ati,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,nampel puluk,0.3333333333333333,0,0,1
+Javanese,test,dialogue,target_plus_one,target_repetition,nandur wiji keli,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,nemu gudel,-0.6666666666666666,-1,-1,0
+Javanese,test,dialogue,target_plus_one,target_repetition,nggadho ati,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,ngiket-iket dhengkul,-0.3333333333333333,-1,-1,1
+Javanese,test,dialogue,target_plus_one,target_repetition,ngubak-ubak banyu bening,-0.3333333333333333,1,-1,-1
+Javanese,test,dialogue,target_plus_one,target_repetition,nututi layangan pedhot,-0.3333333333333333,-1,-1,1
+Javanese,test,dialogue,target_plus_one,target_repetition,nyangga bokong,0,-1,0,1
+Javanese,test,dialogue,target_plus_one,target_repetition,sigar semangka,0,0,0,0
+Javanese,test,dialogue,target_plus_one,target_repetition,ula marani gitik,0,0,-1,1
+Javanese,test,dialogue,target_plus_multilingual,target_only,alon-alon waton kelakon,-0.3333333333333333,0,0,-1
+Javanese,test,dialogue,target_plus_multilingual,target_only,balung gajah,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,beras setengah,-0.3333333333333333,0,-1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,cangkem catel,0.6666666666666666,1,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,jarit luwes ing sampiran,0.6666666666666666,1,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,kaya mimi lan mintuna,0.6666666666666666,1,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,kutuk marani sunduk,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,mambu kulit daging,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,mangan ati,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,nampel puluk,0.6666666666666666,1,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,nandur wiji keli,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,nemu gudel,0.6666666666666666,1,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,nggadho ati,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,ngiket-iket dhengkul,0.3333333333333333,1,1,-1
+Javanese,test,dialogue,target_plus_multilingual,target_only,ngubak-ubak banyu bening,0,-1,0,1
+Javanese,test,dialogue,target_plus_multilingual,target_only,nututi layangan pedhot,0.3333333333333333,0,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,nyangga bokong,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,sigar semangka,-0.6666666666666666,-1,-1,0
+Javanese,test,dialogue,target_plus_multilingual,target_only,ula marani gitik,0.3333333333333333,0,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,alon-alon waton kelakon,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,balung gajah,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,beras setengah,-0.3333333333333333,0,-1,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,cangkem catel,0.6666666666666666,1,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,jarit luwes ing sampiran,0.6666666666666666,0,1,1
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,kaya mimi lan mintuna,0.3333333333333333,0,0,1
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,kutuk marani sunduk,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,mambu kulit daging,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,mangan ati,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,nampel puluk,0.3333333333333333,0,1,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,nandur wiji keli,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,nemu gudel,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,nggadho ati,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,ngiket-iket dhengkul,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,ngubak-ubak banyu bening,-0.3333333333333333,0,-1,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,nututi layangan pedhot,0.3333333333333333,0,0,1
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,nyangga bokong,0,-1,0,1
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,sigar semangka,0,0,0,0
+Javanese,test,dialogue,target_plus_multilingual,target_repetition,ula marani gitik,0.3333333333333333,0,0,1

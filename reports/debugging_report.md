@@ -1,0 +1,258 @@
+# CS 577 debugging and error analysis
+
+Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
+
+The archived experiment supports successful task adaptation, but does not
+establish that replacing target examples with auxiliary languages improves
+sentence disambiguation. The weak transfer result is not caused by an arithmetic
+error in the saved metrics. Two implementation issues deserve attention before
+new training: completion markers can silently reuse old settings, and development
+and reloaded test adapters originally use different base-weight precision paths.
+The first is now guarded. The second changed scores but flipped no predictions
+in the two adapters tested on identical development examples; it does not
+explain their observed transfer difference.
+
+Six fresh GPU training pilots also favored the existing `2e-4`, three-epoch
+setting over `1e-4` and `5e-5` at the same budget. Keep the current defaults for
+now. A matched data-mixture experiment is a better next diagnostic than simply
+lowering the learning rate.
+
+### What the original results say
+
+Mean paired accuracy across three training seeds; the untuned model has one run:
+
+| Training | UAE sentence | Javanese sentence | UAE dialogue | Javanese dialogue |
+| --- | ---: | ---: | ---: | ---: |
+| Untuned | 10.0% | 0.0% | 15.0% | 0.0% |
+| Target only | 81.7% | 75.4% | 83.3% | 49.1% |
+| Target repetition | 81.7% | 71.9% | 88.3% | 54.4% |
+| One auxiliary | 76.7% | 71.9% | 91.7% | 43.9% |
+| Multilingual | 80.0% | 61.4% | 78.3% | 64.9% |
+
+![Sentence and dialogue paired accuracy](paired_accuracy.png)
+
+On sentence inputs, all eight original idiom-bootstrap intervals include zero.
+For the largest difference, Javanese multilingual minus target-only, the estimate
+is −14.0 percentage points with a 95% interval of [−28.1, +1.8]. This is eight
+fewer correct idiom–seed combinations out of 57, not 57 independent test idioms.
+There are only 19 Javanese and 20 UAE Arabic test idioms. The intervals condition
+on these three training seeds and one split; they do not capture all training or
+split uncertainty. “No demonstrated gain under this protocol” is supported;
+“multilingual training never helps” is not.
+
+Dialogue has a different pattern. Javanese multilingual is 15.8 points above
+target-only, with an exploratory interval [−1.8, +33.3]. UAE one-auxiliary is
+8.3 points above target-only, [1.7, 16.7]. These are additional comparisons, not
+a replacement primary endpoint or a multiplicity-corrected discovery. Dialogue
+replaces the original sentence with a separately authored dataset example; it
+is not a controlled addition of context to the same sentence.
+
+### Checks completed on the supplied artifacts
+
+- Recomputed all **104** metric files, including paired accuracy, label recalls,
+  balanced accuracy, macro-F1, invalid predictions, and pair counts. All match.
+- All **4,030** predictions match the saved score argmax. The **78** test files
+  in the separate prediction archive match their counterparts in the full archive.
+- All **24** adapter weight files are distinct, finite, and contain nonzero text
+  LoRA updates; their saved rank and alpha match the notebook. There is no sign
+  of accidentally saving one adapter repeatedly or saving zero updates.
+- All **24** training manifests contain 100 rows and 50 examples per label.
+  Split IDs are disjoint; no normalized exact training sentence overlaps with
+  held-out target sentences. Exact dialogue overlap is also zero. These checks
+  do not rule out paraphrases or semantically equivalent idioms across languages.
+- All **2,554** manifest row occurrences match the sentences and dialogues in
+  the **10** pinned source parquet files. Their `type` labels agree with the
+  literal/figurative filenames. No evidence of swapped labels was found.
+- All **2,862** checked sentence/dialogue/idiom-only prompts tokenize consistently
+  at both candidate-label boundaries. The longest is **131 tokens**, far below
+  the 512-token guard. No prompt truncation is involved. The GPU completion-logit
+  positions also match the corresponding full-forward positions within BF16
+  numerical tolerance.
+- All **507** idiom-only pairs have identical scores for their two readings.
+  A deterministic classifier cannot assign both opposite labels to the same
+  input. Thus 0% paired accuracy and 50% balanced accuracy are expected here.
+  The 25% paired chance level applies to independent random predictions, not
+  this deterministic identical-input ablation.
+
+The audit is reproducible with `scripts/analyze_saved_runs.py` and
+`scripts/audit_source.py`. Source hashes and full counts are in
+[audit.json](analysis/audit.json) and [source_audit.json](analysis/source_audit.json).
+
+### Why the transfer comparison is difficult
+
+The design fixes examples and optimizer steps, not language exposure or token
+budget. Target-only uses 50 distinct target idioms. Repetition uses the same
+25-idiom core twice. Each auxiliary condition uses the core once, then 25
+auxiliary idioms. This is a deliberate replacement experiment, not an additive
+test of whether more multilingual data helps.
+For the seed-17 Javanese pilot, sentence prompts total 6,599 tokens per epoch for
+target-only and 6,277 for multilingual, a 4.9% difference. Both have 150 label
+tokens per epoch. Token budgets are logged explicitly in the new runs.
+
+The multilingual mix contains 50 target rows, 18 Syrian Arabic, 16 Sundanese,
+and 16 Japanese. For Javanese, related-language exposure therefore falls from
+50 Sundanese rows in the one-auxiliary condition to 16 in the multilingual
+condition. Reduced target exposure, reduced related-language exposure, and
+interference from the other languages are competing explanations. The current
+grid does not separate them. Even the repetition control has twice the target
+example exposures of an auxiliary condition.
+
+The Javanese decline is concentrated in the figurative reading:
+
+| Sentence recall | Target only | Multilingual |
+| --- | ---: | ---: |
+| Literal | 82.5% | 89.5% |
+| Figurative | 93.0% | 70.2% |
+
+This supports a condition-dependent decision shift, rather than uniform loss of
+both readings. It does not prove that one auxiliary language causes the shift.
+Development is also harder: Javanese target-only averages 52.6% paired on dev
+and 75.4% on test. Do not interpret this dev/test difference as a training curve.
+
+### Scoring configurations tested without retraining
+
+The pinned tokenizer encodes `literal` as one token and `figurative` as two.
+The notebook averages log probabilities across a label's tokens. That is a
+defined length-normalized score, not the complete label's log probability.
+We reconstructed summed sequence scores by multiplying each stored mean by its
+verified token count. This leaves mean Javanese multilingual test paired accuracy
+at **61.4%**, and target-only at **75.4%**. UAE untuned rises only from 10% to 15%.
+Length normalization is worth documenting but does not explain the main result.
+These scores omit an end-of-turn token, so neither variant is a probability of
+generating the label followed by a completed answer.
+
+A second experiment selected a decision threshold separately for each adapter
+using **development data only**, from −4 to +4 in steps of 0.25. The objective
+was paired accuracy, then balanced accuracy, then smallest absolute threshold.
+The decision is figurative when `score(figurative) − score(literal) > threshold`.
+Those fixed thresholds were then applied to the archived test scores:
+
+| Condition | UAE original → calibrated | Javanese original → calibrated |
+| --- | ---: | ---: |
+| Target only | 81.7 → 85.0% | 75.4 → 78.9% |
+| Target repetition | 81.7 → 85.0% | 71.9 → 70.2% |
+| One auxiliary | 76.7 → 80.0% | 71.9 → 77.2% |
+| Multilingual | 80.0 → 76.7% | 61.4 → 64.9% |
+
+Calibration helps some runs and hurts others. It does not rescue multilingual
+transfer. A 19-idiom development set also makes threshold selection noisy.
+These are exploratory follow-ups after inspection of the original test results;
+they are not a new untouched-test confirmation. Full run-level outcomes are in
+[dev_threshold_experiment.csv](analysis/dev_threshold_experiment.csv) and
+[sequence_score_experiment.csv](analysis/sequence_score_experiment.csv).
+
+### Implementation findings for Alexander
+
+1. **Changed hyperparameters could reuse old runs.** `run_experiments` skipped
+   an adapter whenever `dev_complete.json` or `test_complete.json` existed.
+   Changing `LR`, `EPOCHS`, or rank did not invalidate that marker. The notebook
+   now rejects mismatched learning rate, batch size, epochs, or rank and offers
+   `EXPERIMENT_TAG`. This checks those four fields; it does not retroactively
+   authenticate the old files or catch every possible prompt/data change.
+   The new pilot runner uses manifest/configuration fingerprints and refuses
+   existing output directories.
+2. **Reload precision differs from training.** The training path calls
+   `prepare_model_for_kbit_training`, which freezes the base and upcasts
+   nonquantized FP16/BF16 parameters. The original test path calls
+   `PeftModel.from_pretrained` on a fresh low-precision base without this step.
+   The GPU check evaluated both loading paths on the same 38 dev examples for
+   each of two Javanese seed-17 adapters. **Zero of 76 predictions flipped**,
+   although the maximum label-score changes were 0.428 for target-only and
+   0.251 for multilingual. Both paths gave 57.9% paired for target-only and
+   52.6% for multilingual. The matched target-only rerun differed from the
+   Colab archive on one row (archived paired 63.2%); multilingual reproduced
+   all archived predictions. The cause of that cross-environment difference
+   is not isolated. It is not evidence that the precision-path difference
+   caused the transfer drop. See the [GPU evidence](gpu/reload_check/reload_summary.csv).
+   This upcasting behavior is documented in the [PEFT implementation](https://github.com/huggingface/peft/blob/main/src/peft/utils/other.py).
+3. **Final epoch only.** The original log has training loss for each epoch but
+   only final-epoch dev evaluation. Very low repetition training losses
+   (about 0.001–0.002 for UAE Arabic) show fitting of the repeated examples;
+   they do not show that extra epochs improve held-out performance. The new
+   runner saves and evaluates every epoch and restores training mode after
+   evaluation.
+4. **Hardware metadata needs precision.** The archive records BF16 computation
+   on a T4. PyTorch's default BF16 capability check can include emulation.
+   The new loader asks for native BF16 support explicitly, records its environment,
+   and otherwise selects FP16. Cross-hardware reruns should not be presented
+   as bitwise reproductions of the Colab run.
+
+### Error analysis for Jason
+
+The [review queue with definitions](analysis/manual_review_with_definitions.csv)
+contains all sentence examples missed by at least one of the 12 trained adapters
+per target, ranked by repeat frequency. A few useful starting points:
+
+| Idiom and reading | Wrong runs | Review focus |
+| --- | ---: | --- |
+| UAE `امسك العصا من النص`, figurative | 12/12 | Source gloss describes taking a neutral stance; sentence mentions a dispute. Check inflected wording and contextual interpretation. |
+| UAE `على راسي`, figurative | 11/12 | Respect/readiness-to-serve expression. Inspect how the promise/request wording is understood. |
+| Javanese `mambu kulit daging`, literal | 11/12 | Sentence explicitly concerns body odor after exercise; compare the figurative kinship gloss and literal plausibility with a speaker. |
+| Javanese `nemu gudel`, figurative | 10/12 | Sentence concerns unexpectedly finding an important document. Confirm the idiomatic reading and sufficiency of the cue. |
+| UAE `عمك أصمخ`, literal | 9/12 | Nonresponse could reflect deafness or figurative unresponsiveness. Ask a speaker whether context establishes the gold reading. |
+
+These are review hypotheses, not corrected labels. Keep the gold data unchanged
+and record ambiguity or annotation concerns separately. Useful categories are
+weak contextual cue, culturally specific idiom knowledge, spelling/inflection,
+literal plausibility, and possible label/context ambiguity. The queue includes
+both sentence and dialogue and the source's idiom gloss for evidence.
+The paired contribution table identifies which idioms account for each transfer
+difference, instead of treating every error as a multilingual failure.
+
+### Completed GPU training pilots
+
+Six fresh Javanese seed-17 adapters were trained with the original manifests,
+rank 8, alpha 16, dropout .05, effective batch 8, AdamW, and three epochs. Every
+epoch was saved and evaluated on the same 19 development idioms. No test inputs
+were evaluated by these new adapters. Final-epoch paired accuracy was:
+
+| Learning rate | Target only | Multilingual | Mean across conditions |
+| --- | ---: | ---: | ---: |
+| `2e-4` | **73.7%** | **52.6%** | **63.2%** |
+| `1e-4` | 47.4% | 42.1% | 44.7% |
+| `5e-5` | 36.8% | 15.8% | 26.3% |
+
+![Per-epoch development and training curves](gpu/pilots/learning_curves.png)
+
+Among all nine common LR/epoch combinations, `2e-4` at epoch 3 also maximized
+mean dev paired accuracy across the two conditions. The tie-breaking protocol
+uses mean balanced accuracy, then fewer epochs, then lower LR. The original
+setting therefore remains the choice supported by this small pilot; the tested
+lower learning rates did not improve the transfer comparison.
+
+Training loss alone would have hidden useful behavior. Multilingual `2e-4`
+has the same 52.6% paired accuracy at epochs 2 and 3, but literal/figurative
+recall shifts from 73.7%/73.7% to 94.7%/52.6%. Its loss falls from 0.468 to 0.217
+while discrimination shifts toward literal. Retain per-reading recalls and
+per-epoch evaluations even when paired accuracy is unchanged.
+
+These runs are exploratory, with one seed and a small dev set. The fresh
+target-only control reaches 73.7%, whereas the archived Colab seed-17 dev score
+was 63.2%; this is a cross-environment retraining difference, not an improvement
+caused by a changed learning rate. Comparing against the fresh matched control
+is essential. Confirm a proposed new setting on seeds 29 and 43 before scaling.
+
+Slurm jobs **496523** and **496524** completed on A30 6 GB slices in approximately
+eight minutes each. Expandable allocation resolved the default allocator's
+memory failure before the first epoch. Training and model inference ran on
+Slurm workers. All **18** exported checkpoint metrics were recomputed from their
+predictions. [Epoch metrics](gpu/pilots/epochs.csv),
+[common-setting selection](gpu/pilots/selection.json), adapter configurations,
+and predictions are preserved under `reports/gpu/`; trained weights remain in
+the ignored `experiments/pilot_target_only_v2` and `experiments/pilot_multilingual_v2`
+directories.
+
+### Next experiment
+
+A separate data experiment could test
+roughly 75% target / 25% related auxiliary (38 target pairs and 12 auxiliary
+pairs at the current 50-pair budget) versus the current 50/50 allocation, or a
+related-language-heavy multilingual mixture. That changes the scientific
+question and requires regenerated, matched manifests and controls. Increasing
+rank or epochs immediately is less informative than these controlled checks.
+
+The Slurm runner, package pins, and reproduction commands are in the
+[README](../README.md). All model files, caches, adapters, and job outputs stay
+inside this project directory. Original artifacts are preserved. The team's
+report should retain the original experiment as primary and label this work as
+exploratory debugging with AI assistance and subsequent human verification.

@@ -1,0 +1,84 @@
+target,idiom_key,label,errors,runs,failed_runs,sentence,dialogue,review_category,reviewer_notes,source_idiom_definition,source_definition_non_english
+Arabic_UAE,امسك العصا من النص,figurative,12,12,17/target_only; 17/target_plus_multilingual; 17/target_plus_one; 17/target_repetition; 29/target_only; 29/target_plus_multilingual; 29/target_plus_one; 29/target_repetition; 43/target_only; 43/target_plus_multilingual; 43/target_plus_one; 43/target_repetition,في النزاع بين صديقين مقربين حاولت ان أمسك العصا من النص.,"سارة: هل تنوي دعم فريق حميد أم فريق لطيفة في هذا النقاش؟
+مايد: بصراحة، كل طرف لديه وجهة نظره، ولا أستطيع الميل لأي جانب.
+سارة: إذًا تفضل أن تمسك العصا من النص.",,,"To take a balanced or neutral stance, trying to please all sides in a dispute.",اتخاذ موقفًا معتدلاً متوازنًا. كأن الخلاف عصا، فإمساكها من المنتصف يحفظ التوازن. يُضرب لمن يحاول إرضاء جميع الأطراف أو اتخاذ موقف حيادي لا يميل مع أي جانب في الخصام.
+Arabic_UAE,على راسي,figurative,11,12,17/target_only; 17/target_plus_multilingual; 17/target_plus_one; 29/target_only; 29/target_plus_multilingual; 29/target_plus_one; 29/target_repetition; 43/target_only; 43/target_plus_multilingual; 43/target_plus_one; 43/target_repetition,أشرت لإمي انها على راسي وان تعتبر طلبها منجز.,"أحمد: هل يمكنك مساعدتي في الانتقال إلى المنزل الجديد هذا الأسبوع؟
+سلطان: بالتأكيد يا أحمد، أخبرني فقط بالوقت المناسب لك.
+أحمد: شكراً جزيلاً يا سلطان.
+سلطان: على راسي.",,,"Used to show deep respect and full readiness to serve someone, as if their request or the person themselves is placed on one’s head, under special care and honor.",لتعبير عن الاحترام الشديد، والاستعداد التام لخدمة الطرف الآخر، كأنّ طلَبَه أو شخصَه موضوعٌ على الرأس محلَّ عناية وحماية.
+Javanese,mambu kulit daging,literal,11,12,17/target_only; 17/target_plus_multilingual; 17/target_plus_one; 17/target_repetition; 29/target_only; 29/target_plus_multilingual; 29/target_plus_one; 29/target_repetition; 43/target_plus_multilingual; 43/target_plus_one; 43/target_repetition,"Sawisé olahraga, awaké mambu kulit daging merga kringet.","A: Lha kok ana seng ambu-ambu aneh nang omahmu, Mbak?
+B: Oh, kuwi Sari, tanggaku, lagi masak iwak, mula mambu kulit daging.
+A: Wah, aku kira ana sing odhe-odhe, jebul mambu kulit daging tenan.",,,people closely related by blood,wong sing isih sedulur sedarah
+Javanese,nemu gudel,figurative,10,12,17/target_plus_multilingual; 17/target_plus_one; 17/target_repetition; 29/target_plus_multilingual; 29/target_plus_one; 29/target_repetition; 43/target_only; 43/target_plus_multilingual; 43/target_plus_one; 43/target_repetition,"Aku dino iki nemu gudel. Mung ngresiki rak buku kantor, ora nyangka nemu dokumen penting.","Nina: Lho, pensilku ilang. Kowe weruh endi? 
+Bowo: Aku ora weruh, ayo digoleki bareng wae. 
+Nina: Wah, ketemu nang pojokan, koyo nemu gudel iki.",,,finding something scattered,nemokake barang sing kawur
+Arabic_UAE,عمك أصمخ,literal,9,12,17/target_only; 17/target_plus_multilingual; 17/target_repetition; 29/target_only; 29/target_plus_multilingual; 43/target_only; 43/target_plus_multilingual; 43/target_plus_one; 43/target_repetition,نادى الصبي عمه مرارًا لكن لم يرد عليه فأشار اليه زميل عمه ان عمك اصمخ.,"أحمد: لماذا لم يرد عمك على ندائي عندما زرته اليوم؟
+سعيد: ربما لم يسمعك، فهو لا يسمع جيداً.
+أحمد: علمت الآن أن عمك أصمخ، اعذرني على غضبي.",,,Means talking to the person is pointless; they ignore complaints or requests as if they are deaf.,تعبير يعني لا جدوى من الكلام معه. تقال حين لا يستجيب الطرف المعني بالشكوى أو الطلب، أو عندما يكون التجاهل هو الرد. فكأنك تخاطب شخصًا أصمّ لا يسمعك إطلاقًا.
+Arabic_UAE,في عيوني,figurative,6,12,17/target_plus_multilingual; 17/target_plus_one; 17/target_repetition; 29/target_plus_multilingual; 29/target_plus_one; 29/target_repetition,طلبت الام من الاب ان يضع طفلهما في عيونيه حتى تعاود من التسوق.,"أحمد: أخي، هل انت ذاهب للفسحة؟
+سلطان: نعم، هل يمكنك أن تعتني بكتبي حتى أعود؟
+أحمد:  سأضع الكتب في عيوني.",,,"someone or something is kept safe and protected, like being held within one""s own eyes.",رمز يُفهَم أنّه محفوظٌ ومصان
+Javanese,kaya mimi lan mintuna,literal,6,12,17/target_only; 17/target_plus_one; 29/target_only; 29/target_plus_one; 29/target_repetition; 43/target_plus_multilingual,Iwak mimi lan mintuna kuwi urip bareng ing sak banyu.,"A: Wingi aku mlaku-mlaku ning sawah, weruh kewan cilik renang bareng. 
+B: Oh ya? Bareng kabeh ya?
+A: Iya, ana mimi lan mintuna, padha renang neng kolam, raket bareng.",,,two people who love each other and always get along,rasa tresna lan raket antara loro wong sing tansah rukun ing kahanan apa wae
+Javanese,nututi layangan pedhot,literal,6,12,17/target_only; 17/target_plus_one; 29/target_only; 29/target_plus_one; 29/target_repetition; 43/target_plus_multilingual,"Sore iku, bocah-bocah padha nututi layangan pedhot nganti adoh tekan sawah, padahal wis peteng lan mbebayani.","A: Hei, aku weruh layanganmu mabur adoh banget! B: Iyo, layanganku pedhot tali, saiki mabur ora karuan. A: Yowes ayo nututi layangan pedhot kuwi.",,,wasting time and energy on unimportant things,mbuwang wektu lan tenaga kanggo bab sing ora wigati
+Arabic_UAE,ياكل الأخضر واليابس,figurative,5,12,17/target_only; 17/target_plus_one; 29/target_only; 29/target_plus_one; 29/target_repetition,في اثناء الغزو الغاشم احتل جيش العدو المنطقة واكل الأخضر واليابس.,"أحمد: هل سمعت عن الشركة الجديدة التي اشترت جميع المحلات في الشارع؟
+سعيد: نعم، لم تترك لأي صاحب محل فرصة للبقاء.
+أحمد: فعلاً، تأكل الأخضر واليابس.",,,"Means to consume or destroy everything indiscriminately, taking or ruining all that is good and bad, leaving nothing behind.",تستخدم هذه العبارة لوصف من يستولي على كل ما يجد في طريقه أو يدمر كل شيء بلا تفرقة. فهي تعني لا يترك شيئًا وراءه سواء في الطمع بالخير كله أو في نشر الخراب الكامل.
+Javanese,jarit luwes ing sampiran,figurative,5,12,17/target_plus_multilingual; 17/target_repetition; 29/target_plus_multilingual; 43/target_plus_one; 43/target_repetition,"Paklik Slamet pancen jarit luwes ing sampiran. Sejatine kepengin dadi guru, nanging nganti séda mung dadi buruh tani. ","A: Aku wis suwe ngimpi bisa lunga menyang Paris, nanging nganti saiki durung kelakon.
+B: Sabar wae, sapa ngerti mengko ono rejeki.
+A: Yo, aku ikhlas lek kuwi mung jarit luwes ing sampiran wae.",,,a wish that is never fulfilled until death,kepinginan sing ora kelakon nganti mati
+Javanese,beras setengah,figurative,4,12,17/target_plus_multilingual; 29/target_plus_multilingual; 29/target_repetition; 43/target_only,Wong kuwi beras setengah. Sok tumindak aneh-aneh sing ora lumrah,"A: Aku weruh Budi nari-nari dewe ing tengah balai desa.
+B: Lho, ngopo malah koyo ngono?
+A: Kayake Budi kuwi wis keno beras setengah.",,,someone acting oddly or a bit crazy,wong sing tumindake aneh utawa rada edan
+Javanese,nututi layangan pedhot,figurative,4,12,17/target_plus_multilingual; 17/target_repetition; 29/target_plus_multilingual; 43/target_plus_multilingual,"Mung ilang sendal jepit siji, kok nganti nututi layangan pedhot. Opo ora eman tenaga lan waktumu?","A: Hei, kok durung rampung tugasmu?
+B: Aku sibuk nggoleki pulpen sing ilang.
+A: Nyilih kancamu kono lho. Ojo kok nututi layangan pedhot wae.",,,wasting time and energy on unimportant things,mbuwang wektu lan tenaga kanggo bab sing ora wigati
+Javanese,beras setengah,literal,3,12,17/target_plus_one; 29/target_only; 29/target_plus_one,iki ana beras setengah wenehono adikmu ya,"A: Bu, berase durung mateng kabeh. Entek gase saiki piye?
+B: Wah, dadi beras setengah iki, Le. Kudune ditambahi banyu karo dipanasake maneh nek gase wis ana.
+A: Nggih, Bu. Saiki berase setengah isih panas.",,,someone acting oddly or a bit crazy,wong sing tumindake aneh utawa rada edan
+Javanese,mangan ati,figurative,3,12,17/target_only; 17/target_repetition; 29/target_plus_multilingual,urip ro wong standar ganda marai mangan ati,"Andi: Aku ketemu kabar yen Dina ora bakal bali meneh.
+Budi: Aku ngerti perasaanmu, Ndi. Kabeh wong padha kangen karo dheweke.
+Andi: Rasane mangan ati, Bud.",,,Feeling deep sadness or emotional pain,Rasa sedih banget utawa lara ati
+Javanese,nampel puluk,literal,3,12,17/target_only; 29/target_only; 29/target_plus_one,"Waktu adikku arep nyuap nasi menyang cangkeme, kakakku marah lan langsung nampel puluk kuwi nganti nasine mubal.","Rudi: Mbok coba iki, Bu, tak suapi sego karo lauk anyar ben ndang sehat. Enak banget!
+Ibu: Emoh emoh Rud. Gak gelem mangan aku.
+Rudi: Lah, Bu kok nampel puluk? Iki wes tak siapke khusus kanggo Ibu.",,,doing something on purpose to stop others from enjoying something good,tumindak kanthi sengaja kanggo ngalangi wong liya ngrasakake kebecikan utawa kesenengan
+Arabic_UAE,بين نارين,figurative,2,12,29/target_plus_one; 29/target_repetition,زايد بين نارين اثر تلقيه عرضي عمل في وقت واحد، أحدهما براتب أعلى والآخر بقرب مسكن عائلته.,"سارة: لا أعلم إن كان يجب علي قبول الوظيفة الجديدة أم البقاء في عملي الحالي.
+مريم: لماذا الحيرة؟
+سارة: لأنني بين نارين، كل قرار له سلبيات وإيجابيات.",,,"Describes being caught in a dilemma, forced to choose between two difficult or painful options.",التعبير عن وقوع الشخص في موقف صعب حيث عليه الاختيار بين أمرين أحلاهما مرّ، فكلا الخيارين صعب ومقلق كمن يقف حرفيًا بين نارين مشتعليتن. المعنى أنه في حيرة وحرج شديد بين خيارين مؤلمين أو صعبين.
+Javanese,alon-alon waton kelakon,literal,2,12,29/target_only; 43/target_plus_multilingual,Mlaku alon-alon nanging tekan tujuan.        ,"Santi: Kok rak aku durung iso nutug tugas iki, wis tak gawe sedino.
+Arif: Yo ora popo, Santi. Sing penting kerja terus, meskipun pelan.
+Santi: Ya, pancen kudu sabar. Alon-alon waton kelakon, mengko rampung dewe.",,,"doing things patiently and slowly to reach the goal, better safe than fast and risky","nglakoni kanthi sabar lan alon supaya tekan tujuan, luwih becik aman tinimbang cepet nanging mbebayani"
+Javanese,cangkem catel,figurative,2,12,17/target_plus_multilingual; 43/target_only,"Wong kono kuwi cangkem catel tenan, kabeh uripé wong kampung diomongké.","A: Kok aku ndeleng si Sari tansah bisik-bisik karo kancane ya?
+B: Iya, saben ana gosip anyar, mesti dheweke sing disik ngerti.
+A: Wah, cangkem catel pancen dheweke kuwi.",,,a person who likes to gossip or talk behind other's backs,wong sing seneng ngrasanake wong liya
+Javanese,cangkem catel,literal,2,12,29/target_plus_one; 43/target_repetition,"Wingi aku ngrasakake cangkem catel, pingin tak garuk terus rasane","A: Aduh, cangkeme kok kaya rasa ora nyaman ya, Le? 
+B: Opo kui, Pak? Aku yo krasa cangkemku kaya ora enak iki. 
+A: Mungkin amarga pedesane sambel mau, nganti saiki rasane cangkem catel",,,a person who likes to gossip or talk behind other's backs,wong sing seneng ngrasanake wong liya
+Javanese,jarit luwes ing sampiran,literal,2,12,29/target_plus_one; 29/target_repetition,Wis pirang-pirang dino aku ndelok ana jarit luwes ing sampiran,"A: Mbok, kok ana kain jarik anyar ing jemuran ya?
+B: Oh, jarit e lagi tak angin-anginake bar wis dicuci.
+A: Oalah, aku kira duweke sopo, jarit luwes ing sampiran kuwi apik banget warnane.",,,a wish that is never fulfilled until death,kepinginan sing ora kelakon nganti mati
+Javanese,sigar semangka,figurative,2,12,17/target_plus_multilingual; 29/target_plus_multilingual,"Wiwit pegatan, omah lan mobil padha dibagi sigar semangka — siji kanggo bojone, siji kanggo bojone.","Ari: Iki hasil panen kita, ayo dibagi bareng.
+Beni: Iyo, supaya ora ana sing ngrasakake ora adil.
+Ari: Bener, disigar wae semangkane",,,a situation where something is shared fairly and equally,kahanan nalika bawang utawa keuntungan dibagi rata lan adil
+Arabic_UAE,صك الباب في ويهه,figurative,1,12,29/target_plus_one,حاول المحتاج مقابلة المسؤولين عن الضمان الاجتماعي، ولاكن صكوا الباب في وجهه.,"سعيد: هل ذهبت إلى المدير وطلبت الإجازة؟
+مايد: نعم، لكنه رفض  ولم يعطني فرصة حتى للشرح.
+سعيد: صك الباب في ويهك.",,,To be harshly rejected or denied.,التعبير للتأكيد على الرفض القاطع أو الطرد المهين. تفيد أن الشخص مُنع بشدة أو رُفض طلبه بشكل حازم وفظّ. وهي كناية عن صدّ الآخر بقسوة وعدم تمكينه من الوصول إلى ما يريد.
+Arabic_UAE,لوح,figurative,1,12,29/target_plus_one,شرحت لخالد الخطة عشر مرات، لكنه لوح.,"سلطان: حاولت أن أشرح له الأمر عشر مرات ولم يفهم. 
+منى: هل حاولت تبسيط الموضوع أكثر؟ 
+سلطان: لا فائدة، لوح.",,,"Said about someone extremely stubborn or mentally dull, someone who refuses to listen, understand, or engage, making conversation with them feel like talking to a wall.",قال لمن يتّسم بالعناد الشديد أو البلادة الذهنية، فلا يتقبّل رأيًا ولا يتفاعل مع الكلام، فيصبح الحوار معه أشبه بمحاولة الكلام مع لوح.
+Arabic_UAE,ياكل الأخضر واليابس,literal,1,12,29/target_plus_multilingual,انتشر الجراد في الحقل حتى اكل الأخضر واليابس فلم يبق زرع ولا حصاد.,"منى: انظري إلى هذا الحصان في الحقل، كيف يأكل العشب.
+سارة: نعم، لا يترك أي شيء على الأرض.
+منى: فعلاً، يأكل الأخضر واليابس!",,,"Means to consume or destroy everything indiscriminately, taking or ruining all that is good and bad, leaving nothing behind.",تستخدم هذه العبارة لوصف من يستولي على كل ما يجد في طريقه أو يدمر كل شيء بلا تفرقة. فهي تعني لا يترك شيئًا وراءه سواء في الطمع بالخير كله أو في نشر الخراب الكامل.
+Javanese,alon-alon waton kelakon,figurative,1,12,29/target_plus_multilingual,"Ora usah kesusu, penting rampung lan bener. Kowe kudu eling alon-alon waton kelakon.","Rina: Aku pengin cepet rampung kerjaan iki, tapi kok angel ya?
+Budi: Tenang wae Rin, alon-alon wae, sing penting apik hasilé.
+Rina: Yawis lah, ancene paling apik alon-alon waton kelakon kabeh, Bud.",,,"doing things patiently and slowly to reach the goal, better safe than fast and risky","nglakoni kanthi sabar lan alon supaya tekan tujuan, luwih becik aman tinimbang cepet nanging mbebayani"
+Javanese,ngubak-ubak banyu bening,figurative,1,12,29/target_plus_multilingual,"Wong kuwi teka-teka terus ngubak-ubak banyu bening, nggawe warga padha curiga lan rebutan","A: Kok rame banget lingkungan kene, ana apa toh?
+B: Ana wong padha ngubak-ubak banyu bening.
+A: Wah, ayo wis ndand lapor pak RT",,,disturbing public peace or social harmony,nglanggar ketentreman umum utawa kerukunan sosial
+Javanese,ula marani gitik,figurative,1,12,17/target_plus_multilingual,"Wong kuwi ngerti nek omah kuwi musuhe, kok yo sengaja dolan mrana. Kuwi jenenge ula marani gitik","Andi: Aku mau krungu ana kue ilang ing kelas, nang endi yo?
+Budi: Aku sing njupuk kue-ne, padahal ora ana sing ngerti.
+Andi: Lha, kok ngakoni? Ojo koyo ula marani gitik lah, Bud. Ora becik.",,,a person who admits doing something wrong even when they werent caught causing themselves trouble,"wong sing ngakoni salahe, nganti nyebabake awake dhewe kena paukuman"
+Javanese,ula marani gitik,literal,1,12,43/target_repetition,Ula marani gitik wektu nyusup cedhak wong sing wis siap karo pentung ing tangané.,"Siti: Hei, Del, aku wedi ana ing kebon mburi omahku bar mau.
+Della: Lho, ana apa ta kok nganti wedi?
+Siti: Aku weruh ana ula marani gitik, cedhak banget karo tongkat sing tak tinggal nang kono wingi.",,,a person who admits doing something wrong even when they werent caught causing themselves trouble,"wong sing ngakoni salahe, nganti nyebabake awake dhewe kena paukuman"
