@@ -1,0 +1,47 @@
+{
+  "primary_hardware": "All factorial, paired-batch, longer-training and locked-test runs use full NVIDIA A30. MIG runs are isolated bridge diagnostics.",
+  "jobs": [
+    {
+      "array_id": 496677,
+      "stage": "factorial",
+      "tasks": "0-1",
+      "hardware": "full A30"
+    },
+    {
+      "array_id": 496679,
+      "stage": "factorial",
+      "tasks": "2-23",
+      "hardware": "full A30"
+    },
+    {
+      "array_id": 496685,
+      "stage": "original repeated-run submission",
+      "tasks": "0-1",
+      "status": "cancelled before start; replaced with explicit hardware bridge"
+    },
+    {
+      "array_id": 496701,
+      "stage": "paired-batch",
+      "tasks": "0-5",
+      "hardware": "full A30"
+    },
+    {
+      "array_id": 496703,
+      "stage": "hardware bridge",
+      "tasks": "0-2",
+      "hardware": "A30 MIG 1g.6gb",
+      "primary": false
+    },
+    {
+      "array_id": 496720,
+      "stage": "unused migration",
+      "status": "cancelled before start when full A30 resources became available"
+    },
+    {
+      "array_id": 496721,
+      "stage": "unused migration",
+      "status": "cancelled before start when full A30 resources became available"
+    }
+  ],
+  "resource_history": "Pending primary jobs were briefly held while checking MIG numerics, then released unchanged. The bridge failed, and no primary outcome uses MIG. Full A30 resources returned before any migration task ran."
+}

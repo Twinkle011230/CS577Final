@@ -1,0 +1,62 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/longer_training/Javanese_17_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/longer_training/Javanese_17_target_plus_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/longer_training/Javanese_29_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 29,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/longer_training/Javanese_29_target_plus_multilingual"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/longer_training/Javanese_43_target_only"
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_plus_multilingual",
+    "learning_rate": 0.0002,
+    "epochs": 6,
+    "batching": "random",
+    "objective": "discriminative",
+    "output": "experiments/longer_training/Javanese_43_target_plus_multilingual"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "factorial_selection": {
+    "selected": {
+      "condition": "target_plus_multilingual",
+      "batching": "random",
+      "objective": "discriminative",
+      "paired_accuracy": 0.6140350877192983,
+      "balanced_accuracy": 0.7807017543859649,
+      "literal_accuracy": 0.8596491228070176,
+      "figurative_accuracy": 0.7017543859649122,
+      "seed_17": 0.631578947368421,
+      "seed_29": 0.631578947368421,
+      "seed_43": 0.5789473684210527
+    },
+    "rule": "After the factorial, choose training recipe by mean multilingual epoch-3 dev paired accuracy over all three seeds; ties balanced accuracy, then fewer candidate forward passes, then balanced batching. Data-mixture follow-ups may then be declared separately.",
+    "protocol_sha256": "dfb41cdd6d74475500b8bd81f1316b9a9c11a8491d41b30ae8f654449f01c5cb",
+    "test_evaluated": false
+  },
+  "epochs": 6,
+  "protocol": "longer_protocol.json",
+  "test_evaluated": false
+}

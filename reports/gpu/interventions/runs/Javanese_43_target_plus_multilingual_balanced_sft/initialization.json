@@ -1,0 +1,5 @@
+{
+  "trainable_sha256": "9de3f3bcad2b9b5b91ab6b33a3ac94cb4d8eb6e091d51cd04e1b956321891272",
+  "cpu_rng_sha256": "bf99e038b6a86d1c20ab729871707eb535d3a33388b19b4b34811321ea8ba3a4",
+  "cuda_rng_sha256": "b2ad6e3947eead9909ead612f61168086867b5dc71b2efc087ee3abed8aa194a"
+}

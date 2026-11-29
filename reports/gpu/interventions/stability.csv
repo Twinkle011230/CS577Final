@@ -1,0 +1,9 @@
+condition,batching,objective,checkpoints,zero_recall_checkpoints,mean_absolute_recall_gap,final_paired_seed_stdev
+target_only,balanced,discriminative,9,0,0.3450292397660819,0.0
+target_only,balanced,sft,9,0,0.17543859649122806,0.030386856273138165
+target_only,random,discriminative,9,0,0.29239766081871343,0.08039606482378664
+target_only,random,sft,9,0,0.3859649122807018,0.10956136839295434
+target_plus_multilingual,balanced,discriminative,9,1,0.30994152046783624,0.10526315789473686
+target_plus_multilingual,balanced,sft,9,1,0.39181286549707606,0.06077371254627639
+target_plus_multilingual,random,discriminative,9,3,0.5614035087719298,0.030386856273138165
+target_plus_multilingual,random,sft,9,1,0.47368421052631576,0.030386856273138196

@@ -44,7 +44,7 @@ def main():
             for si,r in enumerate(group):
                 x=mi+(ci-.5)*.22+(si-1)*.04
                 ax.scatter(x,r["paired_accuracy"],color=COLORS[ci],marker=["o","s","^"][si],alpha=.8,s=40)
-                ax.annotate(str(r["seed"]),(x,r["paired_accuracy"]),xytext=(3,3),textcoords="offset points",fontsize=7,color=COLORS[ci])
+                ax.annotate(str(r["seed"]),(x,r["paired_accuracy"]),xytext=(3,[5,-10,13][si]),textcoords="offset points",fontsize=7,color=COLORS[ci])
         ax.plot([mi+(ci-.5)*.22 for mi in range(4)],means,color=COLORS[ci],lw=2,label=condition.replace("target_plus_multilingual","Multilingual").replace("target_only","Target only"))
     ax.set(xticks=range(4),xticklabels=LABELS,ylim=(-3,103),ylabel="Dev paired accuracy (%)",title="Javanese: controlled training interventions")
     ax.grid(axis="y",alpha=.2)
