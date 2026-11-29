@@ -19,8 +19,9 @@ class AdditiveTests(unittest.TestCase):
         self.core=self.target[:50]
         aux=[r for language,n in (("Sundanese",8),("Japanese",8),("Arabic_Syrian",9))
              for i in range(n) for r in make_pair(language,i)]
+        aux.sort(key=lambda r:r["label"])
         self.multi=self.core+aux
-        self.related=self.core+[r for i in range(25) for r in make_pair("Sundanese",i)]
+        self.related=self.core+sorted([r for i in range(25) for r in make_pair("Sundanese",i)],key=lambda r:r["label"])
 
     def test_contrasts_preserve_target_and_change_only_extra_rows(self):
         result=build(self.target,self.multi,self.related)

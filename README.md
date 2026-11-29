@@ -14,7 +14,36 @@ results are 73.7%, 80.7%, and 82.5%. The original archived target-only result
 was also 75.4%. The notebook's new bottom cells show the completed comparison;
 the original cells and outputs are preserved.
 
-### Reproduce the saved-result analysis
+### Additive data and target-finish experiment
+
+The further **additive-data and target-finish experiment** is specified in
+[its protocol](reports/gpu/additive/protocol.json), with an additional
+[original-budget target-only reference](reports/gpu/additive/anchor_protocol.json).
+It retains all 50 target idioms and compares 150-row target-only repetition,
+target plus three auxiliary languages, target plus Sundanese, and two multilingual
+epochs followed by one target-only epoch. All use candidate CE at LR `2e-4`.
+Main groups match 57 updates, row budgets, and per-update label counts; the
+100-row reference retains the original 39-update budget. All new groups use full
+A40, with seeds 17/29/43 and an epoch-3 **dev-only** endpoint.
+
+Live training manifests are in `reports/gpu/additive/manifests_aligned/`.
+The earlier `manifests/` preserve the initial unaligned declaration; those runs
+were cancelled before any dev result completed and are excluded. To reproduce
+the fixed task lists, first change their output directories to unused locations:
+
+```bash
+sbatch --array=0-11%2 --gres=gpu:nvidia_a40:1 --constraint=A40 \
+  --time=00:20:00 --export=ALL,CS577_RUNNER=scripts/run_intervention_task.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/additive/tasks.json
+sbatch --array=0-2%2 --gres=gpu:nvidia_a40:1 --constraint=A40 \
+  --time=00:15:00 --export=ALL,CS577_RUNNER=scripts/run_intervention_task.py \
+  slurm/gemma_diagnostics.sbatch reports/gpu/additive/anchor_tasks.json
+# After all 15 runs complete:
+python scripts/summarize_additive_experiment.py
+MPLCONFIGDIR="$PWD/.cache/matplotlib" python scripts/plot_additive_experiment.py
+```
+
+### Reproduce the original saved-result analysis
 
 Extract the supplied `midi_manifests.zip` and `gemma3_test_predictions.zip` into
 the repository root. The extracted data, adapters, archives, credentials, model

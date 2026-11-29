@@ -89,6 +89,13 @@ def main():
             predictions[task["seed"],task["condition"],epoch]=pred
             all_logs.append(log)
     assert all(all(v==values[0] for v in values) for values in inits.values())
+    for seed in SEEDS:
+        for epoch in (1,2,3):
+            vectors=[]
+            for condition in CONDITIONS:
+                manifest=configs[seed,condition]["epoch_manifests"][epoch-1]["path"]
+                vectors.append([r["label"] for r in read_jsonl(manifest)])
+            assert all(v==vectors[0] for v in vectors), "Batch-label confound across main conditions"
     # The two multilingual recipes must be exact repeats before the scheduled switch.
     repeat_audit=[]
     for seed in SEEDS:
@@ -146,10 +153,41 @@ def main():
         row["human_notes"]=""
         review.append(row)
     write_csv(ROOT/"dev_error_review.csv",review)
+    patterns=[]
+    for condition in ALL_CONDITIONS:
+        counts=Counter()
+        for seed in SEEDS:
+            groups=defaultdict(dict)
+            for r in predictions[seed,condition,3]:
+                groups[r["idiom_key"]][r["label"]]=r["prediction"]
+            for p in groups.values():
+                if p["literal"]=="literal" and p["figurative"]=="figurative":category="both_correct"
+                elif p["literal"]==p["figurative"]:category="both_"+p["literal"]
+                else:category="reversed"
+                counts[category]+=1
+        assert sum(counts.values())==57
+        patterns.append(dict(condition=condition,**{c:counts[c] for c in ("both_correct","both_literal","both_figurative","reversed")}))
+    write_csv(ROOT/"pair_patterns.csv",patterns)
+    hardware_reference=[]
+    for seed in SEEDS:
+        old_root=Path("reports/gpu/interventions/runs")/f"Javanese_{seed}_target_only_random_discriminative"
+        old_init=json.loads((old_root/"initialization.json").read_text())
+        same_init=old_init==inits[seed][0]
+        for epoch in (1,2,3):
+            old=read_jsonl(old_root/f"epoch_{epoch}/dev_sentence_predictions.jsonl")
+            new=predictions[seed,"target_only",epoch]
+            assert [(r["idiom_key"],r["label"]) for r in old]==[(r["idiom_key"],r["label"]) for r in new]
+            hardware_reference.append(dict(seed=seed,epoch=epoch,same_initialization=same_init,
+                old_full_a30_paired=metrics(old)["paired_accuracy"],new_full_a40_paired=metrics(new)["paired_accuracy"],
+                prediction_flips=sum(a["prediction"]!=b["prediction"] for a,b in zip(old,new)),
+                max_score_difference=max(abs(a["label_scores"][label]-b["label_scores"][label])
+                    for a,b in zip(old,new) for label in ("literal","figurative"))))
+    write_csv(ROOT/"hardware_reference.csv",hardware_reference)
     source_hashes={name:digest(ROOT/name) for name in ("protocol.json","tasks.json","anchor_protocol.json","anchor_tasks.json")}
     audit=dict(training_runs=len(tasks),checkpoint_metrics=len(all_logs),prediction_records=sum(map(len,predictions.values())),
         all_finite=True,metrics_recomputed=True,all_argmaxes_match=True,identical_initialization_within_seed=True,
-        curriculum_prefix_exact=True,full_a40_only=True,test_evaluated=False,protocol_hashes=source_hashes,
+        curriculum_prefix_exact=True,batch_label_counts_match_across_main_conditions=True,
+        full_a40_only=True,test_evaluated=False,protocol_hashes=source_hashes,
         actual_runner_hashes=sorted({c["environment"]["runner_sha256"] for c in configs.values()}),
         initializer_hashes={str(s):v[0] for s,v in inits.items()})
     assert len(audit["actual_runner_hashes"])==1

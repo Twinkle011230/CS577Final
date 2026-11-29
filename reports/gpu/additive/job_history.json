@@ -20,6 +20,15 @@
       "tasks": "0-2",
       "stage": "100-row target-only references",
       "protocol_commit": "bc59f4aa9c3d9d6fa7fa9d0ac6887ee35144a8c2"
+    },
+    {
+      "array_id": 496791,
+      "hardware": "full A40",
+      "tasks": "0-11",
+      "stage": "label-aligned primary experiment",
+      "protocol_commit": "d3664c191f5ca58912fd7623c4ed79e3972aa258",
+      "time_limit": "00:15:00",
+      "time_limit_note": "Reduced while pending to fit a backfill window; model and training budget unchanged."
     }
   ],
   "reason": "All 12 tasks move together to full A40 before training starts; no outcomes observed."
