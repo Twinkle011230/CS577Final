@@ -1,0 +1,31 @@
+{
+  "training_stages": {
+    "runs": {
+      "training_runs": 24,
+      "checkpoint_metrics": 72
+    },
+    "paired/runs": {
+      "training_runs": 6,
+      "checkpoint_metrics": 18
+    },
+    "longer/runs": {
+      "training_runs": 6,
+      "checkpoint_metrics": 36
+    },
+    "repeats": {
+      "training_runs": 3,
+      "checkpoint_metrics": 9
+    }
+  },
+  "primary_training_runs": 36,
+  "bridge_runs": 3,
+  "training_checkpoint_metrics": 135,
+  "locked_test_adapters": 15,
+  "reload_and_test_metrics": 30,
+  "total_metric_files": 165,
+  "prediction_rows_checked": 6270,
+  "all_scores_finite": true,
+  "all_argmaxes_match": true,
+  "identical_initialization_within_seed": true,
+  "exact_dev_reload_for_all_test_adapters": true
+}

@@ -48,7 +48,18 @@
       "tasks": "0-5",
       "hardware": "full A30",
       "selection_commit": "a0aa8fc"
+    },
+    {
+      "array_id": 496734,
+      "stage": "locked exploratory test",
+      "tasks": "0-14",
+      "hardware": "full A30",
+      "selection_commit": "676c042",
+      "status": "completed"
     }
   ],
-  "resource_history": "Pending primary jobs were briefly held while checking MIG numerics, then released unchanged. The bridge failed, and no primary outcome uses MIG. Full A30 resources returned before any migration task ran."
+  "resource_history": "Pending primary jobs were briefly held while checking MIG numerics, then released unchanged. The bridge failed, and no primary outcome uses MIG. Full A30 resources returned before any migration task ran.",
+  "completed_training_runs": 39,
+  "completed_test_evaluations": 15,
+  "pending_project_jobs": 0
 }

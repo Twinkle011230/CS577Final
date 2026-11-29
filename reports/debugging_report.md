@@ -2,9 +2,18 @@
 
 Prepared for Alexander, Jason, Ke, and Dinmukhamed, November 29, 2026.
 
-All 39 new training runs are complete: 24 factorial, six paired-batch, six
-longer-training, and three separate hardware-bridge runs. The final locked
-test comparison is running; its configuration and checkpoints are frozen.
+**Multilingual improved, but stable superiority over target-only was not established.**
+The selected Javanese multilingual recipe raises controlled test paired accuracy
+from **64.9% to 75.4%**. It equals the original archived target-only result
+(75.4%), narrowly exceeds the fresh original-recipe target-only control (73.7%),
+and remains below matched-recipe target-only (80.7%) and independently dev-tuned
+target-only (82.5%). The +1.8-point lead over the fresh original control is only
+one additional correct idiom–seed combination and has an interval crossing zero.
+
+All **39 new training runs and 15 locked test evaluations are complete**.
+All 165 metric files / 6,270 saved prediction records were checked. Primary
+comparisons use full A30; three MIG runs are separate environment diagnostics.
+No configuration or threshold was changed after the locked test began.
 
 The archived experiment supports successful task adaptation, but does not
 establish that replacing target examples with auxiliary languages improves
@@ -562,3 +571,108 @@ sentence-test evaluations. Each adapter must reproduce its saved dev
 predictions after reload before test scoring. The original test set was
 inspected before this debugging effort, so this remains exploratory;
 no further model/configuration choice will use these new test outcomes.
+
+
+All 15 test tasks completed, with **zero dev prediction flips and zero score
+difference** after adapter reload. Their metrics were independently recomputed.
+The locked test results are:
+
+| Fresh full-A30 training | Seed 17 | Seed 29 | Seed 43 | Mean dev paired | Mean test paired |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original SFT, target-only | 78.9% | 73.7% | 68.4% | 50.9% | 73.7% |
+| Original SFT, multilingual | 63.2% | 63.2% | 68.4% | 50.9% | 64.9% |
+| Selected candidate CE, multilingual | 84.2% | 73.7% | 68.4% | 61.4% | 75.4% |
+| Matched candidate CE, target-only | 73.7% | 84.2% | 84.2% | 64.9% | 80.7% |
+| Dev-selected balanced SFT, target-only | 84.2% | 89.5% | 73.7% | 71.9% | 82.5% |
+
+The three seed columns show **test** paired accuracy. All models use three
+epochs and the original manifests. The original Colab archive remains a
+historical result: its target-only/multilingual test means were 75.4%/61.4%.
+The controlled estimate for the new loss uses fresh full-A30 controls and is
+**+10.5 points** for multilingual; cross-environment archive differences are
+not added to this estimate.
+
+![Locked development and test comparison](gpu/interventions/locked_test_comparison.png)
+
+| Selected multilingual versus… | Mean paired change | Descriptive 95% idiom-bootstrap interval | Seed outcomes |
+| --- | ---: | ---: | --- |
+| Original multilingual | +10.5 pp | [+1.8, +21.1] | 2 wins, 1 tie |
+| Fresh original target-only | +1.8 pp | [−14.0, +15.8] | 1 win, 2 ties |
+| Matched candidate-CE target-only | −5.3 pp | [−17.5, +5.3] | 1 win, 2 losses |
+| Independently dev-tuned target-only | −7.0 pp | [−17.5, +5.3] | 1 tie, 2 losses |
+
+These intervals resample the **19 test idioms**, averaging the same three
+training seeds within each idiom. The 57 idiom–seed combinations are not 57
+independent test idioms. Test inspection preceded this debugging study and
+several exploratory comparisons were made, so even the positive improvement
+interval is not a new confirmatory discovery. The goal of robustly beating
+target-only remains unmet; there is a measured improvement to the multilingual
+system without established positive transfer over a well-tuned target-only
+system. [Full metrics](gpu/interventions/test_summary.csv) and
+[comparisons](gpu/interventions/test_comparisons.csv) retain every seed.
+
+### What the errors show, and the team handoff
+
+Changing the loss raises multilingual test figurative recall from **77.2% to
+87.7%**, while literal recall changes from **87.7% to 85.9%**. Across the 57
+idiom–seed combinations, seven cases change from predicting literal for both
+readings to getting both correct. One previously correct pair becomes
+all-figurative, and one previously all-figurative pair becomes reversed. The
+net gain is six correct pairs, from 37 to 43. This directly supports a reduction
+in literal decision bias as part of the improvement. It does not identify a
+particular harmful auxiliary language or establish that all remaining errors
+come from score calibration.
+
+Examples for Jason's review, reporting the number of seeds that get **both**
+readings correct (out of three):
+
+| Idiom | Source idiom definition (shortened) | Original multilingual | Selected multilingual | Dev-tuned target-only |
+| --- | --- | ---: | ---: | ---: |
+| `nututi layangan pedhot` | Wasting effort on unimportant things | 0/3 | 2/3 | 2/3 |
+| `mangan ati` | Deep sadness or emotional pain | 2/3 | 3/3 | 1/3 |
+| `alon-alon waton kelakon` | Patiently doing things to reach a goal | 2/3 | 1/3 | 3/3 |
+
+For `mangan ati`, the selected multilingual model gets the figurative example
+right on all three seeds, versus one for the tuned target-only model. For
+`alon-alon waton kelakon`, the selected model misses the annotated literal
+reading on two seeds, while the tuned target-only model gets it right on all
+three. These are concrete gains and residual failures, not evidence that one
+method wins on every idiom. Source definitions describe idiom meanings; they
+are not independent judgments of the sentence labels. Native-speaker review
+can assess ambiguity and context cues.
+
+The [38-row review queue with definitions](gpu/interventions/test_error_review_with_definitions.csv)
+contains source sentences, per-seed predictions for the original/matched/tuned
+target-only controls and selected multilingual, correctness counts, and blank
+review fields. The [per-idiom deltas](gpu/interventions/test_idiom_deltas.csv)
+and [pair patterns](gpu/interventions/test_pair_patterns.csv) allow a complete
+error accounting. Copy the review queue before filling human annotations,
+since regeneration overwrites generated tables.
+
+For **Alexander**, candidate CE with random batches at LR `2e-4`, three epochs,
+rank 8 / alpha 16 / dropout .05 is the current improved multilingual recipe.
+Keep the balanced-SFT target-only control in the comparison. Six epochs and
+complete-idiom batching lowered multilingual dev performance in all three
+seeds. Exact checkpoints are listed in the frozen test task file, and all
+weights remain local under `experiments/`; the base model/cache remain under
+`.cache/` in this project. The original notebook experiment is preserved;
+its new bottom cells summarize and reload this follow-up evidence.
+
+For **Ke**, the defensible report claim is: *training changes substantially
+improve multilingual idiom disambiguation, but multilingual replacement does
+not reliably beat target-only under the tested budget and data split.* The
+original fixed-100-row design reduces target idiom coverage from 50 to 25
+pairs and target presentations by half. This remains a data-design tradeoff;
+these interventions do not isolate reduced target exposure from auxiliary
+interference. The evidence supports optimization/decision-bias sensitivity,
+rejects simple batch-balance and longer-training fixes, and preserves uncertainty
+about the remaining transfer gap. The new experiments focus on Javanese and
+do not establish the same effects for UAE Arabic.
+
+The [completion audit](gpu/interventions/completion_audit.json) verifies 135
+training checkpoint metrics plus 30 reload/test metric files, all finite scores,
+all saved argmaxes, initialization equality within seed, and exact dev reloads.
+It is reproducible without a GPU with
+`python scripts/audit_intervention_artifacts.py`. All new predictions, metrics,
+protocols, plots, and error-analysis tables are tracked in this branch; model
+weights, caches, and credentials are excluded from Git.

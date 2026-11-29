@@ -6,6 +6,14 @@ The original Colab experiment is in [CS_577.ipynb](CS_577.ipynb). Ke's debugging
 and interpretation follow-up is in [reports/debugging_report.md](reports/debugging_report.md),
 with reproducible tables in [reports/analysis](reports/analysis).
 
+The latest follow-up completed **39 training runs and 15 locked test evaluations**.
+Javanese multilingual test paired accuracy improves from 64.9% to **75.4%**
+against fresh full-A30 controls, but it does not establish superiority over
+target-only: the fresh original, matched-recipe, and dev-tuned target-only
+results are 73.7%, 80.7%, and 82.5%. The original archived target-only result
+was also 75.4%. The notebook's new bottom cells show the completed comparison;
+the original cells and outputs are preserved.
+
 ### Reproduce the saved-result analysis
 
 Extract the supplied `midi_manifests.zip` and `gemma3_test_predictions.zip` into
@@ -234,6 +242,8 @@ sbatch --job-name=cs577-locked-test --array="0-${CS577_EVAL_LAST}%2" \
 # After every evaluation task completes:
 python scripts/summarize_locked_test.py
 MPLCONFIGDIR="$PWD/.cache/matplotlib" python scripts/plot_locked_test.py
+python scripts/enrich_locked_review.py  # pandas/pyarrow; uses the pinned source cache
+python scripts/audit_intervention_artifacts.py  # standard library; no GPU/model needed
 ```
 
 Each test task first reproduces its saved dev predictions after adapter reload;
@@ -243,15 +253,21 @@ does not justify further tuning on its outcomes.
 
 ### Team handoff
 
-Alexander: inspect the GPU reload comparison and per-epoch development results
-before expanding the grid. Review the controlled batching/objective experiments
-above alongside the mixture experiments, which did not produce a stable gain.
-Exact batch compositions for the mixture experiment can be regenerated
-with `python scripts/audit_mixture_batches.py`. Jason: use
-[manual_review_with_definitions.csv](reports/analysis/manual_review_with_definitions.csv)
-for interpretation and native-speaker review; fill `review_category` and
-`reviewer_notes` in a copy because regeneration replaces generated tables.
-Ke: integrate the audit, figures, and follow-up results with the report.
+Alexander: the selected multilingual recipe is candidate CE with random
+batches, LR `2e-4`, three epochs, rank 8 / alpha 16 / dropout .05, batch 8.
+Retain balanced-SFT target-only as the stronger tested baseline. Both six epochs
+and complete-idiom batching lowered multilingual dev performance on every seed.
+Exact adapter paths are in the frozen
+[test task list](reports/gpu/interventions/test_tasks.json).
+
+Jason: the new [review queue with definitions](reports/gpu/interventions/test_error_review_with_definitions.csv)
+contains all 38 test contexts and predictions against original, matched, and
+dev-tuned target-only controls. The earlier
+[archive review](reports/analysis/manual_review_with_definitions.csv) remains
+available. Fill `review_category` and `reviewer_notes` in a copy because
+regeneration replaces generated tables. Ke: report the multilingual improvement
+alongside its remaining gap to stronger target-only controls; the evidence does
+not establish reliable positive transfer.
 
 The test split has already been inspected. Subsequent tuning is exploratory;
 retain the original results and use a new held-out evaluation or a predeclared

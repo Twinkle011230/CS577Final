@@ -16,8 +16,8 @@ def main():
     selected=selection["selected"]["recipe"]
     best=selection["best_target_only"]["recipe"]
     with (ROOT/"test_metrics.csv").open() as f:rows=list(csv.DictReader(f))
-    groups=[("Original\ntarget-only","random_sft_ep3","target_only","#2479A9"),
-            ("Original\nmultilingual","random_sft_ep3","target_plus_multilingual","#CF6A32"),
+    groups=[("Fresh SFT\ntarget-only","random_sft_ep3","target_only","#2479A9"),
+            ("Fresh SFT\nmultilingual","random_sft_ep3","target_plus_multilingual","#CF6A32"),
             ("Selected recipe\ntarget-only",selected,"target_only","#2479A9"),
             ("Selected recipe\nmultilingual",selected,"target_plus_multilingual","#CF6A32")]
     if best not in (selected,"random_sft_ep3"):
@@ -41,7 +41,7 @@ def main():
         ax.grid(axis="y",alpha=.2)
     axes[0].set_ylabel("Paired accuracy (%)")
     fig.suptitle("Javanese sentence disambiguation — 19 idioms per split")
-    fig.text(.08,-.02,f"Selected multilingual recipe: {selected}; dev-tuned target recipe: {best}.\nDots: seeds 17, 29, 43; bars: means. The original test split was inspected before debugging.",fontsize=9)
+    fig.text(.08,-.02,f"Selected multilingual recipe: {selected}; dev-tuned target recipe: {best}.\nFresh full-A30 runs; dots: seeds 17, 29, 43; bars: means. The test split was inspected before debugging.",fontsize=9)
     fig.tight_layout()
     for extension in ("png","svg"):
         fig.savefig(ROOT/f"locked_test_comparison.{extension}",dpi=180,bbox_inches="tight")

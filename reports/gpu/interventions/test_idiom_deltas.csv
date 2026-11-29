@@ -1,0 +1,77 @@
+control,language,idiom_key,mean_paired_delta,seed_17_delta,seed_29_delta,seed_43_delta
+original_target_only,Javanese,ngiket-iket dhengkul,0.3333333333333333,0,0,1
+original_target_only,Javanese,sigar semangka,-0.3333333333333333,0,-1,0
+original_target_only,Javanese,nyangga bokong,0,0,0,0
+original_target_only,Javanese,balung gajah,0,0,0,0
+original_target_only,Javanese,alon-alon waton kelakon,-0.6666666666666666,-1,0,-1
+original_target_only,Javanese,jarit luwes ing sampiran,0,0,-1,1
+original_target_only,Javanese,nandur wiji keli,0,0,0,0
+original_target_only,Javanese,kaya mimi lan mintuna,0.3333333333333333,1,1,-1
+original_target_only,Javanese,kutuk marani sunduk,0,0,0,0
+original_target_only,Javanese,ngubak-ubak banyu bening,0,0,0,0
+original_target_only,Javanese,nututi layangan pedhot,0.3333333333333333,1,1,-1
+original_target_only,Javanese,cangkem catel,0.3333333333333333,0,0,1
+original_target_only,Javanese,nemu gudel,-0.6666666666666666,-1,-1,0
+original_target_only,Javanese,nggadho ati,0,0,0,0
+original_target_only,Javanese,mambu kulit daging,-0.3333333333333333,0,0,-1
+original_target_only,Javanese,beras setengah,0,0,0,0
+original_target_only,Javanese,ula marani gitik,0,0,0,0
+original_target_only,Javanese,mangan ati,0.3333333333333333,0,0,1
+original_target_only,Javanese,nampel puluk,0.6666666666666666,1,1,0
+matched_target_only,Javanese,ngiket-iket dhengkul,0,0,0,0
+matched_target_only,Javanese,sigar semangka,-0.3333333333333333,0,-1,0
+matched_target_only,Javanese,nyangga bokong,0,0,0,0
+matched_target_only,Javanese,balung gajah,0,0,0,0
+matched_target_only,Javanese,alon-alon waton kelakon,-0.6666666666666666,-1,0,-1
+matched_target_only,Javanese,jarit luwes ing sampiran,-0.3333333333333333,0,-1,0
+matched_target_only,Javanese,nandur wiji keli,0,0,0,0
+matched_target_only,Javanese,kaya mimi lan mintuna,0.3333333333333333,1,0,0
+matched_target_only,Javanese,kutuk marani sunduk,0,0,0,0
+matched_target_only,Javanese,ngubak-ubak banyu bening,0,0,0,0
+matched_target_only,Javanese,nututi layangan pedhot,0.3333333333333333,1,1,-1
+matched_target_only,Javanese,cangkem catel,0,0,0,0
+matched_target_only,Javanese,nemu gudel,0,0,0,0
+matched_target_only,Javanese,nggadho ati,0,0,0,0
+matched_target_only,Javanese,mambu kulit daging,0,0,0,0
+matched_target_only,Javanese,beras setengah,-0.6666666666666666,0,-1,-1
+matched_target_only,Javanese,ula marani gitik,0,0,0,0
+matched_target_only,Javanese,mangan ati,0,0,0,0
+matched_target_only,Javanese,nampel puluk,0.3333333333333333,1,0,0
+dev_selected_target_only,Javanese,ngiket-iket dhengkul,0,0,0,0
+dev_selected_target_only,Javanese,sigar semangka,-0.3333333333333333,0,-1,0
+dev_selected_target_only,Javanese,nyangga bokong,0,0,0,0
+dev_selected_target_only,Javanese,balung gajah,0,0,0,0
+dev_selected_target_only,Javanese,alon-alon waton kelakon,-0.6666666666666666,-1,0,-1
+dev_selected_target_only,Javanese,jarit luwes ing sampiran,-0.3333333333333333,0,-1,0
+dev_selected_target_only,Javanese,nandur wiji keli,0,0,0,0
+dev_selected_target_only,Javanese,kaya mimi lan mintuna,-0.3333333333333333,0,0,-1
+dev_selected_target_only,Javanese,kutuk marani sunduk,0,0,0,0
+dev_selected_target_only,Javanese,ngubak-ubak banyu bening,0,0,0,0
+dev_selected_target_only,Javanese,nututi layangan pedhot,0,0,0,0
+dev_selected_target_only,Javanese,cangkem catel,0,0,0,0
+dev_selected_target_only,Javanese,nemu gudel,0,0,0,0
+dev_selected_target_only,Javanese,nggadho ati,0,0,0,0
+dev_selected_target_only,Javanese,mambu kulit daging,0,0,0,0
+dev_selected_target_only,Javanese,beras setengah,-0.3333333333333333,0,-1,0
+dev_selected_target_only,Javanese,ula marani gitik,0,0,0,0
+dev_selected_target_only,Javanese,mangan ati,0.6666666666666666,1,0,1
+dev_selected_target_only,Javanese,nampel puluk,0,0,0,0
+original_multilingual,Javanese,ngiket-iket dhengkul,0,0,0,0
+original_multilingual,Javanese,sigar semangka,0.3333333333333333,1,0,0
+original_multilingual,Javanese,nyangga bokong,0,0,0,0
+original_multilingual,Javanese,balung gajah,0,0,0,0
+original_multilingual,Javanese,alon-alon waton kelakon,-0.3333333333333333,-1,0,0
+original_multilingual,Javanese,jarit luwes ing sampiran,0.3333333333333333,1,0,0
+original_multilingual,Javanese,nandur wiji keli,0,0,0,0
+original_multilingual,Javanese,kaya mimi lan mintuna,0,0,0,0
+original_multilingual,Javanese,kutuk marani sunduk,0,0,0,0
+original_multilingual,Javanese,ngubak-ubak banyu bening,0,0,0,0
+original_multilingual,Javanese,nututi layangan pedhot,0.6666666666666666,1,1,0
+original_multilingual,Javanese,cangkem catel,0,0,0,0
+original_multilingual,Javanese,nemu gudel,0,0,0,0
+original_multilingual,Javanese,nggadho ati,0,0,0,0
+original_multilingual,Javanese,mambu kulit daging,0,0,0,0
+original_multilingual,Javanese,beras setengah,0.3333333333333333,1,0,0
+original_multilingual,Javanese,ula marani gitik,0.3333333333333333,1,0,0
+original_multilingual,Javanese,mangan ati,0.3333333333333333,0,1,0
+original_multilingual,Javanese,nampel puluk,0,0,0,0

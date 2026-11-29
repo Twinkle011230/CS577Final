@@ -1,0 +1,24 @@
+{
+  "task": {
+    "recipe": "balanced_sft_ep3",
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_only",
+    "training_config": "experiments/interventions/Javanese_17_target_only_balanced_sft/Javanese/17/target_only/lr_0.0002_7916ef6ece39/config.json",
+    "checkpoint": "experiments/interventions/Javanese_17_target_only_balanced_sft/Javanese/17/target_only/lr_0.0002_7916ef6ece39/epoch_3",
+    "output": "experiments/locked_test/balanced_sft_ep3/17/target_only"
+  },
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "gpu": "NVIDIA A30",
+  "slurm_job_id": "496747",
+  "adapter_sha256": "87cf4f5daa1b7407cd4cfcaa46ed8bce5197091720b9a11557c97535e3c1df84",
+  "training_config_sha256": "ec6aedcf38d4a94b672ed42d22fa8c3ba4b491f4b770a88ca421c700ee052029",
+  "notebook_sha256": "fc5d23cc4b84712bb4437b0f6487d982ee8316ed6fa3a3c3585a8a4a8f7788e5",
+  "tasks_sha256": "34932ecb450dc3d926fa29fe59752583f5287459002138b688da843e655932e6",
+  "dev_reload": {
+    "prediction_flips": 0,
+    "max_absolute_score_difference": 0.0
+  },
+  "test_data_sha256": "15455964ed2b48f6cbaf4e3d9479b63b8d0bf6095d91ba4daa33ea0b6e4ee2d8",
+  "test_completed": true
+}

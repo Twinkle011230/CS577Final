@@ -1,0 +1,10 @@
+{
+  "dataset": "Almheiri/MultIdiom",
+  "revision": "56c1d33669e6884d987dea1559d85769e5adb49a",
+  "source_sha256": {
+    ".cache/source_dataset/Javanese_literal.parquet": "05bbaf28ed4ddcc9b763a91ae6b814c6c64a1c59a7fa84313c99fd6848512ab5",
+    ".cache/source_dataset/Javanese_figurative.parquet": "a728f12aaeabfc82fef5e753a920c876154eaa2109835940952c6493762d9edb"
+  },
+  "matched_rows": 38,
+  "definition_is_not_a_sentence_label_judgment": true
+}

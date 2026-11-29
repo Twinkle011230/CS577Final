@@ -1,0 +1,38 @@
+{"language": "Javanese", "idiom_key": "ngiket-iket dhengkul", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.00022003613412380219, "figurative": -4.604629993438721}}
+{"language": "Javanese", "idiom_key": "ngiket-iket dhengkul", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -2.811628818511963, "figurative": -0.032545533031225204}}
+{"language": "Javanese", "idiom_key": "sigar semangka", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.008452355861663818, "figurative": -2.4179024696350098}}
+{"language": "Javanese", "idiom_key": "sigar semangka", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.9842753410339355, "figurative": -0.011339795775711536}}
+{"language": "Javanese", "idiom_key": "nyangga bokong", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.00017867876158561558, "figurative": -5.477040767669678}}
+{"language": "Javanese", "idiom_key": "nyangga bokong", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -2.6675777435302734, "figurative": -0.027854157611727715}}
+{"language": "Javanese", "idiom_key": "balung gajah", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0002919009421020746, "figurative": -4.408272743225098}}
+{"language": "Javanese", "idiom_key": "balung gajah", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.712892055511475, "figurative": -0.005014108959585428}}
+{"language": "Javanese", "idiom_key": "alon-alon waton kelakon", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.242381751537323, "figurative": -0.7713701725006104}}
+{"language": "Javanese", "idiom_key": "alon-alon waton kelakon", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.07645845413208, "figurative": -0.009362527169287205}}
+{"language": "Javanese", "idiom_key": "jarit luwes ing sampiran", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0007184546557255089, "figurative": -3.6929616928100586}}
+{"language": "Javanese", "idiom_key": "jarit luwes ing sampiran", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -1.2451415061950684, "figurative": -0.17168880999088287}}
+{"language": "Javanese", "idiom_key": "nandur wiji keli", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0022751418873667717, "figurative": -3.1457202434539795}}
+{"language": "Javanese", "idiom_key": "nandur wiji keli", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.504723072052002, "figurative": -0.01649877056479454}}
+{"language": "Javanese", "idiom_key": "kaya mimi lan mintuna", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.008884778246283531, "figurative": -2.4081175327301025}}
+{"language": "Javanese", "idiom_key": "kaya mimi lan mintuna", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.88625955581665, "figurative": -0.0018266411498188972}}
+{"language": "Javanese", "idiom_key": "kutuk marani sunduk", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0001454247540095821, "figurative": -5.57425594329834}}
+{"language": "Javanese", "idiom_key": "kutuk marani sunduk", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.739658355712891, "figurative": -0.0051859160885214806}}
+{"language": "Javanese", "idiom_key": "ngubak-ubak banyu bening", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.000418575422372669, "figurative": -4.490733623504639}}
+{"language": "Javanese", "idiom_key": "ngubak-ubak banyu bening", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.295471429824829, "figurative": -0.019805047661066055}}
+{"language": "Javanese", "idiom_key": "nututi layangan pedhot", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -0.5112149119377136, "figurative": -0.46124178171157837}}
+{"language": "Javanese", "idiom_key": "nututi layangan pedhot", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -1.9231023788452148, "figurative": -0.08139058947563171}}
+{"language": "Javanese", "idiom_key": "cangkem catel", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0004764852055814117, "figurative": -3.9430899620056152}}
+{"language": "Javanese", "idiom_key": "cangkem catel", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -1.726114273071289, "figurative": -0.101041778922081}}
+{"language": "Javanese", "idiom_key": "nemu gudel", "label": "literal", "prediction": "literal", "label_scores": {"literal": -7.939023635117337e-05, "figurative": -5.46152925491333}}
+{"language": "Javanese", "idiom_key": "nemu gudel", "label": "figurative", "prediction": "literal", "label_scores": {"literal": -0.0024782679975032806, "figurative": -3.0531599521636963}}
+{"language": "Javanese", "idiom_key": "nggadho ati", "label": "literal", "prediction": "literal", "label_scores": {"literal": -8.511180931236595e-05, "figurative": -5.389125347137451}}
+{"language": "Javanese", "idiom_key": "nggadho ati", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -5.273929119110107, "figurative": -0.003316702554002404}}
+{"language": "Javanese", "idiom_key": "mambu kulit daging", "label": "literal", "prediction": "figurative", "label_scores": {"literal": -2.6718575954437256, "figurative": -0.03674386069178581}}
+{"language": "Javanese", "idiom_key": "mambu kulit daging", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.9806108474731445, "figurative": -0.0041154660284519196}}
+{"language": "Javanese", "idiom_key": "beras setengah", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.00039736481267027557, "figurative": -4.057204723358154}}
+{"language": "Javanese", "idiom_key": "beras setengah", "label": "figurative", "prediction": "literal", "label_scores": {"literal": -0.21850040555000305, "figurative": -0.8173452019691467}}
+{"language": "Javanese", "idiom_key": "ula marani gitik", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.0003488647344056517, "figurative": -4.54173469543457}}
+{"language": "Javanese", "idiom_key": "ula marani gitik", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -3.203230142593384, "figurative": -0.022228369489312172}}
+{"language": "Javanese", "idiom_key": "mangan ati", "label": "literal", "prediction": "literal", "label_scores": {"literal": -7.378782902378589e-05, "figurative": -5.672982692718506}}
+{"language": "Javanese", "idiom_key": "mangan ati", "label": "figurative", "prediction": "literal", "label_scores": {"literal": -0.04104829579591751, "figurative": -1.621205449104309}}
+{"language": "Javanese", "idiom_key": "nampel puluk", "label": "literal", "prediction": "literal", "label_scores": {"literal": -0.004849932622164488, "figurative": -2.6911303997039795}}
+{"language": "Javanese", "idiom_key": "nampel puluk", "label": "figurative", "prediction": "figurative", "label_scores": {"literal": -4.863539695739746, "figurative": -0.004642916843295097}}

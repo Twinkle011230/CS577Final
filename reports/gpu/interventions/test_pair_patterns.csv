@@ -1,0 +1,286 @@
+recipe,condition,seed,idiom_key,literal_prediction,figurative_prediction,pattern
+random_discriminative_ep3,target_only,17,ngiket-iket dhengkul,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,sigar semangka,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,nyangga bokong,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,balung gajah,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,alon-alon waton kelakon,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,jarit luwes ing sampiran,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,nandur wiji keli,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,kaya mimi lan mintuna,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,17,kutuk marani sunduk,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,nututi layangan pedhot,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,17,cangkem catel,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,nemu gudel,literal,literal,both_literal
+random_discriminative_ep3,target_only,17,nggadho ati,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,mambu kulit daging,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,17,beras setengah,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,ula marani gitik,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,mangan ati,literal,figurative,both_correct
+random_discriminative_ep3,target_only,17,nampel puluk,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,17,ngiket-iket dhengkul,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,sigar semangka,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,nyangga bokong,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,balung gajah,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,alon-alon waton kelakon,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,17,jarit luwes ing sampiran,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,nandur wiji keli,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,kaya mimi lan mintuna,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,kutuk marani sunduk,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,nututi layangan pedhot,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,cangkem catel,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,nemu gudel,literal,literal,both_literal
+random_discriminative_ep3,target_plus_multilingual,17,nggadho ati,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,mambu kulit daging,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,17,beras setengah,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,ula marani gitik,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,mangan ati,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,17,nampel puluk,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,ngiket-iket dhengkul,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,sigar semangka,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,nyangga bokong,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,balung gajah,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,alon-alon waton kelakon,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,jarit luwes ing sampiran,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,nandur wiji keli,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,kaya mimi lan mintuna,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,kutuk marani sunduk,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,nututi layangan pedhot,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,29,cangkem catel,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,nemu gudel,literal,literal,both_literal
+random_discriminative_ep3,target_only,29,nggadho ati,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,mambu kulit daging,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,29,beras setengah,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,ula marani gitik,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,mangan ati,literal,figurative,both_correct
+random_discriminative_ep3,target_only,29,nampel puluk,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,ngiket-iket dhengkul,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,sigar semangka,literal,literal,both_literal
+random_discriminative_ep3,target_plus_multilingual,29,nyangga bokong,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,balung gajah,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,alon-alon waton kelakon,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,jarit luwes ing sampiran,literal,literal,both_literal
+random_discriminative_ep3,target_plus_multilingual,29,nandur wiji keli,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,kaya mimi lan mintuna,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,kutuk marani sunduk,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,nututi layangan pedhot,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,cangkem catel,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,nemu gudel,literal,literal,both_literal
+random_discriminative_ep3,target_plus_multilingual,29,nggadho ati,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,mambu kulit daging,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,29,beras setengah,literal,literal,both_literal
+random_discriminative_ep3,target_plus_multilingual,29,ula marani gitik,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,mangan ati,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,29,nampel puluk,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,ngiket-iket dhengkul,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,sigar semangka,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,nyangga bokong,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,balung gajah,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,alon-alon waton kelakon,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,jarit luwes ing sampiran,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,nandur wiji keli,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,kaya mimi lan mintuna,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,43,kutuk marani sunduk,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,nututi layangan pedhot,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,cangkem catel,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,nemu gudel,literal,literal,both_literal
+random_discriminative_ep3,target_only,43,nggadho ati,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,mambu kulit daging,figurative,figurative,both_figurative
+random_discriminative_ep3,target_only,43,beras setengah,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,ula marani gitik,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,mangan ati,literal,figurative,both_correct
+random_discriminative_ep3,target_only,43,nampel puluk,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,ngiket-iket dhengkul,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,sigar semangka,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,nyangga bokong,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,balung gajah,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,alon-alon waton kelakon,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,43,jarit luwes ing sampiran,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,nandur wiji keli,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,kaya mimi lan mintuna,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,43,kutuk marani sunduk,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,nututi layangan pedhot,figurative,literal,reversed
+random_discriminative_ep3,target_plus_multilingual,43,cangkem catel,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,nemu gudel,literal,literal,both_literal
+random_discriminative_ep3,target_plus_multilingual,43,nggadho ati,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,mambu kulit daging,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,43,beras setengah,figurative,figurative,both_figurative
+random_discriminative_ep3,target_plus_multilingual,43,ula marani gitik,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,mangan ati,literal,figurative,both_correct
+random_discriminative_ep3,target_plus_multilingual,43,nampel puluk,literal,figurative,both_correct
+random_sft_ep3,target_only,17,ngiket-iket dhengkul,literal,figurative,both_correct
+random_sft_ep3,target_only,17,sigar semangka,literal,figurative,both_correct
+random_sft_ep3,target_only,17,nyangga bokong,literal,figurative,both_correct
+random_sft_ep3,target_only,17,balung gajah,literal,figurative,both_correct
+random_sft_ep3,target_only,17,alon-alon waton kelakon,literal,figurative,both_correct
+random_sft_ep3,target_only,17,jarit luwes ing sampiran,literal,figurative,both_correct
+random_sft_ep3,target_only,17,nandur wiji keli,literal,figurative,both_correct
+random_sft_ep3,target_only,17,kaya mimi lan mintuna,figurative,figurative,both_figurative
+random_sft_ep3,target_only,17,kutuk marani sunduk,literal,figurative,both_correct
+random_sft_ep3,target_only,17,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_sft_ep3,target_only,17,nututi layangan pedhot,figurative,figurative,both_figurative
+random_sft_ep3,target_only,17,cangkem catel,literal,figurative,both_correct
+random_sft_ep3,target_only,17,nemu gudel,literal,figurative,both_correct
+random_sft_ep3,target_only,17,nggadho ati,literal,figurative,both_correct
+random_sft_ep3,target_only,17,mambu kulit daging,figurative,figurative,both_figurative
+random_sft_ep3,target_only,17,beras setengah,literal,figurative,both_correct
+random_sft_ep3,target_only,17,ula marani gitik,literal,figurative,both_correct
+random_sft_ep3,target_only,17,mangan ati,literal,figurative,both_correct
+random_sft_ep3,target_only,17,nampel puluk,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,17,ngiket-iket dhengkul,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,sigar semangka,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,17,nyangga bokong,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,balung gajah,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,alon-alon waton kelakon,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,jarit luwes ing sampiran,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,17,nandur wiji keli,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,kaya mimi lan mintuna,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,kutuk marani sunduk,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,nututi layangan pedhot,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,17,cangkem catel,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,nemu gudel,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,17,nggadho ati,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,mambu kulit daging,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,17,beras setengah,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,17,ula marani gitik,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,17,mangan ati,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,17,nampel puluk,literal,figurative,both_correct
+random_sft_ep3,target_only,29,ngiket-iket dhengkul,literal,figurative,both_correct
+random_sft_ep3,target_only,29,sigar semangka,literal,figurative,both_correct
+random_sft_ep3,target_only,29,nyangga bokong,literal,figurative,both_correct
+random_sft_ep3,target_only,29,balung gajah,literal,figurative,both_correct
+random_sft_ep3,target_only,29,alon-alon waton kelakon,literal,figurative,both_correct
+random_sft_ep3,target_only,29,jarit luwes ing sampiran,literal,figurative,both_correct
+random_sft_ep3,target_only,29,nandur wiji keli,literal,figurative,both_correct
+random_sft_ep3,target_only,29,kaya mimi lan mintuna,figurative,figurative,both_figurative
+random_sft_ep3,target_only,29,kutuk marani sunduk,literal,figurative,both_correct
+random_sft_ep3,target_only,29,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_sft_ep3,target_only,29,nututi layangan pedhot,figurative,figurative,both_figurative
+random_sft_ep3,target_only,29,cangkem catel,literal,figurative,both_correct
+random_sft_ep3,target_only,29,nemu gudel,literal,figurative,both_correct
+random_sft_ep3,target_only,29,nggadho ati,literal,figurative,both_correct
+random_sft_ep3,target_only,29,mambu kulit daging,figurative,figurative,both_figurative
+random_sft_ep3,target_only,29,beras setengah,figurative,figurative,both_figurative
+random_sft_ep3,target_only,29,ula marani gitik,literal,figurative,both_correct
+random_sft_ep3,target_only,29,mangan ati,literal,figurative,both_correct
+random_sft_ep3,target_only,29,nampel puluk,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,29,ngiket-iket dhengkul,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,sigar semangka,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,29,nyangga bokong,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,balung gajah,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,alon-alon waton kelakon,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,jarit luwes ing sampiran,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,29,nandur wiji keli,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,kaya mimi lan mintuna,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,kutuk marani sunduk,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,nututi layangan pedhot,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,29,cangkem catel,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,nemu gudel,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,29,nggadho ati,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,mambu kulit daging,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,29,beras setengah,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,29,ula marani gitik,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,29,mangan ati,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,29,nampel puluk,literal,figurative,both_correct
+random_sft_ep3,target_only,43,ngiket-iket dhengkul,literal,literal,both_literal
+random_sft_ep3,target_only,43,sigar semangka,literal,figurative,both_correct
+random_sft_ep3,target_only,43,nyangga bokong,literal,figurative,both_correct
+random_sft_ep3,target_only,43,balung gajah,literal,figurative,both_correct
+random_sft_ep3,target_only,43,alon-alon waton kelakon,literal,figurative,both_correct
+random_sft_ep3,target_only,43,jarit luwes ing sampiran,literal,literal,both_literal
+random_sft_ep3,target_only,43,nandur wiji keli,literal,figurative,both_correct
+random_sft_ep3,target_only,43,kaya mimi lan mintuna,literal,figurative,both_correct
+random_sft_ep3,target_only,43,kutuk marani sunduk,literal,figurative,both_correct
+random_sft_ep3,target_only,43,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_sft_ep3,target_only,43,nututi layangan pedhot,literal,figurative,both_correct
+random_sft_ep3,target_only,43,cangkem catel,literal,literal,both_literal
+random_sft_ep3,target_only,43,nemu gudel,literal,literal,both_literal
+random_sft_ep3,target_only,43,nggadho ati,literal,figurative,both_correct
+random_sft_ep3,target_only,43,mambu kulit daging,literal,figurative,both_correct
+random_sft_ep3,target_only,43,beras setengah,literal,literal,both_literal
+random_sft_ep3,target_only,43,ula marani gitik,literal,figurative,both_correct
+random_sft_ep3,target_only,43,mangan ati,literal,literal,both_literal
+random_sft_ep3,target_only,43,nampel puluk,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,ngiket-iket dhengkul,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,sigar semangka,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,nyangga bokong,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,balung gajah,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,alon-alon waton kelakon,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,43,jarit luwes ing sampiran,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,nandur wiji keli,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,kaya mimi lan mintuna,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,43,kutuk marani sunduk,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,ngubak-ubak banyu bening,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,nututi layangan pedhot,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,43,cangkem catel,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,nemu gudel,literal,literal,both_literal
+random_sft_ep3,target_plus_multilingual,43,nggadho ati,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,mambu kulit daging,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,43,beras setengah,figurative,figurative,both_figurative
+random_sft_ep3,target_plus_multilingual,43,ula marani gitik,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,mangan ati,literal,figurative,both_correct
+random_sft_ep3,target_plus_multilingual,43,nampel puluk,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,ngiket-iket dhengkul,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,sigar semangka,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,nyangga bokong,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,balung gajah,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,alon-alon waton kelakon,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,jarit luwes ing sampiran,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,nandur wiji keli,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,kaya mimi lan mintuna,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,kutuk marani sunduk,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,ngubak-ubak banyu bening,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,nututi layangan pedhot,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,cangkem catel,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,nemu gudel,literal,literal,both_literal
+balanced_sft_ep3,target_only,17,nggadho ati,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,mambu kulit daging,figurative,figurative,both_figurative
+balanced_sft_ep3,target_only,17,beras setengah,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,ula marani gitik,literal,figurative,both_correct
+balanced_sft_ep3,target_only,17,mangan ati,literal,literal,both_literal
+balanced_sft_ep3,target_only,17,nampel puluk,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,ngiket-iket dhengkul,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,sigar semangka,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,nyangga bokong,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,balung gajah,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,alon-alon waton kelakon,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,jarit luwes ing sampiran,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,nandur wiji keli,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,kaya mimi lan mintuna,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,kutuk marani sunduk,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,ngubak-ubak banyu bening,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,nututi layangan pedhot,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,cangkem catel,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,nemu gudel,literal,literal,both_literal
+balanced_sft_ep3,target_only,29,nggadho ati,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,mambu kulit daging,figurative,figurative,both_figurative
+balanced_sft_ep3,target_only,29,beras setengah,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,ula marani gitik,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,mangan ati,literal,figurative,both_correct
+balanced_sft_ep3,target_only,29,nampel puluk,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,ngiket-iket dhengkul,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,sigar semangka,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,nyangga bokong,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,balung gajah,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,alon-alon waton kelakon,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,jarit luwes ing sampiran,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,nandur wiji keli,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,kaya mimi lan mintuna,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,kutuk marani sunduk,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,ngubak-ubak banyu bening,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,nututi layangan pedhot,figurative,figurative,both_figurative
+balanced_sft_ep3,target_only,43,cangkem catel,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,nemu gudel,literal,literal,both_literal
+balanced_sft_ep3,target_only,43,nggadho ati,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,mambu kulit daging,figurative,figurative,both_figurative
+balanced_sft_ep3,target_only,43,beras setengah,literal,literal,both_literal
+balanced_sft_ep3,target_only,43,ula marani gitik,literal,figurative,both_correct
+balanced_sft_ep3,target_only,43,mangan ati,literal,literal,both_literal
+balanced_sft_ep3,target_only,43,nampel puluk,literal,figurative,both_correct

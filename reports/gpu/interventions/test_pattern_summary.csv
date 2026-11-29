@@ -1,0 +1,6 @@
+recipe,condition,idiom_seed_pairs,both_correct,both_literal,both_figurative,reversed
+balanced_sft_ep3,target_only,57,47,6,4,0
+random_discriminative_ep3,target_only,57,46,3,8,0
+random_discriminative_ep3,target_plus_multilingual,57,43,6,7,1
+random_sft_ep3,target_only,57,42,6,9,0
+random_sft_ep3,target_plus_multilingual,57,37,13,7,0
