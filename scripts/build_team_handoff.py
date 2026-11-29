@@ -35,6 +35,9 @@ def main():
     if complete:
         for name in ("summary","comparisons","dev_error_review","pair_patterns","batch_audit"):
             embed("additive_"+name,ADDITIVE/f"{name}.csv")
+    figures={"locked_test_comparison":base64.b64encode((ROOT/"locked_test_comparison.png").read_bytes()).decode()}
+    if complete and (ADDITIVE/"additive_comparison.png").exists():
+        figures["additive_comparison"]=base64.b64encode((ADDITIVE/"additive_comparison.png").read_bytes()).decode()
     all_tasks=[]
     for name in ("tasks","anchor_tasks"):
         all_tasks.extend(json.loads((ADDITIVE/f"{name}.json").read_text()))
@@ -76,8 +79,9 @@ For Alexander, Jason, Ke, and Dinmukhamed. Snapshot: **{timestamp}**.
 > I audited the notebook, saved predictions, metrics, data splits, and adapters, and completed controlled loss/batching/duration experiments. Candidate CE improved multilingual test paired accuracy by 10.5 points against a fresh same-environment control (64.9 → 75.4%), mainly by recovering figurative readings. However, target-only with the same CE recipe scored 80.7%, so this is an optimization improvement, not demonstrated multilingual superiority. The new follow-up retains all 50 target idioms and tests additive auxiliary data and a target-only finishing epoch against both compute-matched and original-budget target-only controls. See the current completion status and any verified results in this notebook.
 """)
     payload=json.dumps(tables,ensure_ascii=False)
-    code("embedded-data","import csv, html, io, json\nfrom pathlib import Path\nfrom IPython.display import HTML, display\n\n"
+    code("embedded-data","import base64, csv, html, io, json\nfrom pathlib import Path\nfrom IPython.display import HTML, Image, display\n\n"
         +f"TABLES = json.loads({payload!r})\nMETADATA = json.loads({json.dumps(metadata)!r})\n\n"
+        +f"FIGURES = {figures!r}\n\n"
         +"def show_table(name, columns=None, limit=None):\n"
         +"    rows = TABLES[name]\n    columns = columns or list(rows[0])\n"
         +"    esc = lambda x: html.escape(str(x))\n"
@@ -109,7 +113,7 @@ The table below embeds exact fractions and every seed for both splits. **Values 
     display_cell("completed-exact-table","test_summary")
     display_cell("completed-comparisons","test_comparisons")
     png=ROOT/"locked_test_comparison.png"
-    code("completed-figure","# The saved figure is embedded below; no external file is needed.\n",[
+    code("completed-figure","display(Image(data=base64.b64decode(FIGURES['locked_test_comparison'])))\n",[
         dict(output_type="display_data",metadata={},data={"image/png":base64.b64encode(png.read_bytes()).decode(),
                                                          "text/plain":"Locked development and exploratory test comparison"})])
     md("diagnosis","""## What was checked, and what improved
@@ -160,13 +164,25 @@ The initial full-A30 submission was cancelled while pending due to resource avai
 [Main protocol]({GITHUB}reports/gpu/additive/protocol.json) · [Reference protocol]({GITHUB}reports/gpu/additive/anchor_protocol.json) · [Job history]({GITHUB}reports/gpu/additive/job_history.json)
 """)
     if complete:
+        final=[r for r in tables["additive_summary"] if int(r["epoch"])==3]
+        labels={"target_only":"Target-only, 100 rows","target_repeat150":"Target-only, 150 rows",
+                "additive_multilingual":"Full target + multilingual","additive_related":"Full target + Sundanese",
+                "multilingual_target_finish":"Multilingual → target finish"}
+        lines=["## New study: fixed epoch-3 dev results\n",
+               "These are **dev** scores, not new test results. All rows below use full A40 and candidate CE.\n",
+               "| Condition | Seed 17 | Seed 29 | Seed 43 | Mean |",
+               "|---|---:|---:|---:|---:|"]
+        for r in final:
+            values=[f"{100*float(r[k]):.1f}%" for k in ("seed_17","seed_29","seed_43","paired_accuracy")]
+            lines.append("| "+" | ".join([labels[r["condition"]],*values])+" |")
+        md("additive-final-readable","\n".join(lines)+"\n")
         display_cell("additive-summary","additive_summary")
         display_cell("additive-comparisons","additive_comparisons")
         display_cell("additive-patterns","additive_pair_patterns")
         md("additive-limits","These tables are development results only. Accuracy and delta values are fractions. Epochs 1/2 are diagnostic; compare epoch 3 across all seeds. Intervals resample 19 idioms with seeds averaged within idiom; repeated dev use and multiple comparisons limit any claim of generalization. The Sundanese-only arm is a related-language diagnostic, not the same three-auxiliary multilingual method.\n")
         png=ADDITIVE/"additive_comparison.png"
         if png.exists():
-            code("additive-figure","# Embedded additive-development figure.\n",[
+            code("additive-figure","display(Image(data=base64.b64decode(FIGURES['additive_comparison'])))\n",[
                 dict(output_type="display_data",metadata={},data={"image/png":base64.b64encode(png.read_bytes()).decode(),
                                                                  "text/plain":"Additive dev comparisons"})])
     else:
