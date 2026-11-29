@@ -27,8 +27,8 @@
       "tasks": "0-11",
       "stage": "label-aligned primary experiment",
       "protocol_commit": "d3664c191f5ca58912fd7623c4ed79e3972aa258",
-      "time_limit": "00:15:00",
-      "time_limit_note": "Reduced while pending to fit a backfill window; model and training budget unchanged."
+      "time_limit": "00:12:00",
+      "time_limit_note": "Reduced while pending for backfill; observed 100-row controls took about 6.5 minutes, with 150-row jobs expected near 10 minutes. Model training budget unchanged."
     }
   ],
   "reason": "All 12 tasks move together to full A40 before training starts; no outcomes observed."
