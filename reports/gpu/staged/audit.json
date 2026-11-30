@@ -1,0 +1,20 @@
+{
+  "training_runs": 6,
+  "checkpoint_metrics": 36,
+  "prediction_records": 1368,
+  "metrics_recomputed": true,
+  "all_argmaxes_match": true,
+  "all_finite": true,
+  "optimizer_resets_verified": true,
+  "identical_initialization_within_seed": true,
+  "batch_indices_and_label_counts_match": true,
+  "full_a40_only": true,
+  "test_evaluated": false,
+  "protocol_hashes": {
+    "protocol.json": "62f02659ff9a92283316bc4e2ab5b633bc7600cc96fd1da5ac268ac2f7d1e071",
+    "tasks.json": "17bc9f16ffd005f2353346711d648474dc61896d86daaca010556778b45859a1"
+  },
+  "actual_runner_hashes": [
+    "4a009e6449149a8025599ec5a0783cd29bf83010737cb11a9f4178598bb27e70"
+  ]
+}

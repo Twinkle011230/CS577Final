@@ -1,0 +1,154 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "lr": 0.0002,
+    "epoch": 1,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [],
+    "optimizer_steps_after": [
+      7
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 1.6304202108638117,
+    "prompt_tokens_per_epoch": 3335,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.0,
+    "figurative_accuracy": 1.0,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.3333333333333333,
+    "paired_accuracy": 0,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "lr": 0.0002,
+    "epoch": 2,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      7
+    ],
+    "optimizer_steps_after": [
+      14
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.5934404826909304,
+    "prompt_tokens_per_epoch": 3335,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.7368421052631579,
+    "figurative_accuracy": 0.6842105263157895,
+    "balanced_accuracy": 0.7105263157894737,
+    "macro_f1": 0.7103257103257103,
+    "paired_accuracy": 0.47368421052631576,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "lr": 0.0002,
+    "epoch": 3,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      14
+    ],
+    "optimizer_steps_after": [
+      21
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.4776012343019829,
+    "prompt_tokens_per_epoch": 3335,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 1.0,
+    "figurative_accuracy": 0.05263157894736842,
+    "balanced_accuracy": 0.5263157894736842,
+    "macro_f1": 0.3892857142857143,
+    "paired_accuracy": 0.05263157894736842,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "lr": 0.0001,
+    "epoch": 4,
+    "optimizer_reset": true,
+    "optimizer_steps_before": [],
+    "optimizer_steps_after": [
+      13
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.38711362234666014,
+    "prompt_tokens_per_epoch": 6605,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.7368421052631579,
+    "figurative_accuracy": 0.7368421052631579,
+    "balanced_accuracy": 0.7368421052631579,
+    "macro_f1": 0.7368421052631579,
+    "paired_accuracy": 0.5263157894736842,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "lr": 0.0001,
+    "epoch": 5,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      13
+    ],
+    "optimizer_steps_after": [
+      26
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.1285757677004301,
+    "prompt_tokens_per_epoch": 6605,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.8421052631578947,
+    "figurative_accuracy": 0.7368421052631579,
+    "balanced_accuracy": 0.7894736842105263,
+    "macro_f1": 0.788888888888889,
+    "paired_accuracy": 0.6842105263157895,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 43,
+    "condition": "target_only",
+    "lr": 0.0001,
+    "epoch": 6,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      26
+    ],
+    "optimizer_steps_after": [
+      39
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 6.352029819680637e-05,
+    "prompt_tokens_per_epoch": 6605,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.8947368421052632,
+    "figurative_accuracy": 0.5789473684210527,
+    "balanced_accuracy": 0.736842105263158,
+    "macro_f1": 0.7301136363636364,
+    "paired_accuracy": 0.5789473684210527,
+    "invalid_predictions": 0,
+    "idioms": 19
+  }
+]

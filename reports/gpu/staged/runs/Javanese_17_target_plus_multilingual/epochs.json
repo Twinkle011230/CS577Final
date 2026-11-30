@@ -1,0 +1,154 @@
+[
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "lr": 0.0002,
+    "epoch": 1,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [],
+    "optimizer_steps_after": [
+      7
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 1.8699047770048276,
+    "prompt_tokens_per_epoch": 2929,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.10526315789473684,
+    "figurative_accuracy": 1.0,
+    "balanced_accuracy": 0.5526315789473684,
+    "macro_f1": 0.4406926406926407,
+    "paired_accuracy": 0.10526315789473684,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "lr": 0.0002,
+    "epoch": 2,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      7
+    ],
+    "optimizer_steps_after": [
+      14
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.8613457105727866,
+    "prompt_tokens_per_epoch": 2929,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.8421052631578947,
+    "figurative_accuracy": 0.47368421052631576,
+    "balanced_accuracy": 0.6578947368421052,
+    "macro_f1": 0.6458781362007169,
+    "paired_accuracy": 0.3157894736842105,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "lr": 0.0002,
+    "epoch": 3,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      14
+    ],
+    "optimizer_steps_after": [
+      21
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.4547749359253794,
+    "prompt_tokens_per_epoch": 2929,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.2631578947368421,
+    "figurative_accuracy": 0.7368421052631579,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.4702861335289802,
+    "paired_accuracy": 0.15789473684210525,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "lr": 0.0001,
+    "epoch": 4,
+    "optimizer_reset": true,
+    "optimizer_steps_before": [],
+    "optimizer_steps_after": [
+      13
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.8090867213532329,
+    "prompt_tokens_per_epoch": 6599,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.21052631578947367,
+    "figurative_accuracy": 0.9473684210526315,
+    "balanced_accuracy": 0.5789473684210527,
+    "macro_f1": 0.5128205128205128,
+    "paired_accuracy": 0.21052631578947367,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "lr": 0.0001,
+    "epoch": 5,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      13
+    ],
+    "optimizer_steps_after": [
+      26
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.5252221760340035,
+    "prompt_tokens_per_epoch": 6599,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.8947368421052632,
+    "figurative_accuracy": 0.7368421052631579,
+    "balanced_accuracy": 0.8157894736842105,
+    "macro_f1": 0.8146341463414635,
+    "paired_accuracy": 0.6842105263157895,
+    "invalid_predictions": 0,
+    "idioms": 19
+  },
+  {
+    "target": "Javanese",
+    "seed": 17,
+    "condition": "target_plus_multilingual",
+    "lr": 0.0001,
+    "epoch": 6,
+    "optimizer_reset": false,
+    "optimizer_steps_before": [
+      26
+    ],
+    "optimizer_steps_after": [
+      39
+    ],
+    "batching": "random",
+    "objective": "discriminative",
+    "train_loss": 0.26774241260718556,
+    "prompt_tokens_per_epoch": 6599,
+    "peak_reserved_gib": 5.5546875,
+    "literal_accuracy": 0.8947368421052632,
+    "figurative_accuracy": 0.5789473684210527,
+    "balanced_accuracy": 0.736842105263158,
+    "macro_f1": 0.7301136363636364,
+    "paired_accuracy": 0.5789473684210527,
+    "invalid_predictions": 0,
+    "idioms": 19
+  }
+]

@@ -759,4 +759,60 @@ warmup and the identical phase schedule, reset, update count, and label order.
 The protocol was declared after inspecting the first two additive seeds;
 its fixed endpoint is epoch-6 dev, with no new test evaluation or further
 adaptive configuration search. All runs use full A40 and stay in this project.
-Results will be appended after all six runs and optimizer-state audits finish.
+All **six runs have completed with exit 0:0**. The fixed epoch-6 endpoint is:
+
+| Staged recipe | Seed 17 | Seed 29 | Seed 43 | Mean dev paired |
+| --- | ---: | ---: | ---: | ---: |
+| Target-only warmup → full target | 36.8% | 73.7% | 57.9% | 56.1% |
+| Auxiliary warmup → full target | 57.9% | 68.4% | 57.9% | **61.4%** |
+
+**There is now a numerical gain against the same staged method:** +5.3 percentage
+points. However, seed-wise differences are +21.1, −5.3, and 0.0; the descriptive
+idiom-bootstrap interval is [−3.5, +14.0]. This is not a reliable cross-seed win.
+Multilingual also exceeds the earlier 100-row target-only reference by +3.5 points,
+but trails the stronger 150-row target-only control (66.7%) by **5.3 points**.
+The stronger reference uses 57 updates versus 60 here; only the within-staged
+comparison matches the complete optimizer schedule and update count exactly.
+
+Compared with joint additive multilingual, separated training improves **38.6 →
+61.4%**, with gains in all three seeds (+10.5, +42.1, +15.8 points). The package
+jointly changes training order, optimizer reset, and target LR, so this cannot
+identify which component caused the recovery. It also uses 60 rather than 57
+updates despite identical row multiplicities. In every staged run, actual AdamW
+state counters verify 21 warmup updates, an empty optimizer state before epoch 4,
+and 39 new target-stage updates by the end. Initialization, shuffled batch indices,
+and per-update label counts match within seed.
+
+The staged comparison has **identical mean sentence balanced accuracy (75.4%)**
+for both methods. Multilingual changes literal recall from 93.0% to 86.0% and
+figurative recall from 57.9% to 64.9%. Across 57 idiom–seed pairs, target-only has
+32 fully correct, 21 all-literal, one all-figurative, and three reversed pairs;
+multilingual has 35 fully correct, 14 all-literal, two all-figurative, and six
+reversed pairs. The paired-metric gain reflects a different distribution of
+errors, not an increase in total correctly classified sentences.
+
+The mean trajectory also cautions against selecting a convenient checkpoint:
+**both methods reach 68.4% at epoch 5**, then fall to their declared epoch-6
+endpoints. Target-only training loss drops from 0.233 to 0.081 while its paired
+accuracy drops from 68.4% to 56.1%; multilingual loss drops from 0.387 to 0.304
+while paired accuracy drops to 61.4%. This supports late-stage generalization
+and decision-bias sensitivity in both methods. It does not establish that simply
+stopping earlier gives multilingual an advantage over identically stopped target-only.
+
+The [staged audit](gpu/staged/audit.json) verifies **36 metric files and 1,368
+prediction records**, plus all resets and matched training controls. Combined
+with the additive study, these are **21 completed A40 runs, 81 checkpoint metrics,
+and 3,078 predictions**. [Exact results](gpu/staged/summary.csv),
+[contrasts](gpu/staged/comparisons.csv), [dev review](gpu/staged/dev_error_review.csv),
+and [adapter paths](gpu/staged/checkpoints.csv) are tracked. No test examples were
+evaluated in either new study. The protocol is complete; no additional adaptive
+configuration search was launched.
+
+![Staged development results](gpu/staged/staged_comparison.png)
+
+For the team: report the original CE improvement and the remaining stronger-baseline
+gap together. The two positive exploratory leads are Sundanese-only auxiliary
+training (+3.5 points over matched-budget target-only) and separated multilingual
+pretraining (+5.3 over identically staged target-only). Neither is consistent
+across seeds or a fresh held-out confirmation. A robust claim that multilingual
+beats the strongest same-loss target-only baseline remains unsupported.

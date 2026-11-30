@@ -5,8 +5,8 @@ Does multilingual training help Gemma 3 disambiguate unseen idioms?
 For a **single-file team handoff**, share
 [CS577_Ke_Team_Update.ipynb](CS577_Ke_Team_Update.ipynb). It embeds the verified
 tables, figures, and Jason's 38-row error-review queue, so it can be read or run
-in Colab without downloading the data folders. Its timestamped status clearly
-separates completed findings from ongoing experiments.
+in Colab without downloading the data folders. The notebook includes the completed additive and staged studies, with
+all results explicitly labeled dev or test.
 
 The original Colab experiment is in [CS_577.ipynb](CS_577.ipynb). Ke's debugging
 and interpretation follow-up is in [reports/debugging_report.md](reports/debugging_report.md),
@@ -43,8 +43,13 @@ See the [results](reports/gpu/additive/summary.csv) and
 
 A final [six-run staged follow-up](reports/gpu/staged/protocol.json) separates
 auxiliary pretraining from full-target training with a fresh optimizer and
-lower target LR. Its results are pending; the same handoff notebook will be
-updated once every fixed epoch-6 dev endpoint is verified.
+lower target LR. **All six runs are complete and audited.** Multilingual reaches
+**61.4%** versus **56.1%** for identically staged target-only (+5.3 points;
+seed differences +21.1 / −5.3 / 0.0). It remains below the earlier **66.7%**
+target-only control. Both staged methods reached 68.4% at epoch 5; the fixed
+endpoint is epoch 6. See the [staged results](reports/gpu/staged/summary.csv).
+All 21 new A40 runs are included in the single-file handoff; no further runs
+are pending for these studies.
 
 Live training manifests are in `reports/gpu/additive/manifests_aligned/`.
 The earlier `manifests/` preserve the initial unaligned declaration; those runs

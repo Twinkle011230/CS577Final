@@ -7,5 +7,6 @@
   "submission": "Held with afterok:496791; release only after additive jobs complete and phase implementation is tested and committed.",
   "time_limit": "00:20:00",
   "implementation_commit": "a404e3c",
-  "released_after_additive_completed": true
+  "released_after_additive_completed": true,
+  "status": "all six tasks COMPLETED, exit 0:0"
 }

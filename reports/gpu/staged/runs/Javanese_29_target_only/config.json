@@ -1,0 +1,100 @@
+{
+  "target": "Javanese",
+  "seed": 29,
+  "condition": "target_only",
+  "learning_rate": 0.0002,
+  "epochs": 6,
+  "batch_size": 8,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "schedule": "per_epoch",
+  "epoch_learning_rates": [
+    0.0002,
+    0.0002,
+    0.0002,
+    0.0001,
+    0.0001,
+    0.0001
+  ],
+  "reset_optimizer_epochs": [
+    4
+  ],
+  "batching": "random",
+  "objective": "discriminative",
+  "deterministic": true,
+  "train_sha256": "1578f2bdfa4ac25cafb5218343442649738c9326b19471bd2faaeb712b3c186d",
+  "dev_sha256": "876668ad94f4e6062d2b765103178ea0a071e90bb15b451912c793ba2839236b",
+  "environment": {
+    "model": "google/gemma-3-4b-it",
+    "expected_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "local_checkpoint_revision_verified": true,
+    "gpu": "NVIDIA A40",
+    "compute_dtype": "torch.bfloat16",
+    "allocator": "expandable_segments:True",
+    "label_ids": {
+      "literal": [
+        82951
+      ],
+      "figurative": [
+        75010,
+        1280
+      ]
+    },
+    "label_token_counts": {
+      "literal": 1,
+      "figurative": 2
+    },
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "notebook_sha256": "273d2deb398dc32770414c3b922d0b1046e8adbd2296ce3231da688477da4a5c",
+    "runner_sha256": "4a009e6449149a8025599ec5a0783cd29bf83010737cb11a9f4178598bb27e70",
+    "deterministic_algorithms": true,
+    "gpu_total_memory_gib": 44.42193603515625,
+    "slurm_job_id": "496822",
+    "slurm_nodes": "scholar-j001",
+    "cublas_workspace": ":4096:8",
+    "cuda_version": "13.0",
+    "phase_implementation_sha256": "c082fb042d64078b9de6970756aa829852951da5f3422b1d10013f0b6c672453",
+    "batching_implementation_sha256": "027d73be60b20edd01113f3cf5137cbaa6fc3e8d555d48a0981bd9cc93fbc011"
+  },
+  "epoch_manifests": [
+    {
+      "path": "reports/gpu/staged/manifests/Javanese_29_target_only.jsonl",
+      "sha256": "1578f2bdfa4ac25cafb5218343442649738c9326b19471bd2faaeb712b3c186d",
+      "rows": 50
+    },
+    {
+      "path": "reports/gpu/staged/manifests/Javanese_29_target_only.jsonl",
+      "sha256": "1578f2bdfa4ac25cafb5218343442649738c9326b19471bd2faaeb712b3c186d",
+      "rows": 50
+    },
+    {
+      "path": "reports/gpu/staged/manifests/Javanese_29_target_only.jsonl",
+      "sha256": "1578f2bdfa4ac25cafb5218343442649738c9326b19471bd2faaeb712b3c186d",
+      "rows": 50
+    },
+    {
+      "path": "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "sha256": "397ee8b3f12814292fedf89d0ab4415b8c576bdbedd97cedb7eb15639efacf2b",
+      "rows": 100
+    },
+    {
+      "path": "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "sha256": "397ee8b3f12814292fedf89d0ab4415b8c576bdbedd97cedb7eb15639efacf2b",
+      "rows": 100
+    },
+    {
+      "path": "reports/gpu/staged/manifests/Javanese_29_full_target.jsonl",
+      "sha256": "397ee8b3f12814292fedf89d0ab4415b8c576bdbedd97cedb7eb15639efacf2b",
+      "rows": 100
+    }
+  ]
+}

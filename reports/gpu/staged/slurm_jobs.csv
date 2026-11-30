@@ -1,0 +1,7 @@
+JobID,JobIDRaw,State,ExitCode,Elapsed,AllocTRES,NodeList
+496815_0,496819,COMPLETED,0:0,00:08:44,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496815_1,496820,COMPLETED,0:0,00:08:33,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j001
+496815_2,496822,COMPLETED,0:0,00:09:04,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j001
+496815_3,496823,COMPLETED,0:0,00:08:38,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j000
+496815_4,496824,COMPLETED,0:0,00:08:40,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j002
+496815_5,496815,COMPLETED,0:0,00:08:29,"billing=4,cpu=4,gres/gpu=1,mem=40G,node=1",scholar-j003

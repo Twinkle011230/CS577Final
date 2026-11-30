@@ -65,6 +65,12 @@ def main():
             f"target-finish {end['multilingual_target_finish']:.1f}%, Sundanese auxiliary {end['additive_related']:.1f}%; "
             f"matched-compute target-only {end['target_repeat150']:.1f}% and original-budget target-only {end['target_only']:.1f}%. "
             "These are exploratory development results, not new test scores.")
+    if staged_complete:
+        end={r["condition"]:100*float(r["paired_accuracy"]) for r in tables["staged_summary"] if int(r["epoch"])==6}
+        new_result_note+=(f"\n\n**Final staged follow-up: all 6/6 runs completed and audited.** "
+            f"Multilingual {end['target_plus_multilingual']:.1f}% versus matched staged target-only "
+            f"{end['target_only']:.1f}% dev paired accuracy. This numerical gain is inconsistent across seeds "
+            "and remains below the earlier 66.7% target-only control. All 21 new full-A40 runs are complete; no jobs remain for these studies.")
     timestamp=datetime.now().astimezone().isoformat(timespec="seconds")
     commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
     metadata=dict(snapshot_time=timestamp,source_commit=commit,csv_sha256=hashes,
@@ -100,6 +106,15 @@ For Alexander, Jason, Ke, and Dinmukhamed. Snapshot: **{timestamp}**.
 
 > I audited the notebook, saved predictions, metrics, data splits, and adapters, and completed controlled loss/batching/duration experiments. Candidate CE improved multilingual test paired accuracy by 10.5 points against a fresh same-environment control (64.9 → 75.4%), mainly by recovering figurative readings. However, target-only with the same CE recipe scored 80.7%, so this is an optimization improvement, not demonstrated multilingual superiority. The new follow-up retains all 50 target idioms and tests additive auxiliary data and a target-only finishing epoch against both compute-matched and original-budget target-only controls. See the current completion status and any verified results in this notebook.
 """)
+    if staged_complete:
+        cells[-1]["source"]=("## Message you can send to the team\n\n"
+            "> All experiments and audits are complete. Candidate CE improved multilingual test paired accuracy "
+            "from 64.9% to 75.4%, but same-loss target-only reached 80.7%. The additional 21 full-A40 dev runs "
+            "show that keeping all target idioms alone does not fix the three-language mixture (38.6% vs 66.7% "
+            "matched target-only). Separated auxiliary pretraining improves it to 61.4%, beating its identically "
+            "staged target-only control at 56.1%, but not the stronger earlier target-only control. Sundanese-only "
+            "auxiliary training reaches 70.2% vs 66.7%; both positive differences vary across seeds and are exploratory. "
+            "The notebook embeds all results, error-review tables, figures, and checkpoint paths.\n").splitlines(keepends=True)
     payload=json.dumps(tables,ensure_ascii=False)
     code("embedded-data","import base64, csv, html, io, json\nfrom pathlib import Path\nfrom IPython.display import HTML, Image, display\n\n"
         +f"TABLES = json.loads({payload!r})\nMETADATA = json.loads({json.dumps(metadata)!r})\n\n"
@@ -250,6 +265,16 @@ The fixed endpoint is **epoch-6 dev**. This follow-up was declared after inspect
             values=[f"{100*float(r[k]):.1f}%" for k in ("seed_17","seed_29","seed_43","paired_accuracy")]
             lines.append("| "+" | ".join([r["condition"],*values])+" |")
         md("staged-final-readable","\n".join(lines)+"\n")
+        md("staged-interpretation","""### What this establishes
+
+Multilingual exceeds the **same staged method** by **+5.3 percentage points**, with seed-wise differences **+21.1, −5.3, 0.0**. The descriptive idiom-bootstrap interval is **[−3.5, +14.0]**. This is a numerical mean gain, not a stable cross-seed win. It remains **5.3 points below** the prior 150-row target-only control (66.7%).
+
+Against joint additive multilingual, the staged package improves **38.6 → 61.4%**, in all three seeds. Data order, optimizer reset, and target learning rate changed together, so this experiment does not attribute that recovery to one component. Actual AdamW step counters confirm the epoch-4 reset in every run.
+
+Both staged methods have identical mean sentence balanced accuracy (**75.4%**). Multilingual trades some literal recall (93.0 → 86.0%) for figurative recall (57.9 → 64.9%), producing three more fully correct idiom–seed pairs (32 → 35 out of 57). This is a change in error distribution, not a universal accuracy improvement. At epoch 5, both methods average **68.4%** paired accuracy; the declared endpoint remains epoch 6. Selecting that earlier checkpoint would not demonstrate a same-method multilingual advantage.
+
+All 21 new A40 runs are complete: **81 checkpoint metric files and 3,078 prediction records** verified. Results use repeatedly inspected dev data (19 idioms); there is no new test evaluation. Jason can export `staged_dev_error_review` for the complete 38-row dev review queue. No further adaptive runs are part of this study.
+""")
         code("verify-staged-pairs","""verified = 0
 for result in TABLES['staged_summary']:
     if int(result['epoch']) != 6:
@@ -280,6 +305,8 @@ print('Verified all six staged epoch-6 endpoints from embedded predictions.')
 Share **`{OUTPUT.name}`** as the single readout file. It embeds the data needed to inspect the tables and export Jason's review queue. For training reproduction, use the GitHub branch and its scripts/protocols; this handoff notebook deliberately contains no training job submission or credentials.
 
 Source branch commit at generation: `{commit}`. CSV hashes and generation timestamp are stored in `METADATA` in the embedded-data cell. The notebook can be regenerated from the repository with `python scripts/build_team_handoff.py`.
+
+Embedded source sentences and idiom definitions come from [MIDI / MultIdiom by Almheiri et al.](https://huggingface.co/datasets/Almheiri/MultIdiom), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those dataset excerpts and transformations retain that attribution and license. Code and analysis were prepared with Codex assistance; the team should review interpretations before submission.
 """)
     notebook=dict(nbformat=4,nbformat_minor=5,metadata={"kernelspec":{"display_name":"Python 3","language":"python","name":"python3"},
         "language_info":{"name":"python"},"colab":{"name":OUTPUT.name,"provenance":[]}},cells=cells)
