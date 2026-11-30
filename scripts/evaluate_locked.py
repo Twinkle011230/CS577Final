@@ -22,17 +22,18 @@ def save(directory,split,rows):
     return scores
 
 
-def main():
-    if not os.environ.get("SLURM_JOB_ID"):raise SystemExit("Submit through Slurm")
-    tasks_path=Path(sys.argv[1])
-    task=json.loads(tasks_path.read_text())[int(os.environ["SLURM_ARRAY_TASK_ID"])]
+def main(tasks_path=None, index=None, notebook_gpu=False):
+    if not os.environ.get("SLURM_JOB_ID") and not notebook_gpu:raise SystemExit("Submit through Slurm or use an allocated GPU notebook")
+    tasks_path=Path(tasks_path if tasks_path is not None else sys.argv[1])
+    task=json.loads(tasks_path.read_text())[index if index is not None else int(os.environ["SLURM_ARRAY_TASK_ID"])]
     import torch
     import torch.nn.functional as F
     from transformers import AutoTokenizer,BitsAndBytesConfig,Gemma3ForConditionalGeneration
     from peft import PeftModel,prepare_model_for_kbit_training
     assert torch.cuda.is_available() and torch.cuda.device_count()==1
     gpu=torch.cuda.get_device_name()
-    assert "A30" in gpu and "MIG" not in gpu,"Locked comparison requires the original full-A30 mode"
+    if not notebook_gpu:
+        assert "A30" in gpu and "MIG" not in gpu,"Locked comparison requires the original full-A30 mode"
     torch.use_deterministic_algorithms(True)
     torch.backends.cudnn.benchmark=False
     torch.backends.cudnn.deterministic=True
@@ -42,7 +43,8 @@ def main():
     assert task["recipe"]==f"{config['batching']}_{config['objective']}_ep{config['epochs']}"
     assert all(version(package)==pinned for package,pinned in config["environment"]["packages"].items())
     assert config["environment"]["gpu"]==gpu
-    assert config["environment"]["compute_dtype"]=="torch.bfloat16"
+    dtype=torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
+    assert config["environment"]["compute_dtype"]==str(dtype)
     source=config["environment"]["model"]
     revision=config["environment"]["expected_revision"]
     checkpoint=Path(task["checkpoint"])
@@ -51,9 +53,9 @@ def main():
     tokenizer=AutoTokenizer.from_pretrained(source,revision=revision,local_files_only=True)
     ns=load_functions(Path("CS_577.ipynb"),["example_prompt","encode_prompt","encode_labels","completion_logits","classify_rows"],
         {"torch":torch,"F":F,"LABELS":("literal","figurative"),"MAX_PROMPT_TOKENS":512})
-    quant=BitsAndBytesConfig(load_in_4bit=True,bnb_4bit_quant_type="nf4",bnb_4bit_use_double_quant=True,bnb_4bit_compute_dtype=torch.bfloat16)
+    quant=BitsAndBytesConfig(load_in_4bit=True,bnb_4bit_quant_type="nf4",bnb_4bit_use_double_quant=True,bnb_4bit_compute_dtype=dtype)
     base=Gemma3ForConditionalGeneration.from_pretrained(source,revision=revision,local_files_only=True,
-        quantization_config=quant,device_map={"":0},torch_dtype=torch.bfloat16,attn_implementation="sdpa")
+        quantization_config=quant,device_map={"":0},torch_dtype=dtype,attn_implementation="sdpa")
     base.config.use_cache=False
     base=prepare_model_for_kbit_training(base,use_gradient_checkpointing=False)
     model=PeftModel.from_pretrained(base,str(checkpoint/"adapter"),is_trainable=False)
@@ -65,7 +67,7 @@ def main():
     assert [(r["idiom_key"],r["label"]) for r in rows]==[(r["idiom_key"],r["label"]) for r in stored]
     check=dict(prediction_flips=sum(a["prediction"]!=b["prediction"] for a,b in zip(stored,rows)),
         max_absolute_score_difference=max(abs(a["label_scores"][l]-b["label_scores"][l]) for a,b in zip(stored,rows) for l in label_ids))
-    metadata=dict(task=task,revision=revision,gpu=gpu,slurm_job_id=os.environ["SLURM_JOB_ID"],
+    metadata=dict(task=task,revision=revision,gpu=gpu,slurm_job_id=os.environ.get("SLURM_JOB_ID"),
         adapter_sha256=hashlib.sha256((checkpoint/"adapter/adapter_model.safetensors").read_bytes()).hexdigest(),
         training_config_sha256=hashlib.sha256(Path(task["training_config"]).read_bytes()).hexdigest(),
         notebook_sha256=hashlib.sha256(Path("CS_577.ipynb").read_bytes()).hexdigest(),

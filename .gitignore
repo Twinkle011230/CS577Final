@@ -5,6 +5,7 @@
 /.venv/
 /.cache/
 /experiments/
+/replications/
 /logs/
 __pycache__/
 *.pyc

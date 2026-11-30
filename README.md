@@ -3,10 +3,15 @@
 Does multilingual training help Gemma 3 disambiguate unseen idioms?
 
 For a **single-file team handoff**, share
-[CS577_Ke_Team_Update.ipynb](CS577_Ke_Team_Update.ipynb). It embeds the verified
-tables, figures, and Jason's 38-row error-review queue, so it can be read or run
-in Colab without downloading the data folders. The notebook includes the completed additive and staged studies, with
-all results explicitly labeled dev or test.
+[CS577_Ke_Team_Update.ipynb](CS577_Ke_Team_Update.ipynb). Its 12 cells include
+verified results, Jason's review queue, complete training/evaluation code, and
+frozen data splits/configurations. No checkout or separate scripts are needed.
+Expand the implementation cells to inspect the code. Choose a suite and enable
+the setup/training switches to reproduce it on an allocated GPU or in Colab;
+there are no Slurm scripts or job submissions in this notebook. Model weights
+download separately using approved Gemma access, into the configured project
+cache. The default cells unpack the code/data and verify saved results without
+training or downloading a model. Historical GPU types are documented in the notebook.
 
 The original Colab experiment is in [CS_577.ipynb](CS_577.ipynb). Ke's debugging
 and interpretation follow-up is in [reports/debugging_report.md](reports/debugging_report.md),

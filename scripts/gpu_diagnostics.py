@@ -40,6 +40,7 @@ def args_parser():
     p.add_argument("--batching", choices=["random", "balanced", "paired"], default="random")
     p.add_argument("--objective", choices=["sft", "discriminative"], default="sft")
     p.add_argument("--deterministic", action="store_true")
+    p.add_argument("--notebook-gpu", action="store_true", help="Run in an already allocated single-GPU notebook runtime")
     return p
 
 
@@ -62,7 +63,7 @@ def main(args):
     if args.mode == "preflight":
         print(json.dumps(dict(model=source, revision=revision, config_access=True)))
         return
-    if not os.environ.get("SLURM_JOB_ID"):
+    if not os.environ.get("SLURM_JOB_ID") and not args.notebook_gpu:
         raise SystemExit("Submit this script with slurm/gemma_diagnostics.sbatch; do not run models on the front node.")
     import torch
     import torch.nn.functional as F
